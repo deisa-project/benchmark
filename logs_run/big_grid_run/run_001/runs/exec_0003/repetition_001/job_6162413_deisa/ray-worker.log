@@ -1,0 +1,217 @@
+[Ray WORKER] hostname: g1272 ip: 10.80.2.217
+2026-12-04 13:49:25,621	INFO scripts.py:1234 -- Local node IP: 10.80.2.217
+2026-12-04 13:49:29,090	SUCC scripts.py:1250 -- --------------------
+2026-12-04 13:49:29,090	SUCC scripts.py:1251 -- Ray runtime started.
+2026-12-04 13:49:29,090	SUCC scripts.py:1252 -- --------------------
+2026-12-04 13:49:29,090	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-12-04 13:49:29,090	INFO scripts.py:1255 --   ray stop
+2026-12-04 13:49:29,091	INFO scripts.py:1265 -- --block
+2026-12-04 13:49:29,091	INFO scripts.py:1266 -- This command will now block forever until terminated by a signal.
+2026-12-04 13:49:29,091	INFO scripts.py:1269 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-04 13:49:29,091	INFO scripts.py:1274 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-04_13-48-19_063072_1132474/logs/ray_process_exit.log
+2026-12-04 13:57:23,165	ERR scripts.py:1307 -- Some Ray subprocesses exited unexpectedly:
+2026-12-04 13:57:23,165	ERR scripts.py:87 -- raylet [exit code=-9]
+2026-12-04 13:57:23,165	ERR scripts.py:115 -- ----- BEGIN raylet.out tail (exit code(s)=-9 (signal 9)) -----
+2026-12-04 13:57:23,166	ERR scripts.py:122 -- [2026-12-04 13:57:09,770 I 1118114 1118114] (raylet) node_manager.cc:1484: Disconnecting driver, graceful=true, disconnect_type=3 worker_id=0b000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=0b000000
+[2026-12-04 13:57:09,770 I 1118114 1118114] (raylet) node_manager.cc:1652: Driver (pid=1123507) is disconnected. worker_id=0b000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=0b000000
+[2026-12-04 13:57:09,770 I 1118114 1118114] (raylet) node_manager.cc:1484: Disconnecting driver, graceful=true, disconnect_type=3 worker_id=12000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=12000000
+[2026-12-04 13:57:09,770 I 1118114 1118114] (raylet) node_manager.cc:1652: Driver (pid=1123502) is disconnected. worker_id=12000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=12000000
+[2026-12-04 13:57:09,770 I 1118114 1118114] (raylet) node_manager.cc:1484: Disconnecting driver, graceful=true, disconnect_type=3 worker_id=11000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=11000000
+[2026-12-04 13:57:09,770 I 1118114 1118114] (raylet) node_manager.cc:1652: Driver (pid=1123505) is disconnected. worker_id=11000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=11000000
+[2026-12-04 13:57:09,770 I 1118114 1118114] (raylet) node_manager.cc:1484: Disconnecting driver, graceful=true, disconnect_type=3 worker_id=10000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=10000000
+[2026-12-04 13:57:09,770 I 1118114 1118114] (raylet) node_manager.cc:1652: Driver (pid=1123508) is disconnected. worker_id=10000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=10000000
+[2026-12-04 13:57:09,770 I 1118114 1118114] (raylet) node_manager.cc:1484: Disconnecting driver, graceful=true, disconnect_type=3 worker_id=0d000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=0d000000
+[2026-12-04 13:57:09,771 I 1118114 1118114] (raylet) node_manager.cc:1652: Driver (pid=1123504) is disconnected. worker_id=0d000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=0d000000
+[2026-12-04 13:57:09,775 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 03000000 already started in worker pool.
+[2026-12-04 13:57:09,776 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 09000000 already started in worker pool.
+[2026-12-04 13:57:09,776 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 0c000000 already started in worker pool.
+[2026-12-04 13:57:09,776 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 0f000000 already started in worker pool.
+[2026-12-04 13:57:09,776 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 06000000 already started in worker pool.
+[2026-12-04 13:57:09,777 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 0e000000 already started in worker pool.
+[2026-12-04 13:57:09,777 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 0a000000 already started in worker pool.
+[2026-12-04 13:57:09,777 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 0b000000 already started in worker pool.
+[2026-12-04 13:57:09,777 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 12000000 already started in worker pool.
+[2026-12-04 13:57:09,777 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 11000000 already started in worker pool.
+[2026-12-04 13:57:09,777 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 07000000 already started in worker pool.
+[2026-12-04 13:57:09,777 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 10000000 already started in worker pool.
+[2026-12-04 13:57:09,777 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 08000000 already started in worker pool.
+[2026-12-04 13:57:09,778 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 0d000000 already started in worker pool.
+[2026-12-04 13:57:09,778 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 04000000 already started in worker pool.
+[2026-12-04 13:57:09,778 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 05000000 already started in worker pool.
+[2026-12-04 13:57:09,837 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,837 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,837 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,838 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,842 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,843 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,849 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,930 I 1118114 1118114] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 99cebea4ac0f5023df8459067dbdc1aee7e8652cba69d0da481c942d
+[2026-12-04 13:57:09,975 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=31d5674a5d81a789b8bc091bf57a218d8bb4b9d714c57aed7b70668b job_id=11000000
+[2026-12-04 13:57:09,975 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=fc4152617582415002d50773e8bf153a660ab42a18da31ac13169d8f job_id=03000000
+[2026-12-04 13:57:09,975 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=cf3460292f7fece3f187d165345ea713a6129de0d97e8c3853ede738 job_id=03000000
+[2026-12-04 13:57:09,976 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=99cebea4ac0f5023df8459067dbdc1aee7e8652cba69d0da481c942d job_id=03000000
+[2026-12-04 13:57:09,976 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=c429053dae466a53a5af3d16b8df7f3df42a6ec21316a6ab5d1abc56 job_id=03000000
+[2026-12-04 13:57:09,976 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=fb79224d703a24c2338cba129f52d032f88fa26440074ea3dbda6236 job_id=11000000
+[2026-12-04 13:57:09,976 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=44d2ef827e1818ce755408c6159eab3e27d064cbe18e0ddfded4d248 job_id=03000000
+[2026-12-04 13:57:09,977 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=ec7480567bc8f2a627b55d8456069192b123ccdff0f72668a023a82b job_id=11000000
+[2026-12-04 13:57:09,977 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=7501dd3ef4e70156b5cf70b40b9c0d739f01743409c11efc9bfde286 job_id=03000000
+[2026-12-04 13:57:09,977 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=f4548df008314598f44c2d142e7ef49cd1f4a90ec5d8b306d5d58c26 job_id=11000000
+[2026-12-04 13:57:09,977 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,977 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=e51d99a091a937cf34e9b4519b011f365cddb18b2bf82d4ecd5dc257 job_id=11000000
+[2026-12-04 13:57:09,978 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=5f3f59925800bf732b6505676af7eecf15f613fe2ca5161fc91aac80 job_id=11000000
+[2026-12-04 13:57:09,978 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=6bbaafd0a9dae97a4a634449e19e1bb2d509a7cb451bfe950d68b993 job_id=03000000
+[2026-12-04 13:57:09,978 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,978 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=0e2f0ce88916f5f3b3d514809f96a0d9e74a04b65fbf9ba2b37aa083 job_id=11000000
+[2026-12-04 13:57:09,978 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=c2b8e8ab411509da50516e819b3780ad46f58d12fad7adda46a5c535 job_id=11000000
+[2026-12-04 13:57:09,979 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,979 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=8938e6f827fbeba1b2ae19ef90327f3ae640d081f945aec915af2427 job_id=11000000
+[2026-12-04 13:57:09,979 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,979 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=b501985b0d4a39b8dd02e9721e781a92d2a3d138f6046a8977e2766c job_id=11000000
+[2026-12-04 13:57:09,980 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,980 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,980 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,980 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=6aaa11c9f5ac543d75609c379154790fa64065bd3d86236d37a2f903 job_id=03000000
+[2026-12-04 13:57:09,980 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,980 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,980 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,980 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=3fd011f56333fab397c82c1cdca1b828abc97073c1e0db3105c0abc2 job_id=03000000
+[2026-12-04 13:57:09,980 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,980 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=bf75b2e3c36e3eca1e00002c4ee79be2e2448120038293c89712d942 job_id=11000000
+[2026-12-04 13:57:09,981 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=b42b2691c327827e59183d6f09a866a7abde515f37a53b78b16b377b job_id=03000000
+[2026-12-04 13:57:09,981 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,981 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,981 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,981 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=78b117dc689d64e79bce8f8dcec92e114815a7c2b8d266eab4163fc8 job_id=11000000
+[2026-12-04 13:57:09,981 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=1a103cac01848a715f0cc4555d3da9234735fc67ae95cfeb9fbfc5a1 job_id=11000000
+[2026-12-04 13:57:09,981 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,981 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=e2e56586f275e3d9353fce8f42f9a386a0fa264afecde0a676b2db26 job_id=11000000
+[2026-12-04 13:57:09,982 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,982 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=e23541561f4e8480cf4e465d3f1c8d8cba177e57bec025fa9a4803d2 job_id=11000000
+[2026-12-04 13:57:09,982 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,982 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,983 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,983 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=c8fec29baed8aab01ed87735e37eac7544a46e6e3419e12ff9e57bde job_id=03000000
+[2026-12-04 13:57:09,983 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,983 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=14225183cfacbb0238d78c9cc305d1ce52a292f823aa34003581cfd3 job_id=11000000
+[2026-12-04 13:57:09,983 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,983 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=7c20883d812bf660a33a1a7f18bf946ff4fad0dfa2d9f5c206db1c52 job_id=03000000
+[2026-12-04 13:57:09,983 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,983 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=c1fee6df79f9ef0fbad3adaf7c58515506c8f50c801050f842caa071 job_id=03000000
+[2026-12-04 13:57:09,983 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=78ef88513f4d7c0e31643180ca27b06f89e04f0607855d59becd05a6 job_id=11000000
+[2026-12-04 13:57:09,984 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,984 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=5f12846c7ace62d9e3a379b80a987cc49aea5d224aa0ca6fcdf94e35 job_id=11000000
+[2026-12-04 13:57:09,984 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,984 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=e7cd0f4840999135d7d29f4765ab303fe890d5976788e8376d220386 job_id=11000000
+[2026-12-04 13:57:09,984 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=9c06f78385ddcf00ba1392b7e3e8e43bd013df2ec94bf2e2de5f3e88 job_id=11000000
+[2026-12-04 13:57:09,984 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=4c15ae8ed038c012380651064e99c7a7cec9b322e61db1b5ca547205 job_id=11000000
+[2026-12-04 13:57:09,984 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,985 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=a471fa609fc1636259be9cec8a71d7eaca67083d68501ed7cd49d35f job_id=11000000
+[2026-12-04 13:57:09,985 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=6d6471038d34b64ced9c9e2a9b11becb296beed2858b4dc591b0a0e7 job_id=03000000
+[2026-12-04 13:57:09,985 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=e3d975c8873ec9bbdd8d79235b7f5831ca9eabf1d28e5c79f1ca8f3b job_id=11000000
+[2026-12-04 13:57:09,985 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,985 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,985 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,986 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,986 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=be02fe4c985db0a8fccc22677686e098db0f0a81cd6b7205b4b04d74 job_id=03000000
+[2026-12-04 13:57:09,986 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,986 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,986 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,986 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=71fd40c93c28d13c855ae47989cbce4364f706b0a42b36658957341c job_id=11000000
+[2026-12-04 13:57:09,986 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=bff8e37e9111de47d80dc92e12aee4ac1ff8c963964586d95a85e0d2 job_id=11000000
+[2026-12-04 13:57:09,986 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,987 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=8d4d03f1f9141ecdc3412cd6123e4ba6e79299f1da64d68935b701de job_id=11000000
+[2026-12-04 13:57:09,987 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=89781da88b41c1839f342b1cb82ffdde3641daedb3193f71616e1afa job_id=11000000
+[2026-12-04 13:57:09,987 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,987 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,987 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,988 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,988 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,988 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,989 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=a4c272527d6aee99dd8f06899010f223002dc79a241c803199e8e7f2 job_id=11000000
+[2026-12-04 13:57:09,989 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=efacb5f1d6d5c1af6596a7b1a46abd528f55a8ece215053cb15932c0 job_id=11000000
+[2026-12-04 13:57:09,989 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=c4bbd41582bc23657f2bb5738167f4d29bee446d4a98d662f6b0262c job_id=11000000
+[2026-12-04 13:57:09,989 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,989 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=5779a4eefcb86b4e1a8291e27adc882c7892dc8d0c165bb0b2e332ba job_id=03000000
+[2026-12-04 13:57:09,989 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,989 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=46720afe683bdc46061e373acfcdfdfedb91a18758201a94e72042b2 job_id=11000000
+[2026-12-04 13:57:09,990 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=b7ba0f43dc00648710b202d441f7d853c8c0afcd231980d1d26358aa job_id=11000000
+[2026-12-04 13:57:09,992 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,992 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,992 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,992 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,992 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,993 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=f91936cb193e0a9f9f8deecc47e0e8629755b78dfdd3ea1c8f0d202f job_id=11000000
+[2026-12-04 13:57:09,993 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=5742f46d3e1eb276e55b3296c521685e3496269f55a3880265eadb17 job_id=11000000
+[2026-12-04 13:57:09,993 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=b2a379e5dade52b3a4ad42c3b0c4126dd12a6e376bb2b1bf0ef2c56a job_id=11000000
+[2026-12-04 13:57:09,993 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=53aed2152d2ef9dbeb3c427cd9256d213c4ebf322f096b0dceb19f59 job_id=11000000
+[2026-12-04 13:57:09,994 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=aa7451211eaeddadcaab7940da9fdb7e0cb13cd829a3890001577bb1 job_id=11000000
+[2026-12-04 13:57:09,994 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=332146c89bf593c683ba05932df2bd1b6c2765064a5658c5ee920e17 job_id=03000000
+[2026-12-04 13:57:09,994 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=78b884f56416e3fb25baf550a6278d3d199b2bf059de6dd14cf6ede5 job_id=03000000
+[2026-12-04 13:57:09,995 I 1118114 1118114] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=1, has_creation_task_exception=false worker_id=6bb0420126f6a3cfd7e2bf3c201140160d47189f0f1441d1b0577f49 job_id=11000000
+[2026-12-04 13:57:09,995 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,996 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,997 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,997 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,998 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:09,998 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:10,000 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:10,001 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:10,010 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:10,014 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:10,021 W 1118114 1118141] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-04 13:57:10,776 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.181 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:10,779 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.217 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:10,783 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=03000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=4b587c567b65e3bd6aa7974f10fca404f2b5b15b7cd8d5bc24160ec2
+[2026-12-04 13:57:10,783 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0e000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:10,783 I 1118114 1118114] (raylet) subscriber.cc:325: A worker is dead. subscription_failure_callback will be invoked. Publisher id: 03000000ffffffffffffffffffffffffffffffffffffffffffffffff
+[2026-12-04 13:57:10,783 I 1118114 1118114] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=03000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:10,783 I 1118114 1118114] (raylet) subscriber.cc:325: A worker is dead. subscription_failure_callback will be invoked. Publisher id: 0e000000ffffffffffffffffffffffffffffffffffffffffffffffff
+[2026-12-04 13:57:10,783 I 1118114 1118114] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0e000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:10,791 I 1118114 1118114] (raylet) worker_pool.cc:811: Job 02000000 already started in worker pool.
+[2026-12-04 13:57:11,314 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.217 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,314 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.217 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,314 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.217 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,314 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.217 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,314 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.217 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,314 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.217 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,314 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.217 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0f000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0c000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=12000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0b000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0d000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=11000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0f000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0c000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=10000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=12000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0b000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0d000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=11000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,315 I 1118114 1118114] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=10000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=f48d9a3d41901902ab6088611b2c6b3170c148e40a49f405c954b1f8
+[2026-12-04 13:57:11,780 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.181 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,780 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.181 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,780 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.181 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,780 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.181 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,780 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.181 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,781 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0a000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=4b587c567b65e3bd6aa7974f10fca404f2b5b15b7cd8d5bc24160ec2
+[2026-12-04 13:57:11,781 W 1118114 1118114] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.2.181 has been unavailable for more than 1 seconds
+[2026-12-04 13:57:11,781 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=08000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=4b587c567b65e3bd6aa7974f10fca404f2b5b15b7cd8d5bc24160ec2
+[2026-12-04 13:57:11,781 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=07000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=4b587c567b65e3bd6aa7974f10fca404f2b5b15b7cd8d5bc24160ec2
+[2026-12-04 13:57:11,781 I 1118114 1118114] (raylet) subscriber.cc:325: A worker is dead. subscription_failure_callback will be invoked. Publisher id: 0a000000ffffffffffffffffffffffffffffffffffffffffffffffff
+[2026-12-04 13:57:11,781 I 1118114 1118114] (raylet) subscriber.cc:325: A worker is dead. subscription_failure_callback will be invoked. Publisher id: 08000000ffffffffffffffffffffffffffffffffffffffffffffffff
+[2026-12-04 13:57:11,781 I 1118114 1118114] (raylet) subscriber.cc:325: A worker is dead. subscription_failure_callback will be invoked. Publisher id: 07000000ffffffffffffffffffffffffffffffffffffffffffffffff
+[2026-12-04 13:57:11,781 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=09000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=4b587c567b65e3bd6aa7974f10fca404f2b5b15b7cd8d5bc24160ec2
+[2026-12-04 13:57:11,781 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=04000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=4b587c567b65e3bd6aa7974f10fca404f2b5b15b7cd8d5bc24160ec2
+[2026-12-04 13:57:11,782 I 1118114 1118114] (raylet) subscriber.cc:325: A worker is dead. subscription_failure_callback will be invoked. Publisher id: 09000000ffffffffffffffffffffffffffffffffffffffffffffffff
+[2026-12-04 13:57:11,782 I 1118114 1118114] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=05000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=4b587c567b65e3bd6aa7974f10fca404f2b5b15b7cd8d5bc24160ec2
+[2026-12-04 13:57:11,782 I 1118114 1118114] (raylet) subscriber.cc:325: A worker is dead. subscription_failure_callback will be invoked. Publisher id: 04000000ffffffffffffffffffffffffffffffffffffffffffffffff
+[2026-12-04 13:57:11,782 I 1118114 1118114] (raylet) subscriber.cc:325: A worker is dead. subscription_failure_callback will be invoked. Publisher id: 05000000ffffffffffffffffffffffffffffffffffffffffffffffff
+[2026-12-04 13:57:11,906 W 1118114 1118184] (raylet) memory_monitor_utils.cc:437: Got negative used memory for cgroup -1, setting it to zero
+[2026-12-04 13:57:16,910 W 1118114 1118184] (raylet) memory_monitor_utils.cc:437: Got negative used memory for cgroup -1, setting it to zero
+[2026-12-04 13:57:18,558 I 1118114 1118114] (raylet) ray_syncer_bidi_reactor_base.h:243: Failed to read a message from node: 00000000000000000000000000000000000000000000000000000000
+[2026-12-04 13:57:20,559 I 1118114 1118114] (raylet) ray_syncer.cc:108: Connection to the node was broken, reconnecting. node_id=00000000000000000000000000000000000000000000000000000000
+[2026-12-04 13:57:20,559 I 1118114 1118114] (raylet) ray_syncer_bidi_reactor_base.h:243: Failed to read a message from node: 00000000000000000000000000000000000000000000000000000000
+
+2026-12-04 13:57:23,166	ERR scripts.py:128 -- ----- END raylet.out tail (exit code(s)=-9 (signal 9)) -----
+2026-12-04 13:57:23,166	ERR scripts.py:1315 -- Remaining processes will be killed.

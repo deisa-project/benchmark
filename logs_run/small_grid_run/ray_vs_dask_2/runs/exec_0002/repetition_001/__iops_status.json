@@ -1,0 +1,21 @@
+{
+  "status": "SUCCEEDED",
+  "error": null,
+  "end_time": "2026-12-04 10:13:13",
+  "cached": false,
+  "duration_seconds": null,
+  "metrics": {
+    "time_pycall": 7.387730836868286,
+    "time_simulation_init": 8.57483,
+    "time_bridge_init": 1.64431,
+    "time_full_simulation": 42.4668,
+    "time_analytics": 47.37125325202942,
+    "time_hyperblock": 106.19114422798157,
+    "time_checkpoint": 9.217662572860718,
+    "time_diagnostics": 178.5803439617157,
+    "time_pca": 6.4802093505859375,
+    "time_total": 52.6859
+  },
+  "submission_time": "2026-12-04 10:09:41",
+  "job_start": null
+}

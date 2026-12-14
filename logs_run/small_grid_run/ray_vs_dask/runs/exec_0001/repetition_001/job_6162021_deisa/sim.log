@@ -1,0 +1,480 @@
+==========================================
+      GYSELA DEISA BENCH MINI APP         
+==========================================
+[12:58:36][Decl'HDF5] *** info: Plugin loaded successfully
+[12:58:36][Decl'HDF5] *** info: Plugin loaded successfully
+[12:58:36][Decl'HDF5] *** info: Plugin loaded successfully
+[12:58:36][Decl'HDF5] *** info: Plugin loaded successfully
+[12:58:36][Decl'HDF5] *** info: Plugin loaded successfully
+[12:58:36][Decl'HDF5] *** info: Plugin loaded successfully
+[12:58:36][Decl'HDF5] *** info: Plugin loaded successfully
+[12:58:36][Decl'HDF5] *** info: Plugin loaded successfully
+[12:58:36][MPI 000007][MPI] *** info: Plugin loaded successfully
+[12:58:36][MPI 000004][MPI] *** info: Plugin loaded successfully
+[12:58:36][MPI 000005][MPI] *** info: Plugin loaded successfully
+[12:58:36][MPI 000006][MPI] *** info: Plugin loaded successfully
+[12:58:36][MPI 000001][MPI] *** info: Plugin loaded successfully
+[12:58:36][MPI 000003][MPI] *** info: Plugin loaded successfully
+[12:58:36][MPI 000002][MPI] *** info: Plugin loaded successfully
+[12:58:36][MPI 000000][MPI] *** info: Plugin loaded successfully
+[12:58:36][MPI 000005][PDI] *** info: Initialization successful
+[12:58:36][MPI 000004][PDI] *** info: Initialization successful
+[12:58:36][MPI 000007][PDI] *** info: Initialization successful
+[12:58:36][MPI 000002][PDI] *** info: Initialization successful
+[12:58:36][MPI 000003][PDI] *** info: Initialization successful
+[12:58:36][MPI 000001][PDI] *** info: Initialization successful
+[12:58:36][MPI 000006][PDI] *** info: Initialization successful
+[12:58:36][MPI 000000][PDI] *** info: Initialization successful
+Input fdistribu file name: none
+case: landau_damping
+------ iteration 0 - 4.5846617221832275 ------
+[gantt] timestep=0 time=1796385523.714651
+--------------------------timestep: 0 -----
+------ iteration 1 - 5.020936965942383 ------
+[gantt] timestep=1 time=1796385524.150924
+------ iteration 2 - 5.240987539291382 ------
+[gantt] timestep=2 time=1796385524.370975
+------ iteration 3 - 6.33355188369751 ------
+[gantt] timestep=3 time=1796385525.463539
+------ iteration 4 - 6.523677349090576 ------
+[gantt] timestep=4 time=1796385525.653662
+------ iteration 5 - 6.758551120758057 ------
+[gantt] timestep=5 time=1796385525.888536
+------ iteration 6 - 6.942807912826538 ------
+[gantt] timestep=6 time=1796385526.072792
+------ iteration 7 - 7.152166128158569 ------
+[gantt] timestep=7 time=1796385526.282151
+------ iteration 8 - 7.3304123878479 ------
+[gantt] timestep=8 time=1796385526.460399
+------ iteration 9 - 7.5344648361206055 ------
+[gantt] timestep=9 time=1796385526.664450
+------ iteration 10 - 7.703567266464233 ------
+[gantt] timestep=10 time=1796385526.833553
+--------------------------timestep: 10 -----
+------ iteration 11 - 7.895731687545776 ------
+[gantt] timestep=11 time=1796385527.025716
+------ iteration 12 - 8.069590330123901 ------
+[gantt] timestep=12 time=1796385527.199575
+------ iteration 13 - 8.2696533203125 ------
+[gantt] timestep=13 time=1796385527.399638
+------ iteration 14 - 8.438254356384277 ------
+[gantt] timestep=14 time=1796385527.568240
+------ iteration 15 - 8.634387969970703 ------
+[gantt] timestep=15 time=1796385527.764374
+------ iteration 16 - 8.80201768875122 ------
+[gantt] timestep=16 time=1796385527.932006
+------ iteration 17 - 8.990513324737549 ------
+[gantt] timestep=17 time=1796385528.120498
+------ iteration 18 - 9.156153440475464 ------
+[gantt] timestep=18 time=1796385528.286138
+------ iteration 19 - 9.34192681312561 ------
+[gantt] timestep=19 time=1796385528.471912
+------ iteration 20 - 9.509326219558716 ------
+[gantt] timestep=20 time=1796385528.639312
+--------------------------timestep: 20 -----
+------ iteration 21 - 9.699928998947144 ------
+[gantt] timestep=21 time=1796385528.829912
+------ iteration 22 - 9.86763334274292 ------
+[gantt] timestep=22 time=1796385528.997618
+------ iteration 23 - 10.053344249725342 ------
+[gantt] timestep=23 time=1796385529.183326
+------ iteration 24 - 10.222699880599976 ------
+[gantt] timestep=24 time=1796385529.352684
+------ iteration 25 - 10.41294813156128 ------
+[gantt] timestep=25 time=1796385529.542933
+------ iteration 26 - 10.576652765274048 ------
+[gantt] timestep=26 time=1796385529.706641
+------ iteration 27 - 10.762753009796143 ------
+[gantt] timestep=27 time=1796385529.892735
+------ iteration 28 - 10.924700736999512 ------
+[gantt] timestep=28 time=1796385530.054683
+------ iteration 29 - 11.11594033241272 ------
+[gantt] timestep=29 time=1796385530.245926
+------ iteration 30 - 11.279098272323608 ------
+[gantt] timestep=30 time=1796385530.409090
+--------------------------timestep: 30 -----
+------ iteration 31 - 11.46339201927185 ------
+[gantt] timestep=31 time=1796385530.593373
+------ iteration 32 - 11.627999544143677 ------
+[gantt] timestep=32 time=1796385530.757984
+------ iteration 33 - 11.812318325042725 ------
+[gantt] timestep=33 time=1796385530.942302
+------ iteration 34 - 11.974020004272461 ------
+[gantt] timestep=34 time=1796385531.104004
+------ iteration 35 - 12.158778667449951 ------
+[gantt] timestep=35 time=1796385531.288760
+------ iteration 36 - 12.320249080657959 ------
+[gantt] timestep=36 time=1796385531.450232
+------ iteration 37 - 12.512145042419434 ------
+[gantt] timestep=37 time=1796385531.642128
+------ iteration 38 - 12.675508975982666 ------
+[gantt] timestep=38 time=1796385531.805492
+------ iteration 39 - 12.860969066619873 ------
+[gantt] timestep=39 time=1796385531.990951
+------ iteration 40 - 13.022341966629028 ------
+[gantt] timestep=40 time=1796385532.152324
+--------------------------timestep: 40 -----
+------ iteration 41 - 13.214987993240356 ------
+[gantt] timestep=41 time=1796385532.344970
+------ iteration 42 - 13.386579751968384 ------
+[gantt] timestep=42 time=1796385532.516565
+------ iteration 43 - 13.573199033737183 ------
+[gantt] timestep=43 time=1796385532.703184
+------ iteration 44 - 13.74001407623291 ------
+[gantt] timestep=44 time=1796385532.869998
+------ iteration 45 - 13.924456357955933 ------
+[gantt] timestep=45 time=1796385533.054444
+------ iteration 46 - 14.086854219436646 ------
+[gantt] timestep=46 time=1796385533.216841
+------ iteration 47 - 14.27621579170227 ------
+[gantt] timestep=47 time=1796385533.406198
+------ iteration 48 - 14.437831401824951 ------
+[gantt] timestep=48 time=1796385533.567816
+------ iteration 49 - 14.628504276275635 ------
+[gantt] timestep=49 time=1796385533.758488
+------ iteration 50 - 14.792334794998169 ------
+[gantt] timestep=50 time=1796385533.922320
+--------------------------timestep: 50 -----
+------ iteration 51 - 14.976733922958374 ------
+[gantt] timestep=51 time=1796385534.106717
+------ iteration 52 - 15.139473676681519 ------
+[gantt] timestep=52 time=1796385534.269458
+------ iteration 53 - 15.325371026992798 ------
+[gantt] timestep=53 time=1796385534.455355
+------ iteration 54 - 15.48631238937378 ------
+[gantt] timestep=54 time=1796385534.616299
+------ iteration 55 - 15.67480754852295 ------
+[gantt] timestep=55 time=1796385534.804790
+------ iteration 56 - 15.837794065475464 ------
+[gantt] timestep=56 time=1796385534.967780
+------ iteration 57 - 16.028655529022217 ------
+[gantt] timestep=57 time=1796385535.158641
+------ iteration 58 - 16.19165825843811 ------
+[gantt] timestep=58 time=1796385535.321642
+------ iteration 59 - 16.38564682006836 ------
+[gantt] timestep=59 time=1796385535.515630
+------ iteration 60 - 16.553799390792847 ------
+[gantt] timestep=60 time=1796385535.683784
+--------------------------timestep: 60 -----
+------ iteration 61 - 16.7470486164093 ------
+[gantt] timestep=61 time=1796385535.877034
+------ iteration 62 - 16.90816307067871 ------
+[gantt] timestep=62 time=1796385536.038147
+------ iteration 63 - 17.118322134017944 ------
+[gantt] timestep=63 time=1796385536.248309
+------ iteration 64 - 17.283432006835938 ------
+[gantt] timestep=64 time=1796385536.413420
+------ iteration 65 - 17.470143795013428 ------
+[gantt] timestep=65 time=1796385536.600128
+------ iteration 66 - 17.631720304489136 ------
+[gantt] timestep=66 time=1796385536.761709
+------ iteration 67 - 17.818076610565186 ------
+[gantt] timestep=67 time=1796385536.948059
+------ iteration 68 - 17.980095863342285 ------
+[gantt] timestep=68 time=1796385537.110189
+------ iteration 69 - 18.172390460968018 ------
+[gantt] timestep=69 time=1796385537.302375
+------ iteration 70 - 18.333994150161743 ------
+[gantt] timestep=70 time=1796385537.463980
+--------------------------timestep: 70 -----
+------ iteration 71 - 18.521509170532227 ------
+[gantt] timestep=71 time=1796385537.651491
+------ iteration 72 - 18.68553352355957 ------
+[gantt] timestep=72 time=1796385537.815519
+------ iteration 73 - 18.878129482269287 ------
+[gantt] timestep=73 time=1796385538.008115
+------ iteration 74 - 19.039889574050903 ------
+[gantt] timestep=74 time=1796385538.169877
+------ iteration 75 - 19.228492259979248 ------
+[gantt] timestep=75 time=1796385538.358479
+------ iteration 76 - 19.3918399810791 ------
+[gantt] timestep=76 time=1796385538.521825
+------ iteration 77 - 19.581840991973877 ------
+[gantt] timestep=77 time=1796385538.711826
+------ iteration 78 - 19.749432802200317 ------
+[gantt] timestep=78 time=1796385538.879419
+------ iteration 79 - 19.938044548034668 ------
+[gantt] timestep=79 time=1796385539.068027
+------ iteration 80 - 20.10331392288208 ------
+[gantt] timestep=80 time=1796385539.233299
+--------------------------timestep: 80 -----
+------ iteration 81 - 20.2921884059906 ------
+[gantt] timestep=81 time=1796385539.422175
+------ iteration 82 - 20.456841945648193 ------
+[gantt] timestep=82 time=1796385539.586831
+------ iteration 83 - 20.643603801727295 ------
+[gantt] timestep=83 time=1796385539.773587
+------ iteration 84 - 20.809921264648438 ------
+[gantt] timestep=84 time=1796385539.939907
+------ iteration 85 - 20.999321937561035 ------
+[gantt] timestep=85 time=1796385540.129306
+------ iteration 86 - 21.16297459602356 ------
+[gantt] timestep=86 time=1796385540.292961
+------ iteration 87 - 21.35387873649597 ------
+[gantt] timestep=87 time=1796385540.483863
+------ iteration 88 - 21.51784873008728 ------
+[gantt] timestep=88 time=1796385540.647835
+------ iteration 89 - 21.710272312164307 ------
+[gantt] timestep=89 time=1796385540.840257
+------ iteration 90 - 21.873393535614014 ------
+[gantt] timestep=90 time=1796385541.003378
+--------------------------timestep: 90 -----
+------ iteration 91 - 22.06236696243286 ------
+[gantt] timestep=91 time=1796385541.192348
+------ iteration 92 - 22.225019454956055 ------
+[gantt] timestep=92 time=1796385541.355004
+------ iteration 93 - 22.421729803085327 ------
+[gantt] timestep=93 time=1796385541.551713
+------ iteration 94 - 22.585513591766357 ------
+[gantt] timestep=94 time=1796385541.715500
+------ iteration 95 - 22.776646375656128 ------
+[gantt] timestep=95 time=1796385541.906628
+------ iteration 96 - 22.944181442260742 ------
+[gantt] timestep=96 time=1796385542.074166
+------ iteration 97 - 23.129810094833374 ------
+[gantt] timestep=97 time=1796385542.259792
+------ iteration 98 - 23.293113708496094 ------
+[gantt] timestep=98 time=1796385542.423100
+------ iteration 99 - 23.480010986328125 ------
+[gantt] timestep=99 time=1796385542.609994
+------ iteration 100 - 23.644259452819824 ------
+[gantt] timestep=100 time=1796385542.774246
+--------------------------timestep: 100 -----
+------ iteration 101 - 23.836385250091553 ------
+[gantt] timestep=101 time=1796385542.966372
+------ iteration 102 - 24.000308990478516 ------
+[gantt] timestep=102 time=1796385543.130295
+------ iteration 103 - 24.18842625617981 ------
+[gantt] timestep=103 time=1796385543.318407
+------ iteration 104 - 24.353617191314697 ------
+[gantt] timestep=104 time=1796385543.483602
+------ iteration 105 - 24.542340755462646 ------
+[gantt] timestep=105 time=1796385543.672326
+------ iteration 106 - 24.70678400993347 ------
+[gantt] timestep=106 time=1796385543.836770
+------ iteration 107 - 24.89512801170349 ------
+[gantt] timestep=107 time=1796385544.025110
+------ iteration 108 - 25.060954093933105 ------
+[gantt] timestep=108 time=1796385544.190943
+------ iteration 109 - 25.2565495967865 ------
+[gantt] timestep=109 time=1796385544.386535
+------ iteration 110 - 25.42095923423767 ------
+[gantt] timestep=110 time=1796385544.550946
+--------------------------timestep: 110 -----
+------ iteration 111 - 25.60647225379944 ------
+[gantt] timestep=111 time=1796385544.736457
+------ iteration 112 - 25.769704341888428 ------
+[gantt] timestep=112 time=1796385544.899690
+------ iteration 113 - 25.962587356567383 ------
+[gantt] timestep=113 time=1796385545.092572
+------ iteration 114 - 26.129883766174316 ------
+[gantt] timestep=114 time=1796385545.259871
+------ iteration 115 - 26.319757223129272 ------
+[gantt] timestep=115 time=1796385545.449742
+------ iteration 116 - 26.483074426651 ------
+[gantt] timestep=116 time=1796385545.613060
+------ iteration 117 - 26.67639970779419 ------
+[gantt] timestep=117 time=1796385545.806385
+------ iteration 118 - 26.83813977241516 ------
+[gantt] timestep=118 time=1796385545.968126
+------ iteration 119 - 27.028279542922974 ------
+[gantt] timestep=119 time=1796385546.158264
+------ iteration 120 - 27.19390845298767 ------
+[gantt] timestep=120 time=1796385546.323894
+--------------------------timestep: 120 -----
+------ iteration 121 - 27.38499164581299 ------
+[gantt] timestep=121 time=1796385546.514977
+------ iteration 122 - 27.54818630218506 ------
+[gantt] timestep=122 time=1796385546.678172
+------ iteration 123 - 27.736843824386597 ------
+[gantt] timestep=123 time=1796385546.866827
+------ iteration 124 - 27.902640342712402 ------
+[gantt] timestep=124 time=1796385547.032624
+------ iteration 125 - 28.09345841407776 ------
+[gantt] timestep=125 time=1796385547.223444
+------ iteration 126 - 28.260820865631104 ------
+[gantt] timestep=126 time=1796385547.390807
+------ iteration 127 - 28.444705963134766 ------
+[gantt] timestep=127 time=1796385547.574689
+------ iteration 128 - 28.609984636306763 ------
+[gantt] timestep=128 time=1796385547.739973
+------ iteration 129 - 28.80887198448181 ------
+[gantt] timestep=129 time=1796385547.938856
+------ iteration 130 - 28.974137783050537 ------
+[gantt] timestep=130 time=1796385548.104125
+--------------------------timestep: 130 -----
+------ iteration 131 - 29.16513705253601 ------
+[gantt] timestep=131 time=1796385548.295124
+------ iteration 132 - 29.334885120391846 ------
+[gantt] timestep=132 time=1796385548.464871
+------ iteration 133 - 29.527753114700317 ------
+[gantt] timestep=133 time=1796385548.657736
+------ iteration 134 - 29.690795421600342 ------
+[gantt] timestep=134 time=1796385548.820781
+------ iteration 135 - 29.880502700805664 ------
+[gantt] timestep=135 time=1796385549.010486
+------ iteration 136 - 30.04623794555664 ------
+[gantt] timestep=136 time=1796385549.176221
+------ iteration 137 - 30.23521852493286 ------
+[gantt] timestep=137 time=1796385549.365201
+------ iteration 138 - 30.401636838912964 ------
+[gantt] timestep=138 time=1796385549.531646
+------ iteration 139 - 30.59076499938965 ------
+[gantt] timestep=139 time=1796385549.720751
+------ iteration 140 - 30.755317449569702 ------
+[gantt] timestep=140 time=1796385549.885303
+--------------------------timestep: 140 -----
+------ iteration 141 - 30.954270839691162 ------
+[gantt] timestep=141 time=1796385550.084258
+------ iteration 142 - 31.11863946914673 ------
+[gantt] timestep=142 time=1796385550.248627
+------ iteration 143 - 31.310506105422974 ------
+[gantt] timestep=143 time=1796385550.440490
+------ iteration 144 - 31.474579095840454 ------
+[gantt] timestep=144 time=1796385550.604568
+------ iteration 145 - 31.663641691207886 ------
+[gantt] timestep=145 time=1796385550.793625
+------ iteration 146 - 31.827951192855835 ------
+[gantt] timestep=146 time=1796385550.957938
+------ iteration 147 - 32.02084684371948 ------
+[gantt] timestep=147 time=1796385551.150835
+------ iteration 148 - 32.19030404090881 ------
+[gantt] timestep=148 time=1796385551.320289
+------ iteration 149 - 32.441049337387085 ------
+[gantt] timestep=149 time=1796385551.571032
+------ iteration 150 - 32.60889005661011 ------
+[gantt] timestep=150 time=1796385551.738875
+--------------------------timestep: 150 -----
+------ iteration 151 - 32.812798261642456 ------
+[gantt] timestep=151 time=1796385551.942786
+------ iteration 152 - 32.97590613365173 ------
+[gantt] timestep=152 time=1796385552.105895
+------ iteration 153 - 33.166839361190796 ------
+[gantt] timestep=153 time=1796385552.296824
+------ iteration 154 - 33.32991313934326 ------
+[gantt] timestep=154 time=1796385552.459898
+------ iteration 155 - 33.52138376235962 ------
+[gantt] timestep=155 time=1796385552.651370
+------ iteration 156 - 33.68745946884155 ------
+[gantt] timestep=156 time=1796385552.817453
+------ iteration 157 - 33.8987557888031 ------
+[gantt] timestep=157 time=1796385553.028740
+------ iteration 158 - 34.06372928619385 ------
+[gantt] timestep=158 time=1796385553.193714
+------ iteration 159 - 34.260329723358154 ------
+[gantt] timestep=159 time=1796385553.390313
+------ iteration 160 - 34.42507195472717 ------
+[gantt] timestep=160 time=1796385553.555060
+--------------------------timestep: 160 -----
+------ iteration 161 - 34.61780834197998 ------
+[gantt] timestep=161 time=1796385553.747790
+------ iteration 162 - 34.7809739112854 ------
+[gantt] timestep=162 time=1796385553.910961
+------ iteration 163 - 34.97251296043396 ------
+[gantt] timestep=163 time=1796385554.102496
+------ iteration 164 - 35.13650822639465 ------
+[gantt] timestep=164 time=1796385554.266493
+------ iteration 165 - 35.32398438453674 ------
+[gantt] timestep=165 time=1796385554.453966
+------ iteration 166 - 35.4877769947052 ------
+[gantt] timestep=166 time=1796385554.617760
+------ iteration 167 - 35.68462109565735 ------
+[gantt] timestep=167 time=1796385554.814609
+------ iteration 168 - 35.85212540626526 ------
+[gantt] timestep=168 time=1796385554.982112
+------ iteration 169 - 36.04144906997681 ------
+[gantt] timestep=169 time=1796385555.171431
+------ iteration 170 - 36.20815134048462 ------
+[gantt] timestep=170 time=1796385555.338136
+--------------------------timestep: 170 -----
+------ iteration 171 - 36.397937536239624 ------
+[gantt] timestep=171 time=1796385555.527921
+------ iteration 172 - 36.561721324920654 ------
+[gantt] timestep=172 time=1796385555.691707
+------ iteration 173 - 36.75409960746765 ------
+[gantt] timestep=173 time=1796385555.884091
+------ iteration 174 - 36.918800830841064 ------
+[gantt] timestep=174 time=1796385556.048789
+------ iteration 175 - 37.11246180534363 ------
+[gantt] timestep=175 time=1796385556.242446
+------ iteration 176 - 37.27691149711609 ------
+[gantt] timestep=176 time=1796385556.406898
+------ iteration 177 - 37.46851468086243 ------
+[gantt] timestep=177 time=1796385556.598499
+------ iteration 178 - 37.63460040092468 ------
+[gantt] timestep=178 time=1796385556.764587
+------ iteration 179 - 37.825541496276855 ------
+[gantt] timestep=179 time=1796385556.955526
+------ iteration 180 - 37.99172592163086 ------
+[gantt] timestep=180 time=1796385557.121712
+--------------------------timestep: 180 -----
+------ iteration 181 - 38.17847943305969 ------
+[gantt] timestep=181 time=1796385557.308462
+------ iteration 182 - 38.347172498703 ------
+[gantt] timestep=182 time=1796385557.477157
+------ iteration 183 - 38.53611660003662 ------
+[gantt] timestep=183 time=1796385557.666101
+------ iteration 184 - 38.69978404045105 ------
+[gantt] timestep=184 time=1796385557.829770
+------ iteration 185 - 38.89023995399475 ------
+[gantt] timestep=185 time=1796385558.020225
+------ iteration 186 - 39.0583975315094 ------
+[gantt] timestep=186 time=1796385558.188383
+------ iteration 187 - 39.24600672721863 ------
+[gantt] timestep=187 time=1796385558.375991
+------ iteration 188 - 39.410478830337524 ------
+[gantt] timestep=188 time=1796385558.540466
+------ iteration 189 - 39.60268235206604 ------
+[gantt] timestep=189 time=1796385558.732665
+------ iteration 190 - 39.76857352256775 ------
+[gantt] timestep=190 time=1796385558.898560
+--------------------------timestep: 190 -----
+------ iteration 191 - 39.956226110458374 ------
+[gantt] timestep=191 time=1796385559.086207
+------ iteration 192 - 40.12190103530884 ------
+[gantt] timestep=192 time=1796385559.251887
+------ iteration 193 - 40.3140287399292 ------
+[gantt] timestep=193 time=1796385559.444014
+------ iteration 194 - 40.47903776168823 ------
+[gantt] timestep=194 time=1796385559.609023
+------ iteration 195 - 40.670968770980835 ------
+[gantt] timestep=195 time=1796385559.800952
+------ iteration 196 - 40.834495306015015 ------
+[gantt] timestep=196 time=1796385559.964482
+------ iteration 197 - 41.02218270301819 ------
+[gantt] timestep=197 time=1796385560.152166
+------ iteration 198 - 41.188273906707764 ------
+[gantt] timestep=198 time=1796385560.318260
+------ iteration 199 - 41.37753343582153 ------
+[gantt] timestep=199 time=1796385560.507520
+[gantt] timestep=200 time=1796385560.674114
+[gantt] end time=1796385560.712884
+[12:59:20][MPI 000001][PDI] *** info: Finalization
+[12:59:20][MPI 000005][PDI] *** info: Finalization
+[12:59:20][MPI 000007][PDI] *** info: Finalization
+[12:59:20][MPI 000002][PDI] *** info: Finalization
+[12:59:20][MPI 000004][PDI] *** info: Finalization
+[12:59:20][MPI 000006][PDI] *** info: Finalization
+[12:59:20][MPI 000003][PDI] *** info: Finalization
+Time pycall: 5.102456331253052
+Time Simulation initialisation: 6.529s
+Time Bridge initialisation: 0.193575s
+Time full simulation: 41.5826s
+Time total: 48.3051s
+[12:59:20][MPI 000000][PDI] *** info: Finalization
+[12:59:20][MPI 000007][MPI] *** info: Closing plugin
+[12:59:20][MPI 000007][Decl'HDF5] *** info: Closing plugin
+[12:59:20][MPI 000006][MPI] *** info: Closing plugin
+[12:59:20][MPI 000006][Decl'HDF5] *** info: Closing plugin
+[12:59:20][MPI 000002][MPI] *** info: Closing plugin
+[12:59:20][MPI 000002][Decl'HDF5] *** info: Closing plugin
+[12:59:20][MPI 000004][MPI] *** info: Closing plugin
+[12:59:20][MPI 000004][Decl'HDF5] *** info: Closing plugin
+[12:59:20][MPI 000005][MPI] *** info: Closing plugin
+[12:59:20][MPI 000005][Decl'HDF5] *** info: Closing plugin
+[12:59:20][MPI 000003][MPI] *** info: Closing plugin
+[12:59:20][MPI 000003][Decl'HDF5] *** info: Closing plugin
+[12:59:20][MPI 000001][MPI] *** info: Closing plugin
+[12:59:20][MPI 000001][Decl'HDF5] *** info: Closing plugin
+[12:59:20][MPI 000000][MPI] *** info: Closing plugin
+[12:59:20][MPI 000000][Decl'HDF5] *** info: Closing plugin

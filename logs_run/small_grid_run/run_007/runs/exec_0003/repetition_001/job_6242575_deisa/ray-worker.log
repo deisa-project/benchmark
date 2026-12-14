@@ -1,0 +1,375 @@
+[Ray WORKER] hostname: g1028 ip: 10.80.1.61
+[Ray WORKER] hostname: g1020 ip: 10.80.1.86
+[Ray WORKER] hostname: g1193 ip: 10.80.3.83
+[Ray WORKER] hostname: g1194 ip: 10.80.3.195
+[Ray WORKER] hostname: g1065 ip: 10.80.1.90
+[Ray WORKER] hostname: g1133 ip: 10.80.0.73
+[Ray WORKER] hostname: g1066 ip: 10.80.1.122
+[Ray WORKER] hostname: g1256 ip: 10.80.2.188
+[Ray WORKER] hostname: g1261 ip: 10.80.2.220
+[Ray WORKER] hostname: g1025 ip: 10.80.1.65
+[Ray WORKER] hostname: g1070 ip: 10.80.0.136
+[Ray WORKER] hostname: g1026 ip: 10.80.1.8
+[Ray WORKER] hostname: g1067 ip: 10.80.0.133
+[Ray WORKER] hostname: g1197 ip: 10.80.1.175
+[Ray WORKER] hostname: g1132 ip: 10.80.0.69
+[Ray WORKER] hostname: g1195 ip: 10.80.3.160
+[Ray WORKER] hostname: g1196 ip: 10.80.1.171
+[Ray WORKER] hostname: g1260 ip: 10.80.2.225
+[Ray WORKER] hostname: g1029 ip: 10.80.0.93
+[Ray WORKER] hostname: g1027 ip: 10.80.0.216
+[Ray WORKER] hostname: g1131 ip: 10.80.0.64
+[Ray WORKER] hostname: g1257 ip: 10.80.2.228
+[Ray WORKER] hostname: g1258 ip: 10.80.1.247
+[Ray WORKER] hostname: g1259 ip: 10.80.2.167
+[Ray WORKER] hostname: g1129 ip: 10.80.0.58
+[Ray WORKER] hostname: g1130 ip: 10.80.0.62
+[Ray WORKER] hostname: g1071 ip: 10.80.1.127
+[Ray WORKER] hostname: g1128 ip: 10.80.0.55
+[Ray WORKER] hostname: g1069 ip: 10.80.0.126
+[Ray WORKER] hostname: g1064 ip: 10.80.0.205
+[Ray WORKER] hostname: g1192 ip: 10.80.3.205
+2026-12-13 19:55:59,772	INFO scripts.py:1101 -- Local node IP: 10.80.1.8
+2026-12-13 19:56:00,010	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:00,011	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:00,011	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:00,011	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:00,011	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:00,011	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:00,011	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:00,011	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:00,011	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,769	INFO scripts.py:1101 -- Local node IP: 10.80.0.93
+2026-12-13 19:56:00,995	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:00,995	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:00,995	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:00,995	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:00,995	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:00,995	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:00,995	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:00,995	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:00,995	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,773	INFO scripts.py:1101 -- Local node IP: 10.80.3.195
+2026-12-13 19:56:01,012	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,013	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,013	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,013	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,013	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,013	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,013	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,013	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,013	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,774	INFO scripts.py:1101 -- Local node IP: 10.80.1.65
+2026-12-13 19:56:01,014	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,014	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,014	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,014	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,014	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,014	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,014	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,014	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,014	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,775	INFO scripts.py:1101 -- Local node IP: 10.80.2.188
+2026-12-13 19:56:01,018	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,018	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,018	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,018	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,018	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,018	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,018	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,019	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,019	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,778	INFO scripts.py:1101 -- Local node IP: 10.80.1.171
+2026-12-13 19:56:01,018	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,019	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,019	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,019	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,019	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,019	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,019	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,019	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,019	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,778	INFO scripts.py:1101 -- Local node IP: 10.80.0.136
+2026-12-13 19:56:01,020	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,020	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,020	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,020	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,020	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,778	INFO scripts.py:1101 -- Local node IP: 10.80.1.127
+2026-12-13 19:56:01,020	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,020	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,020	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,020	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,020	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,020	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,020	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,020	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,020	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,020	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,020	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,020	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,020	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,775	INFO scripts.py:1101 -- Local node IP: 10.80.1.61
+2026-12-13 19:56:01,020	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,020	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,020	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,020	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,021	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,021	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,021	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,021	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,021	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,776	INFO scripts.py:1101 -- Local node IP: 10.80.1.122
+2026-12-13 19:56:01,021	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,021	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,021	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,021	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,021	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,775	INFO scripts.py:1101 -- Local node IP: 10.80.2.228
+2026-12-13 19:56:01,021	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,021	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,021	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,021	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,021	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,775	INFO scripts.py:1101 -- Local node IP: 10.80.2.167
+2026-12-13 19:56:01,021	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,021	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,021	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,021	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,021	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,021	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,021	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,021	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,021	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,021	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,021	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,021	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,021	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,775	INFO scripts.py:1101 -- Local node IP: 10.80.3.83
+2026-12-13 19:56:01,021	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,021	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,021	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,022	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,022	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,773	INFO scripts.py:1101 -- Local node IP: 10.80.0.216
+2026-12-13 19:56:01,021	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,022	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,022	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,022	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,022	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,022	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,022	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,022	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,022	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,022	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,022	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,022	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,022	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,022	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,022	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,022	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,022	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,774	INFO scripts.py:1101 -- Local node IP: 10.80.0.73
+2026-12-13 19:56:01,022	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,022	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,022	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,022	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,022	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,779	INFO scripts.py:1101 -- Local node IP: 10.80.1.175
+2026-12-13 19:56:01,022	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,022	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,022	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,022	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,022	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,785	INFO scripts.py:1101 -- Local node IP: 10.80.1.247
+2026-12-13 19:56:01,022	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,022	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,022	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,022	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,022	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,022	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,022	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,022	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,023	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,022	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,023	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,023	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,023	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,023	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,023	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,023	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,023	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,780	INFO scripts.py:1101 -- Local node IP: 10.80.0.133
+2026-12-13 19:56:01,023	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,023	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,023	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,023	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,023	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,024	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,024	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,024	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,024	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,787	INFO scripts.py:1101 -- Local node IP: 10.80.0.205
+2026-12-13 19:56:01,025	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,025	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,025	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,025	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,025	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,026	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,026	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,026	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,026	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,780	INFO scripts.py:1101 -- Local node IP: 10.80.0.55
+2026-12-13 19:56:01,026	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,026	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,026	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,026	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,026	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,026	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,026	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,027	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,027	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,781	INFO scripts.py:1101 -- Local node IP: 10.80.3.160
+2026-12-13 19:56:01,027	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,027	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,027	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,027	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,027	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,786	INFO scripts.py:1101 -- Local node IP: 10.80.1.86
+2026-12-13 19:56:01,027	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,027	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,027	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,027	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,027	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,027	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,027	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,027	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,027	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,027	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,027	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,027	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,027	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,792	INFO scripts.py:1101 -- Local node IP: 10.80.2.220
+2026-12-13 19:56:01,029	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,029	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,029	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,029	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,029	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,787	INFO scripts.py:1101 -- Local node IP: 10.80.0.62
+2026-12-13 19:56:01,029	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,029	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,029	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,029	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,029	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,029	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,029	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,030	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,030	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,029	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,030	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,030	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,030	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,779	INFO scripts.py:1101 -- Local node IP: 10.80.0.69
+2026-12-13 19:56:01,033	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,033	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,033	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,033	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,033	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,777	INFO scripts.py:1101 -- Local node IP: 10.80.0.58
+2026-12-13 19:56:01,033	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,033	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,033	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,033	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,033	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,784	INFO scripts.py:1101 -- Local node IP: 10.80.2.225
+2026-12-13 19:56:01,033	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,033	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,033	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,033	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,033	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,033	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,033	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,033	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,033	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,033	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,033	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,033	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,033	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,033	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,033	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,033	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,033	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,780	INFO scripts.py:1101 -- Local node IP: 10.80.0.64
+2026-12-13 19:56:01,034	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,034	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,034	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,034	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,034	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:55:59,779	INFO scripts.py:1101 -- Local node IP: 10.80.1.90
+2026-12-13 19:56:01,034	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,034	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,034	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,034	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,034	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,034	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,034	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,034	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,035	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:56:01,035	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,035	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,035	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,035	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,785	INFO scripts.py:1101 -- Local node IP: 10.80.3.205
+2026-12-13 19:56:01,035	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,035	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,035	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,035	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,035	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,035	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,035	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,035	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,035	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+2026-12-13 19:55:59,775	INFO scripts.py:1101 -- Local node IP: 10.80.0.126
+2026-12-13 19:56:01,035	SUCC scripts.py:1117 -- --------------------
+2026-12-13 19:56:01,035	SUCC scripts.py:1118 -- Ray runtime started.
+2026-12-13 19:56:01,035	SUCC scripts.py:1119 -- --------------------
+2026-12-13 19:56:01,035	INFO scripts.py:1121 -- To terminate the Ray runtime, run
+2026-12-13 19:56:01,035	INFO scripts.py:1122 --   ray stop
+2026-12-13 19:56:01,035	INFO scripts.py:1132 -- --block
+2026-12-13 19:56:01,036	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:56:01,036	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:56:01,036	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-55-54_559057_307893/logs/ray_process_exit.log
+[2026-12-13T20:25:38.005] error: *** STEP 6242575.2 ON g1020 CANCELLED AT 2026-12-13T20:25:38 DUE TO TIME LIMIT ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: error: g1197: task 24: Terminated
+srun: Terminating StepId=6242575.2
+srun: error: g1066: task 8: Terminated
+srun: error: g1065: task 7: Terminated
+srun: error: g1196: task 23: Terminated
+srun: error: g1070: task 11: Terminated
+srun: error: g1029: task 5: Terminated
+srun: error: g1027: task 3: Terminated
+srun: error: g1257: task 26: Terminated
+srun: error: g1195: task 22: Terminated
+srun: error: g1128: task 13: Terminated
+srun: error: g1261: task 30: Terminated
+srun: error: g1130: task 15: Terminated
+srun: error: g1259: task 28: Terminated
+srun: error: g1026: task 2: Terminated
+srun: error: g1192: task 19: Terminated
+srun: error: g1064: task 6: Terminated
+srun: error: g1258: task 27: Terminated
+srun: error: g1131: task 16: Terminated
+srun: error: g1071: task 12: Terminated
+srun: error: g1193: task 20: Terminated
+srun: error: g1069: task 10: Terminated
+srun: error: g1028: task 4: Terminated
+srun: error: g1194: task 21: Terminated
+srun: error: g1025: task 1: Terminated
+srun: error: g1129: task 14: Terminated
+srun: error: g1067: task 9: Terminated
+srun: error: g1260: task 29: Terminated
+srun: error: g1256: task 25: Terminated
+srun: error: g1133: task 18: Terminated
+srun: error: g1132: task 17: Terminated
+srun: error: g1020: task 0: Terminated

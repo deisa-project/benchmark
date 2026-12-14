@@ -1,0 +1,213 @@
+==========================================
+      GYSELA DEISA BENCH MINI APP         
+==========================================
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][MPI 000014][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000011][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000013][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000009][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000010][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000008][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000015][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000012][MPI] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][Decl'HDF5] *** info: Plugin loaded successfully
+[13:25:16][MPI 000003][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000005][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000002][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000006][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000004][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000000][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000001][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000007][MPI] *** info: Plugin loaded successfully
+[13:25:16][MPI 000003][PDI] *** info: Initialization successful
+[13:25:16][MPI 000002][PDI] *** info: Initialization successful
+[13:25:16][MPI 000005][PDI] *** info: Initialization successful
+[13:25:16][MPI 000007][PDI] *** info: Initialization successful
+[13:25:16][MPI 000004][PDI] *** info: Initialization successful
+[13:25:16][MPI 000000][PDI] *** info: Initialization successful
+[13:25:16][MPI 000001][PDI] *** info: Initialization successful
+[13:25:16][MPI 000006][PDI] *** info: Initialization successful
+[13:25:16][MPI 000008][PDI] *** info: Initialization successful
+[13:25:16][MPI 000013][PDI] *** info: Initialization successful
+[13:25:16][MPI 000015][PDI] *** info: Initialization successful
+[13:25:16][MPI 000009][PDI] *** info: Initialization successful
+[13:25:16][MPI 000011][PDI] *** info: Initialization successful
+[13:25:16][MPI 000012][PDI] *** info: Initialization successful
+[13:25:16][MPI 000010][PDI] *** info: Initialization successful
+[13:25:16][MPI 000014][PDI] *** info: Initialization successful
+Input fdistribu file name: none
+case: landau_damping
+------ iteration 0 - 2.1516635417938232 ------
+[gantt] timestep=0 time=1796387126.766829
+--------------------------timestep: 0 -----
+------ iteration 1 - 11.203892230987549 ------
+[gantt] timestep=1 time=1796387135.819020
+------ iteration 2 - 17.48430633544922 ------
+[gantt] timestep=2 time=1796387142.099433
+------ iteration 3 - 23.75845503807068 ------
+[gantt] timestep=3 time=1796387148.373581
+------ iteration 4 - 31.879584789276123 ------
+[gantt] timestep=4 time=1796387156.494710
+------ iteration 5 - 39.87620210647583 ------
+[gantt] timestep=5 time=1796387164.491330
+------ iteration 6 - 50.652642250061035 ------
+[gantt] timestep=6 time=1796387175.267772
+------ iteration 7 - 58.544437885284424 ------
+[gantt] timestep=7 time=1796387183.159568
+------ iteration 8 - 64.8486852645874 ------
+[gantt] timestep=8 time=1796387189.463815
+------ iteration 9 - 71.7481632232666 ------
+[gantt] timestep=9 time=1796387196.363291
+------ iteration 10 - 78.46794414520264 ------
+[gantt] timestep=10 time=1796387203.083074
+--------------------------timestep: 10 -----
+------ iteration 11 - 89.62986779212952 ------
+[gantt] timestep=11 time=1796387214.244996
+------ iteration 12 - 95.92847728729248 ------
+[gantt] timestep=12 time=1796387220.543604
+------ iteration 13 - 103.27634191513062 ------
+[gantt] timestep=13 time=1796387227.891479
+------ iteration 14 - 109.56594705581665 ------
+[gantt] timestep=14 time=1796387234.181075
+------ iteration 15 - 115.8775475025177 ------
+[gantt] timestep=15 time=1796387240.492673
+------ iteration 16 - 124.96428656578064 ------
+[gantt] timestep=16 time=1796387249.579416
+------ iteration 17 - 131.90651869773865 ------
+[gantt] timestep=17 time=1796387256.521651
+------ iteration 18 - 139.31425380706787 ------
+[gantt] timestep=18 time=1796387263.929380
+------ iteration 19 - 145.65205073356628 ------
+[gantt] timestep=19 time=1796387270.267179
+------ iteration 20 - 151.92741322517395 ------
+[gantt] timestep=20 time=1796387276.542540
+--------------------------timestep: 20 -----
+------ iteration 21 - 165.18466997146606 ------
+[gantt] timestep=21 time=1796387289.799812
+------ iteration 22 - 173.5996494293213 ------
+[gantt] timestep=22 time=1796387298.214797
+------ iteration 23 - 181.16445422172546 ------
+[gantt] timestep=23 time=1796387305.779582
+------ iteration 24 - 188.7039453983307 ------
+[gantt] timestep=24 time=1796387313.319075
+------ iteration 25 - 195.28290390968323 ------
+[gantt] timestep=25 time=1796387319.898033
+------ iteration 26 - 206.69189262390137 ------
+[gantt] timestep=26 time=1796387331.307020
+------ iteration 27 - 213.1224982738495 ------
+[gantt] timestep=27 time=1796387337.737625
+------ iteration 28 - 219.52856516838074 ------
+[gantt] timestep=28 time=1796387344.143692
+------ iteration 29 - 225.89891147613525 ------
+[gantt] timestep=29 time=1796387350.514038
+------ iteration 30 - 232.27501440048218 ------
+[gantt] timestep=30 time=1796387356.890141
+--------------------------timestep: 30 -----
+------ iteration 31 - 241.78561735153198 ------
+[gantt] timestep=31 time=1796387366.400750
+------ iteration 32 - 248.24350261688232 ------
+[gantt] timestep=32 time=1796387372.858637
+------ iteration 33 - 254.72077631950378 ------
+[gantt] timestep=33 time=1796387379.335914
+------ iteration 34 - 261.09494948387146 ------
+[gantt] timestep=34 time=1796387385.710082
+------ iteration 35 - 267.58282828330994 ------
+[gantt] timestep=35 time=1796387392.197964
+------ iteration 36 - 277.91062021255493 ------
+[gantt] timestep=36 time=1796387402.526061
+------ iteration 37 - 284.24569630622864 ------
+[gantt] timestep=37 time=1796387408.860824
+------ iteration 38 - 290.5594756603241 ------
+[gantt] timestep=38 time=1796387415.174601
+------ iteration 39 - 296.8699471950531 ------
+[gantt] timestep=39 time=1796387421.485073
+------ iteration 40 - 303.19631361961365 ------
+[gantt] timestep=40 time=1796387427.811440
+--------------------------timestep: 40 -----
+------ iteration 41 - 319.3331387042999 ------
+[gantt] timestep=41 time=1796387443.948317
+------ iteration 42 - 327.6788046360016 ------
+[gantt] timestep=42 time=1796387452.293933
+------ iteration 43 - 334.4399013519287 ------
+[gantt] timestep=43 time=1796387459.055029
+------ iteration 44 - 341.13542675971985 ------
+[gantt] timestep=44 time=1796387465.750555
+------ iteration 45 - 347.53830003738403 ------
+[gantt] timestep=45 time=1796387472.153428
+------ iteration 46 - 361.00159525871277 ------
+[gantt] timestep=46 time=1796387485.617036
+------ iteration 47 - 367.8235845565796 ------
+[gantt] timestep=47 time=1796387492.438720
+------ iteration 48 - 374.35727548599243 ------
+[gantt] timestep=48 time=1796387498.972404
+------ iteration 49 - 380.6903212070465 ------
+[gantt] timestep=49 time=1796387505.305447
+[gantt] timestep=50 time=1796387511.713963
+[gantt] end time=1796387513.679300
+[13:31:53][MPI 000004][PDI] *** info: Finalization
+[13:31:53][MPI 000001][PDI] *** info: Finalization
+[13:31:53][MPI 000009][PDI] *** info: Finalization
+[13:31:53][MPI 000002][PDI] *** info: Finalization
+[13:31:53][MPI 000010][PDI] *** info: Finalization
+[13:31:53][MPI 000005][PDI] *** info: Finalization
+[13:31:53][MPI 000011][PDI] *** info: Finalization
+[13:31:53][MPI 000003][PDI] *** info: Finalization
+[13:31:53][MPI 000012][PDI] *** info: Finalization
+[13:31:53][MPI 000013][PDI] *** info: Finalization
+[13:31:53][MPI 000015][PDI] *** info: Finalization
+[13:31:53][MPI 000014][PDI] *** info: Finalization
+[13:31:53][MPI 000008][PDI] *** info: Finalization
+[13:31:53][MPI 000007][PDI] *** info: Finalization
+[13:31:53][MPI 000006][PDI] *** info: Finalization
+Time pycall: 27.723219871520996
+Time Simulation initialisation: 8.30013s
+Time Bridge initialisation: 4.06607s
+Time full simulation: 389.064s
+Time total: 401.43s
+[13:31:53][MPI 000000][PDI] *** info: Finalization
+[13:31:53][MPI 000015][MPI] *** info: Closing plugin
+[13:31:53][MPI 000015][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000010][MPI] *** info: Closing plugin
+[13:31:53][MPI 000010][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000011][MPI] *** info: Closing plugin
+[13:31:53][MPI 000011][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000007][MPI] *** info: Closing plugin
+[13:31:53][MPI 000007][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000001][MPI] *** info: Closing plugin
+[13:31:53][MPI 000001][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000014][MPI] *** info: Closing plugin
+[13:31:53][MPI 000013][MPI] *** info: Closing plugin
+[13:31:53][MPI 000014][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000004][MPI] *** info: Closing plugin
+[13:31:53][MPI 000013][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000004][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000006][MPI] *** info: Closing plugin
+[13:31:53][MPI 000006][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000009][MPI] *** info: Closing plugin
+[13:31:53][MPI 000009][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000012][MPI] *** info: Closing plugin
+[13:31:53][MPI 000012][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000008][MPI] *** info: Closing plugin
+[13:31:53][MPI 000008][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000005][MPI] *** info: Closing plugin
+[13:31:53][MPI 000005][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000000][MPI] *** info: Closing plugin
+[13:31:53][MPI 000002][MPI] *** info: Closing plugin
+[13:31:53][MPI 000000][Decl'HDF5] *** info: Closing plugin
+[13:31:53][MPI 000002][Decl'HDF5] *** info: Closing plugin
+[13:31:54][MPI 000003][MPI] *** info: Closing plugin
+[13:31:54][MPI 000003][Decl'HDF5] *** info: Closing plugin

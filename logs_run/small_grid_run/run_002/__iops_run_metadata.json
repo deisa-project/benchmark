@@ -1,0 +1,306 @@
+{
+  "iops_version": "3.5.8",
+  "benchmark": {
+    "name": "ISAV 2026",
+    "description": "",
+    "executor": "slurm",
+    "repetitions": 1,
+    "random_seed": 42,
+    "timestamp": "2026-12-08T13:06:01.105522",
+    "test_count": 3,
+    "report_vars": null,
+    "search_method": "exhaustive",
+    "bayesian_config": null,
+    "cores_expr": null,
+    "max_core_hours": null,
+    "hostname": "login3",
+    "planner_stats": null,
+    "benchmark_start_time": "2026-12-08T13:06:01.104303",
+    "benchmark_end_time": "2026-12-08T13:11:33.732449",
+    "total_runtime_seconds": 332.628146
+  },
+  "system_environment": {},
+  "variables": {
+    "gys_compress_output": {
+      "type": "str",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{ execution_dir }}/slurm.log"
+    },
+    "schefile": {
+      "type": "str",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{ execution_dir }}/scheduler.json"
+    },
+    "diag_mode": {
+      "type": "int",
+      "swept": true,
+      "adaptive": false,
+      "sweep": {
+        "mode": "list",
+        "values": [
+          1
+        ]
+      }
+    },
+    "deisa_mode": {
+      "type": "str",
+      "swept": true,
+      "adaptive": false,
+      "sweep": {
+        "mode": "list",
+        "values": [
+          "dask",
+          "ray-0",
+          "ray-1"
+        ]
+      }
+    },
+    "deisa_version": {
+      "type": "str",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{% if deisa_mode == \"dask\" %}dask{% elif deisa_mode == \"none\" %}none{% else %}ray{% endif %}"
+    },
+    "distributed_scheduling": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "1 if deisa_mode == 'ray-1' else 0"
+    },
+    "pdi_yaml": {
+      "type": "str",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{% if diag_mode == 1 %}pdi_out_diags.yaml{% else %}pdi_out.yaml{% endif %}"
+    },
+    "simu_index": {
+      "type": "int",
+      "swept": true,
+      "adaptive": false,
+      "sweep": {
+        "mode": "list",
+        "values": [
+          0
+        ]
+      }
+    },
+    "mpi_ranks": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{[16, 16, 16, 32, 64, 128, 256, 512, 1024][simu_index]}}"
+    },
+    "x_ncells": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{[48, 512, 512, 1024, 1024, 2048, 2048, 4096, 4096][simu_index]}}"
+    },
+    "y_ncells": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{[48, 512, 1024, 1024, 2048, 2048, 4096, 4096, 8192][simu_index]}}"
+    },
+    "vx_ncells": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{[31, 127, 127, 127, 127, 127, 127, 127, 127][simu_index]}}"
+    },
+    "vy_ncells": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{[31, 127, 127, 127, 127, 127, 127, 127, 127][simu_index]}}"
+    },
+    "analytics_index": {
+      "type": "int",
+      "swept": true,
+      "adaptive": false,
+      "sweep": {
+        "mode": "list",
+        "values": [
+          2
+        ]
+      }
+    },
+    "workers_per_node": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{% if deisa_version == 'dask' %}{{ ranks_per_node }}{% else %}0{% endif %}"
+    },
+    "ranks_per_node": {
+      "type": "int",
+      "swept": true,
+      "adaptive": false,
+      "sweep": {
+        "mode": "list",
+        "values": [
+          8
+        ]
+      }
+    },
+    "nodes": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{ mpi_ranks // ranks_per_node }}"
+    },
+    "node_memory_gib": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "256"
+    },
+    "fdistrib_gib_per_node": {
+      "type": "float",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{ x_ncells * y_ncells * ( vx_ncells+1 ) * ( vy_ncells+1 ) * 8 / (mpi_ranks // ranks_per_node) / 1024**3 }}"
+    },
+    "tasks_per_nodes": {
+      "type": "int",
+      "swept": true,
+      "adaptive": false,
+      "sweep": {
+        "mode": "list",
+        "values": [
+          8
+        ]
+      }
+    },
+    "nbiter": {
+      "type": "int",
+      "swept": true,
+      "adaptive": false,
+      "sweep": {
+        "mode": "list",
+        "values": [
+          1000
+        ]
+      }
+    },
+    "nbiter_diag": {
+      "type": "int",
+      "swept": true,
+      "adaptive": false,
+      "sweep": {
+        "mode": "list",
+        "values": [
+          5
+        ]
+      }
+    },
+    "nbiter_pca": {
+      "type": "int",
+      "swept": true,
+      "adaptive": false,
+      "sweep": {
+        "mode": "list",
+        "values": [
+          10
+        ]
+      }
+    },
+    "threads_per_node": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "128"
+    },
+    "threads_per_rank": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{ threads_per_node // ranks_per_node }}"
+    },
+    "threads_per_worker": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{ threads_per_rank // 2 - 1 }}"
+    },
+    "dask_memory_budget_gib": {
+      "type": "float",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{{ node_memory_gib - 2 * fdistrib_gib_per_node }}"
+    },
+    "dask_worker_memory_gib": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{% if workers_per_node > 0 %}{{ (dask_memory_budget_gib / workers_per_node) | int }}{% else %}0{% endif %}"
+    },
+    "dask_sched_worker_memory_gib": {
+      "type": "int",
+      "swept": false,
+      "adaptive": false,
+      "expr": "{% if workers_per_node > 2 %}{{ (dask_memory_budget_gib / (workers_per_node - 2)) | int }}{% else %}0{% endif %}"
+    }
+  },
+  "metrics": [
+    {
+      "name": "time_pycall",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_simulation_init",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_bridge_init",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_full_simulation",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_analytics",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_to_first_data",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_analytics_after_first_data",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_hyperblock",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_checkpoint",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_diagnostics",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_pca",
+      "script": "gys_compress_IOPS_benchmark"
+    },
+    {
+      "name": "time_total",
+      "script": "gys_compress_IOPS_benchmark"
+    }
+  ],
+  "output": {
+    "type": "csv",
+    "path": "results_gys_compress.csv",
+    "table": null
+  },
+  "command": {
+    "template": "dask worker",
+    "labels": {}
+  },
+  "reporting": null
+}

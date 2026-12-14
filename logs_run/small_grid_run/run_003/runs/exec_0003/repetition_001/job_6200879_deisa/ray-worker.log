@@ -1,0 +1,217 @@
+[Ray WORKER] hostname: g1260 ip: 10.80.2.225
+2026-12-08 14:22:38,912	INFO scripts.py:1234 -- Local node IP: 10.80.2.225
+2026-12-08 14:22:42,396	SUCC scripts.py:1250 -- --------------------
+2026-12-08 14:22:42,397	SUCC scripts.py:1251 -- Ray runtime started.
+2026-12-08 14:22:42,397	SUCC scripts.py:1252 -- --------------------
+2026-12-08 14:22:42,397	INFO scripts.py:1254 -- To terminate the Ray runtime, run
+2026-12-08 14:22:42,397	INFO scripts.py:1255 --   ray stop
+2026-12-08 14:22:42,397	INFO scripts.py:1265 -- --block
+2026-12-08 14:22:42,397	INFO scripts.py:1266 -- This command will now block forever until terminated by a signal.
+2026-12-08 14:22:42,397	INFO scripts.py:1269 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-08 14:22:42,397	INFO scripts.py:1274 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-08_14-22-33_126543_3863674/logs/ray_process_exit.log
+2026-12-08 14:28:52,439	ERR scripts.py:1307 -- Some Ray subprocesses exited unexpectedly:
+2026-12-08 14:28:52,440	ERR scripts.py:87 -- raylet [exit code=-9]
+2026-12-08 14:28:52,440	ERR scripts.py:115 -- ----- BEGIN raylet.out tail (exit code(s)=-9 (signal 9)) -----
+2026-12-08 14:28:52,440	ERR scripts.py:122 -- [state-dump] - num pinned objects: 8
+[state-dump] - pinned objects size: 9439352
+[state-dump] - num objects pending restore: 0
+[state-dump] - num objects pending spill: 0
+[state-dump] - num bytes pending spill: 0
+[state-dump] - num bytes currently spilled: 0
+[state-dump] - cumulative spill requests: 0
+[state-dump] - cumulative restore requests: 0
+[state-dump] - spilled objects pending delete: 0
+[state-dump] 
+[state-dump] ObjectManager:
+[state-dump] - num local plasma objects: 8
+[state-dump] - num unfulfilled push requests: 0
+[state-dump] - num object pull requests: 0
+[state-dump] - num chunks received total: 116
+[state-dump] - num chunks received failed (all): 0
+[state-dump] - num chunks received failed / cancelled: 0
+[state-dump] - num chunks received failed / plasma error: 0
+[state-dump] Event stats:
+[state-dump] Global stats: 939 total (0 active)
+[state-dump] Queueing time: mean = 0.02ms, max = 1.96ms, min = 0.00ms, total = 20.70ms
+[state-dump] Execution time:  mean = 0.71ms, total = 666.36ms
+[state-dump] Event stats:
+[state-dump] 	ObjectManagerService.grpc_server.Pull - 197 total (0 active), Execution time: mean = 0.29ms, total = 57.46ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ObjectManagerService.grpc_server.Pull.HandleRequestImpl - 197 total (0 active), Execution time: mean = 0.05ms, total = 10.51ms, Queueing time: mean = 0.03ms, max = 0.66ms, min = 0.01ms, total = 5.91ms
+[state-dump] 	ObjectManager.Push - 197 total (0 active), Execution time: mean = 1.43ms, total = 282.46ms, Queueing time: mean = 0.05ms, max = 1.96ms, min = 0.00ms, total = 9.34ms
+[state-dump] 	ObjectManagerService.grpc_server.Push.HandleRequestImpl - 116 total (0 active), Execution time: mean = 1.21ms, total = 139.90ms, Queueing time: mean = 0.02ms, max = 0.09ms, min = 0.01ms, total = 2.22ms
+[state-dump] 	ObjectManagerService.grpc_server.Push - 116 total (0 active), Execution time: mean = 1.38ms, total = 159.80ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ObjectManager.SendPull - 116 total (0 active), Execution time: mean = 0.14ms, total = 16.23ms, Queueing time: mean = 0.03ms, max = 1.17ms, min = 0.01ms, total = 3.24ms
+[state-dump] PushManager:
+[state-dump] - num pushes remaining: 0
+[state-dump] - num chunks in flight: 0
+[state-dump] - num chunks remaining: 0
+[state-dump] - max chunks allowed: 409
+[state-dump] OwnershipBasedObjectDirectory:
+[state-dump] - num listeners: 0
+[state-dump] - cumulative location updates: 355
+[state-dump] - num location updates per second: 0.000
+[state-dump] - num location lookups per second: 0.000
+[state-dump] - num locations added per second: 0.000
+[state-dump] - num locations removed per second: 0.000
+[state-dump] BufferPool:
+[state-dump] - create buffer state map size: 0
+[state-dump] PullManager:
+[state-dump] - num bytes available for pulled objects: 73138549844
+[state-dump] - num bytes being pulled (all): 0
+[state-dump] - num bytes being pulled / pinned: 0
+[state-dump] - get request bundles: BundlePullRequestQueue{0 total, 0 active, 0 inactive, 0 unpullable}
+[state-dump] - wait request bundles: BundlePullRequestQueue{0 total, 0 active, 0 inactive, 0 unpullable}
+[state-dump] - task request bundles: BundlePullRequestQueue{0 total, 0 active, 0 inactive, 0 unpullable}
+[state-dump] - first get request bundle: N/A
+[state-dump] - first wait request bundle: N/A
+[state-dump] - first task request bundle: N/A
+[state-dump] - num objects queued: 0
+[state-dump] - num objects actively pulled (all): 0
+[state-dump] - num objects actively pulled / pinned: 0
+[state-dump] - num bundles being pulled: 0
+[state-dump] - num pull retries: 0
+[state-dump] - max timeout seconds: 10
+[state-dump] - max timeout request is already processed. No entry.
+[state-dump] 
+[state-dump] WorkerPool:
+[state-dump] - registered jobs: 0
+[state-dump] - process_failed_job_config_missing: 0
+[state-dump] - process_failed_rate_limited: 1406
+[state-dump] - process_failed_pending_registration: 0
+[state-dump] - process_failed_runtime_env_setup_failed: 0
+[state-dump] - num PYTHON workers: 1
+[state-dump] - num PYTHON drivers: 0
+[state-dump] - num PYTHON pending start requests: 0
+[state-dump] - num PYTHON pending registration requests: 0
+[state-dump] - num object spill callbacks queued: 0
+[state-dump] - num object restore queued: 0
+[state-dump] - num util functions queued: 0
+[state-dump] - num JAVA workers: 0
+[state-dump] - num JAVA drivers: 0
+[state-dump] - num JAVA pending start requests: 0
+[state-dump] - num JAVA pending registration requests: 0
+[state-dump] - num object spill callbacks queued: 0
+[state-dump] - num object restore queued: 0
+[state-dump] - num util functions queued: 0
+[state-dump] - num idle workers: 0
+[state-dump] LeaseDependencyManager:
+[state-dump] - lease deps map size: 0
+[state-dump] - get req map size: 0
+[state-dump] - wait req map size: 0
+[state-dump] - local objects map size: 8
+[state-dump] WaitManager:
+[state-dump] - num active wait requests: 0
+[state-dump] Subscriber:
+[state-dump] Channel WORKER_OBJECT_LOCATIONS_CHANNEL
+[state-dump] - cumulative subscribe requests: 39136
+[state-dump] - cumulative unsubscribe requests: 39136
+[state-dump] - active subscribed publishers: 0
+[state-dump] - cumulative published messages: 16309
+[state-dump] - cumulative processed messages: 835
+[state-dump] Channel WORKER_REF_REMOVED_CHANNEL
+[state-dump] - cumulative subscribe requests: 0
+[state-dump] - cumulative unsubscribe requests: 0
+[state-dump] - active subscribed publishers: 0
+[state-dump] - cumulative published messages: 0
+[state-dump] - cumulative processed messages: 0
+[state-dump] num async plasma notifications: 0
+[state-dump] Event stats:
+[state-dump] Global stats: 648715 total (16 active)
+[state-dump] Queueing time: mean = 32.71ms, max = 304725.20ms, min = -0.03ms, total = 21220252.48ms
+[state-dump] Execution time:  mean = 2.76ms, total = 1790313.24ms
+[state-dump] Event stats:
+[state-dump] 	CoreWorkerService.grpc_client.PubsubCommandBatch.OnReplyReceived - 64910 total (0 active), Execution time: mean = 0.03ms, total = 2194.56ms, Queueing time: mean = 0.13ms, max = 129.62ms, min = 0.00ms, total = 8505.97ms
+[state-dump] 	CoreWorkerService.grpc_client.PubsubCommandBatch - 64910 total (0 active), Execution time: mean = 0.32ms, total = 20581.66ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManagerService.grpc_server.RequestWorkerLease - 54925 total (0 active), Execution time: mean = 2.43ms, total = 133608.48ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManagerService.grpc_server.RequestWorkerLease.HandleRequestImpl - 54925 total (0 active), Execution time: mean = 0.12ms, total = 6549.73ms, Queueing time: mean = 0.24ms, max = 434.98ms, min = 0.00ms, total = 13233.51ms
+[state-dump] 	WorkerPool.PopWorkerCallback - 54652 total (0 active), Execution time: mean = 0.02ms, total = 895.94ms, Queueing time: mean = 0.10ms, max = 64.60ms, min = 0.00ms, total = 5322.01ms
+[state-dump] 	NodeManagerService.grpc_server.ReturnWorkerLease - 54611 total (0 active), Execution time: mean = 0.16ms, total = 8955.45ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManagerService.grpc_server.ReturnWorkerLease.HandleRequestImpl - 54611 total (0 active), Execution time: mean = 0.03ms, total = 1559.13ms, Queueing time: mean = 0.05ms, max = 104.72ms, min = 0.00ms, total = 2795.77ms
+[state-dump] 	CoreWorkerService.grpc_client.PubsubLongPolling.OnReplyReceived - 33083 total (0 active), Execution time: mean = 0.02ms, total = 758.40ms, Queueing time: mean = 0.20ms, max = 129.24ms, min = 0.00ms, total = 6743.77ms
+[state-dump] 	CoreWorkerService.grpc_client.PubsubLongPolling - 33083 total (0 active), Execution time: mean = 37.26ms, total = 1232540.46ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	CoreWorkerService.grpc_client.UpdateObjectLocationBatch - 22170 total (0 active), Execution time: mean = 0.67ms, total = 14901.78ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	CoreWorkerService.grpc_client.UpdateObjectLocationBatch.OnReplyReceived - 22170 total (0 active), Execution time: mean = 0.01ms, total = 330.42ms, Queueing time: mean = 0.14ms, max = 94.15ms, min = 0.00ms, total = 3208.33ms
+[state-dump] 	ObjectManager.ObjectAdded - 17369 total (0 active), Execution time: mean = 0.06ms, total = 983.90ms, Queueing time: mean = 0.14ms, max = 108.37ms, min = 0.00ms, total = 2470.92ms
+[state-dump] 	ObjectManager.ObjectDeleted - 17361 total (0 active), Execution time: mean = 0.01ms, total = 192.11ms, Queueing time: mean = 0.86ms, max = 58.34ms, min = 0.01ms, total = 14853.11ms
+[state-dump] 	NodeManagerService.grpc_server.PinObjectIDs - 17053 total (0 active), Execution time: mean = 0.29ms, total = 4898.22ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManagerService.grpc_server.PinObjectIDs.HandleRequestImpl - 17053 total (0 active), Execution time: mean = 0.06ms, total = 1087.53ms, Queueing time: mean = 0.14ms, max = 108.07ms, min = 0.00ms, total = 2404.38ms
+[state-dump] 	NodeManagerService.grpc_server.FreeLocalObjects - 13292 total (0 active), Execution time: mean = 0.14ms, total = 1889.74ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManagerService.grpc_server.FreeLocalObjects.HandleRequestImpl - 13292 total (0 active), Execution time: mean = 0.03ms, total = 338.93ms, Queueing time: mean = 0.03ms, max = 2.90ms, min = 0.00ms, total = 399.60ms
+[state-dump] 	RaySyncer.BroadcastMessage - 5833 total (0 active), Execution time: mean = 0.04ms, total = 239.00ms, Queueing time: mean = 0.00ms, max = 0.02ms, min = 0.00ms, total = 1.84ms
+[state-dump] 	 - 5833 total (0 active), Execution time: mean = 0.03ms, total = 191.00ms, Queueing time: mean = 0.20ms, max = 355.07ms, min = 0.00ms, total = 1150.26ms
+[state-dump] 	ObjectManager.UpdateAvailableMemory - 3580 total (0 active), Execution time: mean = 0.00ms, total = 4.78ms, Queueing time: mean = 0.06ms, max = 45.91ms, min = 0.00ms, total = 209.06ms
+[state-dump] 	RaySyncer.BroadcastMessageIfNewVersion - 3579 total (1 active), Execution time: mean = 0.08ms, total = 280.44ms, Queueing time: mean = 0.51ms, max = 651.68ms, min = -0.03ms, total = 1818.86ms
+[state-dump] 	NodeManager.CheckGC - 3579 total (1 active), Execution time: mean = 0.00ms, total = 5.00ms, Queueing time: mean = 0.58ms, max = 651.70ms, min = 0.01ms, total = 2090.00ms
+[state-dump] 	NodeManagerService.grpc_server.CancelWorkerLease - 3217 total (0 active), Execution time: mean = 0.46ms, total = 1468.95ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManagerService.grpc_server.CancelWorkerLease.HandleRequestImpl - 3217 total (0 active), Execution time: mean = 0.02ms, total = 50.34ms, Queueing time: mean = 0.33ms, max = 65.22ms, min = 0.00ms, total = 1067.53ms
+[state-dump] 	RayletWorkerPool.deadline_timer.kill_idle_workers - 1794 total (1 active), Execution time: mean = 0.04ms, total = 66.05ms, Queueing time: mean = 0.70ms, max = 566.17ms, min = 0.00ms, total = 1256.72ms
+[state-dump] 	ClientConnection.async_read.ProcessMessageHeader - 974 total (1 active), Execution time: mean = 0.00ms, total = 4.09ms, Queueing time: mean = 21692.61ms, max = 304725.20ms, min = 0.01ms, total = 21128597.44ms
+[state-dump] 	ClientConnection.async_read.ProcessMessage - 973 total (0 active), Execution time: mean = 1.07ms, total = 1037.18ms, Queueing time: mean = 4.19ms, max = 102.33ms, min = 0.00ms, total = 4073.58ms
+[state-dump] 	Subscriber.HandlePublishedMessage_WORKER_OBJECT_LOCATIONS_CHANNEL - 835 total (0 active), Execution time: mean = 0.03ms, total = 21.01ms, Queueing time: mean = 2.86ms, max = 130.19ms, min = 0.04ms, total = 2392.14ms
+[state-dump] 	NodeManagerService.grpc_server.GetResourceLoad.HandleRequestImpl - 360 total (0 active), Execution time: mean = 0.05ms, total = 17.15ms, Queueing time: mean = 1.22ms, max = 393.31ms, min = 0.01ms, total = 438.86ms
+[state-dump] 	NodeManager.CheckForUnexpectedWorkerDisconnects - 360 total (1 active), Execution time: mean = 0.05ms, total = 18.25ms, Queueing time: mean = 2.75ms, max = 592.95ms, min = 0.00ms, total = 991.70ms
+[state-dump] 	NodeManagerService.grpc_server.GetResourceLoad - 360 total (0 active), Execution time: mean = 1.40ms, total = 504.12ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManager.ScheduleAndGrantLeases - 360 total (1 active), Execution time: mean = 0.02ms, total = 7.11ms, Queueing time: mean = 2.74ms, max = 593.51ms, min = 0.01ms, total = 987.23ms
+[state-dump] 	NodeManager.deadline_timer.flush_free_objects - 359 total (1 active), Execution time: mean = 0.30ms, total = 107.56ms, Queueing time: mean = 2.74ms, max = 592.95ms, min = 0.01ms, total = 982.22ms
+[state-dump] 	NodeManager.deadline_timer.spill_objects_when_over_threshold - 359 total (1 active), Execution time: mean = 0.01ms, total = 3.14ms, Queueing time: mean = 3.05ms, max = 592.95ms, min = 0.00ms, total = 1093.68ms
+[state-dump] 	Subscriber.HandlePublishedMessage_GCS_WORKER_DELTA_CHANNEL - 346 total (0 active), Execution time: mean = 0.01ms, total = 3.69ms, Queueing time: mean = 3.04ms, max = 129.69ms, min = 0.05ms, total = 1053.14ms
+[state-dump] 	ClientConnection.async_write.DoAsyncWrites - 208 total (0 active), Execution time: mean = 0.00ms, total = 0.87ms, Queueing time: mean = 0.77ms, max = 58.53ms, min = 0.01ms, total = 159.26ms
+[state-dump] 	NodeManagerService.grpc_server.GetSystemConfig.HandleRequestImpl - 200 total (0 active), Execution time: mean = 0.03ms, total = 5.27ms, Queueing time: mean = 8.29ms, max = 667.14ms, min = 0.01ms, total = 1657.08ms
+[state-dump] 	NodeManagerService.grpc_server.GetSystemConfig - 200 total (0 active), Execution time: mean = 8.87ms, total = 1774.07ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::WorkerInfoGcsService.grpc_client.ReportWorkerFailure.OnReplyReceived - 199 total (0 active), Execution time: mean = 0.02ms, total = 3.75ms, Queueing time: mean = 4.58ms, max = 82.91ms, min = 0.01ms, total = 912.22ms
+[state-dump] 	ray::rpc::WorkerInfoGcsService.grpc_client.ReportWorkerFailure - 199 total (0 active), Execution time: mean = 0.58ms, total = 114.93ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ObjectManagerService.grpc_client.Push.OnReplyReceived - 197 total (0 active), Execution time: mean = 0.02ms, total = 3.66ms, Queueing time: mean = 2.28ms, max = 48.92ms, min = 0.01ms, total = 450.09ms
+[state-dump] 	ObjectManager.Push - 197 total (0 active), Execution time: mean = 0.00ms, total = 0.05ms, Queueing time: mean = 0.54ms, max = 12.54ms, min = 0.01ms, total = 106.53ms
+[state-dump] 	ObjectManager.HandlePull - 197 total (0 active), Execution time: mean = 0.22ms, total = 42.73ms, Queueing time: mean = 0.75ms, max = 24.85ms, min = 0.01ms, total = 148.24ms
+[state-dump] 	ObjectManagerService.grpc_client.Push - 197 total (0 active), Execution time: mean = 5.24ms, total = 1032.21ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	CoreWorkerService.grpc_client.Exit.OnReplyReceived - 191 total (0 active), Execution time: mean = 0.02ms, total = 2.88ms, Queueing time: mean = 4.05ms, max = 11.88ms, min = 0.00ms, total = 773.59ms
+[state-dump] 	CoreWorkerService.grpc_client.Exit - 191 total (0 active), Execution time: mean = 2.90ms, total = 553.73ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::ControlPlanePubSubGcsService.grpc_client.GcsSubscriberPoll - 178 total (1 active), Execution time: mean = 1952.16ms, total = 347483.92ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::ControlPlanePubSubGcsService.grpc_client.GcsSubscriberPoll.OnReplyReceived - 177 total (0 active), Execution time: mean = 0.09ms, total = 16.48ms, Queueing time: mean = 1.63ms, max = 74.72ms, min = 0.00ms, total = 287.90ms
+[state-dump] 	ClusterResourceManager.ResetRemoteNodeView - 120 total (1 active), Execution time: mean = 0.00ms, total = 0.33ms, Queueing time: mean = 0.28ms, max = 2.17ms, min = 0.00ms, total = 33.77ms
+[state-dump] 	ObjectManagerService.grpc_client.Pull.OnReplyReceived - 116 total (0 active), Execution time: mean = 0.02ms, total = 2.04ms, Queueing time: mean = 1.18ms, max = 22.25ms, min = 0.01ms, total = 136.90ms
+[state-dump] 	ObjectManagerService.grpc_client.Pull - 116 total (0 active), Execution time: mean = 1.35ms, total = 156.73ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManager.deadline_timer.record_metrics - 72 total (1 active), Execution time: mean = 3.00ms, total = 215.86ms, Queueing time: mean = 0.05ms, max = 1.77ms, min = 0.01ms, total = 3.38ms
+[state-dump] 	CoreWorkerService.grpc_client.PlasmaObjectReady - 55 total (0 active), Execution time: mean = 0.30ms, total = 16.76ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	CoreWorkerService.grpc_client.PlasmaObjectReady.OnReplyReceived - 55 total (0 active), Execution time: mean = 0.01ms, total = 0.39ms, Queueing time: mean = 0.02ms, max = 0.14ms, min = 0.01ms, total = 1.03ms
+[state-dump] 	event_loop_lag_probe - 38 total (0 active), Execution time: mean = 0.04ms, total = 1.51ms, Queueing time: mean = 4.45ms, max = 169.00ms, min = 0.00ms, total = 169.12ms
+[state-dump] 	NodeManager.deadline_timer.debug_state_dump - 36 total (1 active), Execution time: mean = 0.89ms, total = 32.22ms, Queueing time: mean = 0.02ms, max = 0.08ms, min = 0.01ms, total = 0.83ms
+[state-dump] 	Subscriber.HandlePublishedMessage_GCS_JOB_CHANNEL - 36 total (0 active), Execution time: mean = 0.13ms, total = 4.64ms, Queueing time: mean = 0.16ms, max = 1.27ms, min = 0.05ms, total = 5.80ms
+[state-dump] 	NodeManagerService.grpc_server.IsLocalWorkerDead - 15 total (0 active), Execution time: mean = 0.29ms, total = 4.31ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManagerService.grpc_server.IsLocalWorkerDead.HandleRequestImpl - 15 total (0 active), Execution time: mean = 0.01ms, total = 0.15ms, Queueing time: mean = 0.04ms, max = 0.06ms, min = 0.01ms, total = 0.57ms
+[state-dump] 	PeriodicalRunner.RunFnPeriodically - 14 total (0 active), Execution time: mean = 1.52ms, total = 21.30ms, Queueing time: mean = 513.75ms, max = 2332.39ms, min = 5.89ms, total = 7192.56ms
+[state-dump] 	NodeManagerService.grpc_client.IsLocalWorkerDead.OnReplyReceived - 12 total (0 active), Execution time: mean = 0.06ms, total = 0.68ms, Queueing time: mean = 0.32ms, max = 0.56ms, min = 0.01ms, total = 3.85ms
+[state-dump] 	~RetryableGrpcClient - 12 total (0 active), Execution time: mean = 0.01ms, total = 0.09ms, Queueing time: mean = 0.19ms, max = 0.30ms, min = 0.03ms, total = 2.24ms
+[state-dump] 	NodeManagerService.grpc_client.IsLocalWorkerDead - 12 total (0 active), Execution time: mean = 2.55ms, total = 30.61ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::JobInfoGcsService.grpc_client.MarkJobFinished.OnReplyReceived - 8 total (0 active), Execution time: mean = 0.01ms, total = 0.07ms, Queueing time: mean = 0.10ms, max = 0.26ms, min = 0.01ms, total = 0.80ms
+[state-dump] 	ray::rpc::JobInfoGcsService.grpc_client.MarkJobFinished - 8 total (0 active), Execution time: mean = 0.64ms, total = 5.09ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::JobInfoGcsService.grpc_client.AddJob.OnReplyReceived - 8 total (0 active), Execution time: mean = 0.11ms, total = 0.84ms, Queueing time: mean = 0.91ms, max = 1.31ms, min = 0.52ms, total = 7.25ms
+[state-dump] 	ray::rpc::JobInfoGcsService.grpc_client.AddJob - 8 total (0 active), Execution time: mean = 0.54ms, total = 4.35ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::NodeInfoGcsService.grpc_client.CheckAlive - 6 total (0 active), Execution time: mean = 0.50ms, total = 3.03ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManager.deadline_timer.print_event_loop_stats - 6 total (1 active, 1 running), Execution time: mean = 1.12ms, total = 6.72ms, Queueing time: mean = 0.02ms, max = 0.06ms, min = 0.01ms, total = 0.11ms
+[state-dump] 	NodeManager.GcsCheckAlive - 6 total (1 active), Execution time: mean = 0.05ms, total = 0.31ms, Queueing time: mean = 0.89ms, max = 1.58ms, min = 0.07ms, total = 5.35ms
+[state-dump] 	ray::rpc::NodeInfoGcsService.grpc_client.CheckAlive.OnReplyReceived - 6 total (0 active), Execution time: mean = 0.13ms, total = 0.80ms, Queueing time: mean = 1.44ms, max = 8.58ms, min = 0.01ms, total = 8.64ms
+[state-dump] 	RaySyncerRegister - 2 total (0 active), Execution time: mean = 0.15ms, total = 0.29ms, Queueing time: mean = 0.00ms, max = 0.00ms, min = 0.00ms, total = 0.00ms
+[state-dump] 	ray::rpc::ControlPlanePubSubGcsService.grpc_client.GcsSubscriberCommandBatch - 2 total (0 active), Execution time: mean = 2.42ms, total = 4.84ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::ControlPlanePubSubGcsService.grpc_client.GcsSubscriberCommandBatch.OnReplyReceived - 2 total (0 active), Execution time: mean = 3.08ms, total = 6.16ms, Queueing time: mean = 12.63ms, max = 18.06ms, min = 7.20ms, total = 25.26ms
+[state-dump] 	ray::rpc::InternalKVGcsService.grpc_client.GetInternalConfig.OnReplyReceived - 1 total (0 active), Execution time: mean = 2395.20ms, total = 2395.20ms, Queueing time: mean = 0.01ms, max = 0.01ms, min = 0.01ms, total = 0.01ms
+[state-dump] 	ray::rpc::NodeInfoGcsService.grpc_client.RegisterNode.OnReplyReceived - 1 total (0 active), Execution time: mean = 12.98ms, total = 12.98ms, Queueing time: mean = 1.27ms, max = 1.27ms, min = 1.27ms, total = 1.27ms
+[state-dump] 	ray::rpc::InternalKVGcsService.grpc_client.GetInternalConfig - 1 total (0 active), Execution time: mean = 35.44ms, total = 35.44ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManager.GCTaskFailureReason - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	NodeManager.GCCancelledLeaseTombstones - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::JobInfoGcsService.grpc_client.GetAllJobInfo.OnReplyReceived - 1 total (0 active), Execution time: mean = 0.64ms, total = 0.64ms, Queueing time: mean = 5.45ms, max = 5.45ms, min = 5.45ms, total = 5.45ms
+[state-dump] 	ray::rpc::NodeInfoGcsService.grpc_client.GetAllNodeAddressAndLiveness - 1 total (0 active), Execution time: mean = 3.21ms, total = 3.21ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::NodeInfoGcsService.grpc_client.RegisterNode - 1 total (0 active), Execution time: mean = 7.53ms, total = 7.53ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::JobInfoGcsService.grpc_client.GetAllJobInfo - 1 total (0 active), Execution time: mean = 1.95ms, total = 1.95ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+[state-dump] 	ray::rpc::NodeInfoGcsService.grpc_client.GetAllNodeAddressAndLiveness.OnReplyReceived - 1 total (0 active), Execution time: mean = 6.33ms, total = 6.33ms, Queueing time: mean = 11.73ms, max = 11.73ms, min = 11.73ms, total = 11.73ms
+[state-dump] DebugString() time ms: 0
+[state-dump] 
+[state-dump] 
+[2026-12-08 14:28:45,064 W 3807733 3807801] (raylet) memory_monitor_utils.cc:437: Got negative used memory for cgroup -1, setting it to zero
+[2026-12-08 14:28:48,706 I 3807733 3807733] (raylet) ray_syncer_bidi_reactor_base.h:243: Failed to read a message from node: 00000000000000000000000000000000000000000000000000000000
+[2026-12-08 14:28:50,068 W 3807733 3807801] (raylet) memory_monitor_utils.cc:437: Got negative used memory for cgroup -1, setting it to zero
+[2026-12-08 14:28:50,708 I 3807733 3807733] (raylet) ray_syncer.cc:108: Connection to the node was broken, reconnecting. node_id=00000000000000000000000000000000000000000000000000000000
+[2026-12-08 14:28:50,708 I 3807733 3807733] (raylet) ray_syncer_bidi_reactor_base.h:243: Failed to read a message from node: 00000000000000000000000000000000000000000000000000000000
+
+2026-12-08 14:28:52,441	ERR scripts.py:128 -- ----- END raylet.out tail (exit code(s)=-9 (signal 9)) -----
+2026-12-08 14:28:52,441	ERR scripts.py:1315 -- Remaining processes will be killed.

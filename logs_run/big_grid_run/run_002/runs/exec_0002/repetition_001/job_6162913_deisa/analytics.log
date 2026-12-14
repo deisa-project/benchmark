@@ -1,0 +1,48 @@
+[analytics] DEISA_DISTRIBUTED_SCHEDULING=0
+[gantt] diagnostics iter=0 start=1796391042.450531 end=1796391053.494322
+[gantt] checkpoint iter=0 start=1796391042.457854 end=1796391056.182050
+[gantt] diagnostics iter=5 start=1796391082.992785 end=1796391088.900913
+[gantt] checkpoint iter=5 start=1796391082.997866 end=1796391092.059722
+[gantt] diagnostics iter=10 start=1796391122.124522 end=1796391128.327972
+[gantt] checkpoint iter=10 start=1796391122.122342 end=1796391131.496470
+[gantt] diagnostics iter=15 start=1796391160.930442 end=1796391168.542282
+[gantt] checkpoint iter=15 start=1796391160.935520 end=1796391171.277017
+[gantt] diagnostics iter=20 start=1796391200.852729 end=1796391211.824896
+[gantt] checkpoint iter=20 start=1796391200.850237 end=1796391225.702074
+[gantt] hyperblock iter=25 start=1796391252.573061 end=1796391254.358502
+[gantt] diagnostics iter=25 start=1796391252.536939 end=1796391255.820601
+[gantt] moments_dt iter=25 start=1796391255.820695 end=1796391255.897656
+[gantt] checkpoint iter=25 start=1796391252.547074 end=1796391267.367118
+[gantt] hyperblock iter=30 start=1796391292.199958 end=1796391292.618394
+[gantt] diagnostics iter=30 start=1796391292.176386 end=1796391295.481501
+[gantt] moments_dt iter=30 start=1796391295.481558 end=1796391295.561792
+[gantt] checkpoint iter=30 start=1796391292.181458 end=1796391309.308345
+[pca] t=20 shape=(1, 512, 512, 32, 128) start=1796391204.559215 end=1796391310.514562 duration=105.955s explained_ratio=[0.9954, 0.0014, 0.0014]
+[gantt] pca iter=20 start=1796391204.559215 end=1796391310.514654
+[gantt] hyperblock iter=35 start=1796391332.940975 end=1796391339.446268
+[gantt] diagnostics iter=35 start=1796391332.896775 end=1796391340.189663
+[gantt] moments_dt iter=35 start=1796391340.189713 end=1796391340.263502
+[gantt] checkpoint iter=35 start=1796391332.901874 end=1796391342.828604
+[gantt] hyperblock iter=40 start=1796391372.948600 end=1796391385.239308
+[gantt] diagnostics iter=40 start=1796391372.913081 end=1796391387.454924
+[gantt] moments_dt iter=40 start=1796391387.454984 end=1796391387.533168
+[gantt] checkpoint iter=40 start=1796391372.910959 end=1796391388.743454
+[gantt] hyperblock iter=45 start=1796391425.562485 end=1796391433.067386
+[gantt] diagnostics iter=45 start=1796391425.555390 end=1796391433.122267
+[gantt] moments_dt iter=45 start=1796391433.122339 end=1796391433.196330
+[gantt] checkpoint iter=45 start=1796391425.560482 end=1796391436.186146
+Simulation closed at timestep: 50
+[gantt] hyperblock iter=50 start=1796391467.876543 end=1796391473.938493
+[gantt] diagnostics iter=50 start=1796391467.840501 end=1796391474.038203
+[gantt] moments_dt iter=50 start=1796391474.038243 end=1796391474.118445
+[gantt] checkpoint iter=50 start=1796391467.845514 end=1796391477.088102
+[pca] t=40 shape=(1, 512, 512, 32, 128) start=1796391376.576330 end=1796391486.527336 duration=109.951s explained_ratio=[0.9954, 0.0015, 0.0014]
+[gantt] pca iter=40 start=1796391376.576330 end=1796391486.527945
+Time analytics: 461.8947477340698
+Time diagnostics: 83.92746329307556
+Time moments derivative: 0.4633619785308838
+Time hyperblock: 34.566728353500366
+Time checkpoint: 144.92792415618896
+Time pca: 215.90705466270447
+Memory [all_callbacks] (object_store): no samples
+Memory [spilled_memory] (spilled): no samples

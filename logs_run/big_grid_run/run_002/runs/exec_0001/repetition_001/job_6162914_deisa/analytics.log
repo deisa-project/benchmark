@@ -1,0 +1,50 @@
+_register_callback_impl: callback 'compute_fluid_moments' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+_register_callback_impl: callback 'write_hyperblock_derivative' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+_register_callback_impl: callback 'write_checkpoint' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+_register_callback_impl: callback 'mergeable_pca' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+[gantt] diagnostics iter=0 start=1796390955.237889 end=1796390959.628983
+[gantt] checkpoint iter=0 start=1796390955.235131 end=1796390963.152442
+[gantt] diagnostics iter=5 start=1796390990.642722 end=1796390994.607056
+[gantt] checkpoint iter=5 start=1796390990.640383 end=1796390997.422881
+[gantt] diagnostics iter=10 start=1796391025.462924 end=1796391028.778365
+[gantt] checkpoint iter=10 start=1796391025.461225 end=1796391032.210242
+[gantt] diagnostics iter=15 start=1796391059.932583 end=1796391063.707770
+[gantt] checkpoint iter=15 start=1796391059.928453 end=1796391066.526158
+[gantt] checkpoint iter=20 start=1796391095.014583 end=1796391109.151714
+[gantt] diagnostics iter=20 start=1796391095.016279 end=1796391113.036888
+[gantt] hyperblock iter=25 start=1796391136.258306 end=1796391140.319583
+[gantt] diagnostics iter=25 start=1796391136.253232 end=1796391141.694165
+[gantt] moments_dt iter=25 start=1796391141.694210 end=1796391141.772310
+[gantt] checkpoint iter=25 start=1796391136.251411 end=1796391143.550496
+[gantt] diagnostics iter=30 start=1796391172.293752 end=1796391176.439098
+[gantt] hyperblock iter=30 start=1796391172.306186 end=1796391176.445802
+[gantt] moments_dt iter=30 start=1796391176.439235 end=1796391176.526092
+[gantt] checkpoint iter=30 start=1796391172.298843 end=1796391179.173736
+[pca] t=20 shape=(1, 512, 512, 32, 128) start=1796391096.694557 end=1796391205.757918 duration=109.063s explained_ratio=[0.9954, 0.0014, 0.0014]
+[gantt] pca iter=20 start=1796391096.694557 end=1796391205.758513
+[gantt] hyperblock iter=35 start=1796391209.414178 end=1796391214.396823
+[gantt] diagnostics iter=35 start=1796391209.395172 end=1796391214.506599
+[gantt] moments_dt iter=35 start=1796391214.506644 end=1796391214.604678
+[gantt] checkpoint iter=35 start=1796391209.393180 end=1796391217.870730
+[gantt] hyperblock iter=40 start=1796391244.222710 end=1796391248.298572
+[gantt] diagnostics iter=40 start=1796391244.224004 end=1796391249.590032
+[gantt] moments_dt iter=40 start=1796391249.590137 end=1796391249.685847
+[gantt] checkpoint iter=40 start=1796391244.235420 end=1796391270.716684
+[gantt] diagnostics iter=45 start=1796391286.717300 end=1796391290.100752
+[gantt] moments_dt iter=45 start=1796391290.100873 end=1796391290.186522
+[gantt] hyperblock iter=45 start=1796391286.715825 end=1796391290.839242
+[gantt] checkpoint iter=45 start=1796391286.733465 end=1796391293.628913
+[gantt] hyperblock iter=50 start=1796391322.689547 end=1796391326.569311
+[gantt] diagnostics iter=50 start=1796391322.683963 end=1796391326.577378
+[gantt] moments_dt iter=50 start=1796391326.577419 end=1796391326.654812
+[gantt] checkpoint iter=50 start=1796391322.681326 end=1796391329.233400
+[pca] t=40 shape=(1, 512, 512, 32, 128) start=1796391245.892781 end=1796391352.700873 duration=106.808s explained_ratio=[0.9954, 0.0015, 0.0014]
+[gantt] pca iter=40 start=1796391245.892781 end=1796391352.704166
+Time analytics: 401.2865126132965
+Time diagnostics: 60.80726599693298
+Time moments derivative: 0.521742582321167
+Time hyperblock: 25.26258111000061
+Time checkpoint: 104.76397490501404
+Time pca: 215.87534093856812
+Memory [all_callbacks] (process): no samples
+Memory [spilled_memory] (spilled): no samples

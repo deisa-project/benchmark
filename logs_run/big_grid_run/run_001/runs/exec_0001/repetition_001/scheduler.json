@@ -1,0 +1,13 @@
+{
+  "type": "Scheduler",
+  "id": "Scheduler-36545b6a-9679-42cf-8241-e1392960867f",
+  "address": "tcp://10.80.2.181:8786",
+  "services": {
+    "dashboard": 8787
+  },
+  "started": 1796387095.069888,
+  "n_workers": 0,
+  "total_threads": 0,
+  "total_memory": 0,
+  "workers": {}
+}

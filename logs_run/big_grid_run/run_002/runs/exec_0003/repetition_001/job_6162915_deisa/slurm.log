@@ -1,0 +1,18 @@
++ export DEISA_VERSION=ray
++ DEISA_VERSION=ray
+++ cd /lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_001/runs/exec_0003/repetition_001/../../../../..
+++ pwd
++ BASE_DIR=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu
++ TOOLCHAIN_ENV=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/toolchains/adastra/mi250/environment.sh
++ VENV_ACTIVATE=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/.gys_env/bin/activate
++ GYS_DEISA_BENCH_BIN=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/build/simulations/deisa_bench/gys_deisa_bench
++ ANALYTICS_SCRIPT=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/processing/diagnostics.py
++ PDI_CONFIG=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/simulations/deisa_bench/params/pdi_out_diags.yaml
++ GYS_CONF=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_001/runs/exec_0003/repetition_001/gys_compress.yaml
++ EXECUTION_DIR=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_001/runs/exec_0003/repetition_001
++ GPU_BINDING=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_001/runs/exec_0003/repetition_001/mi250_gpu_binding.sh
++ LOG_DIR=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_001/runs/exec_0003/repetition_001/job_6162915_deisa
++ mkdir -p /lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_001/runs/exec_0003/repetition_001/job_6162915_deisa
++ SLURM_BOOT_LOG=/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_001/runs/exec_0003/repetition_001/slurm-6162915.log
++ mv -f /lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_001/runs/exec_0003/repetition_001/slurm-6162915.log /lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_001/runs/exec_0003/repetition_001/job_6162915_deisa/slurm.log
++ exec

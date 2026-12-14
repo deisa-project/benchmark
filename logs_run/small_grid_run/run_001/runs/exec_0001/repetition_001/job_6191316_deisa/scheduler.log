@@ -1,0 +1,116 @@
+2026-12-07 15:13:21,251 - distributed.scheduler - INFO - -----------------------------------------------
+2026-12-07 15:13:22,434 - distributed.http.proxy - INFO - To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-12-07 15:13:22,465 - distributed.scheduler - INFO - State start
+2026-12-07 15:13:22,469 - distributed.scheduler - INFO - -----------------------------------------------
+2026-12-07 15:13:22,469 - distributed.scheduler - INFO -   Scheduler at:    tcp://10.80.1.191:8786
+2026-12-07 15:13:22,470 - distributed.scheduler - INFO -   dashboard at:  http://10.80.1.191:8787/status
+2026-12-07 15:13:22,472 - distributed.scheduler - INFO - Registering Worker plugin shuffle
+2026-12-07 15:13:26,723 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.191:41899 name: tcp://10.80.1.191:41899
+2026-12-07 15:13:26,785 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.191:41899
+2026-12-07 15:13:26,785 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:45814
+2026-12-07 15:13:26,786 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.191:40129 name: tcp://10.80.1.191:40129
+2026-12-07 15:13:26,786 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.191:40129
+2026-12-07 15:13:26,786 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:45806
+2026-12-07 15:13:26,786 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.191:35403 name: tcp://10.80.1.191:35403
+2026-12-07 15:13:26,786 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.191:35403
+2026-12-07 15:13:26,786 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:45796
+2026-12-07 15:13:26,787 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.191:33327 name: tcp://10.80.1.191:33327
+2026-12-07 15:13:26,787 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.191:33327
+2026-12-07 15:13:26,787 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:45816
+2026-12-07 15:13:26,787 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.191:43521 name: tcp://10.80.1.191:43521
+2026-12-07 15:13:26,787 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.191:43521
+2026-12-07 15:13:26,788 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:45780
+2026-12-07 15:13:26,788 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.191:44323 name: tcp://10.80.1.191:44323
+2026-12-07 15:13:26,788 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.191:44323
+2026-12-07 15:13:26,788 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:45798
+2026-12-07 15:13:28,805 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.89:37819 name: tcp://10.80.2.89:37819
+2026-12-07 15:13:28,805 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.89:37819
+2026-12-07 15:13:28,805 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:53952
+2026-12-07 15:13:28,805 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.89:39097 name: tcp://10.80.2.89:39097
+2026-12-07 15:13:28,805 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.89:39097
+2026-12-07 15:13:28,805 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:53976
+2026-12-07 15:13:28,805 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.89:42849 name: tcp://10.80.2.89:42849
+2026-12-07 15:13:28,806 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.89:42849
+2026-12-07 15:13:28,806 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:53934
+2026-12-07 15:13:28,806 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.89:40871 name: tcp://10.80.2.89:40871
+2026-12-07 15:13:28,806 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.89:40871
+2026-12-07 15:13:28,806 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:53972
+2026-12-07 15:13:28,807 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.89:46297 name: tcp://10.80.2.89:46297
+2026-12-07 15:13:28,807 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.89:46297
+2026-12-07 15:13:28,807 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:53992
+2026-12-07 15:13:28,808 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.89:37627 name: tcp://10.80.2.89:37627
+2026-12-07 15:13:28,808 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.89:37627
+2026-12-07 15:13:28,808 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:53926
+2026-12-07 15:13:28,808 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.89:35681 name: tcp://10.80.2.89:35681
+2026-12-07 15:13:28,808 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.89:35681
+2026-12-07 15:13:28,808 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:53978
+2026-12-07 15:13:28,809 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.89:43751 name: tcp://10.80.2.89:43751
+2026-12-07 15:13:28,809 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.89:43751
+2026-12-07 15:13:28,809 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:53950
+2026-12-07 15:13:37,508 - distributed.scheduler - INFO - Receive client connection: Client-deisa-652d3156-f248-11f1-81f6-0040a6864989
+2026-12-07 15:13:37,508 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:45528
+2026-12-07 15:13:37,511 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-07 15:13:40,102 - distributed.scheduler - INFO - Receive client connection: Client-worker-66bf1413-f248-11f1-814a-0040a6864989
+2026-12-07 15:13:40,102 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:33042
+2026-12-07 15:13:42,475 - distributed.scheduler - INFO - Receive client connection: Client-bridge-0-6824cce9-f248-11f1-8212-0040a6864989
+2026-12-07 15:13:42,475 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:33056
+2026-12-07 15:13:46,600 - distributed.scheduler - INFO - Receive client connection: Client-bridge-7-6a9a5b72-f248-11f1-8219-0040a6864989
+2026-12-07 15:13:46,600 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:33070
+2026-12-07 15:13:46,603 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-07 15:13:46,609 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-07 15:13:46,626 - distributed.worker - INFO - Run out-of-band function 'lambda'
+2026-12-07 15:13:46,679 - distributed.scheduler - INFO - Receive client connection: Client-bridge-6-6aa6c2d1-f248-11f1-8218-0040a6864989
+2026-12-07 15:13:46,679 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:33096
+2026-12-07 15:13:46,682 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-07 15:13:52,510 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e28c342-f248-11f1-8158-0040a6864989
+2026-12-07 15:13:52,510 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:50352
+2026-12-07 15:13:52,520 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e29ce29-f248-11f1-814d-0040a6864989
+2026-12-07 15:13:52,520 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:50366
+2026-12-07 15:13:52,544 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e2bba09-f248-11f1-8157-0040a6864989
+2026-12-07 15:13:52,544 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:50380
+2026-12-07 15:13:52,546 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e2bde1d-f248-11f1-8152-0040a6864989
+2026-12-07 15:13:52,546 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:50392
+2026-12-07 15:13:52,546 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e2dae9b-f248-11f1-8146-0040a6864989
+2026-12-07 15:13:52,546 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:50394
+2026-12-07 15:13:52,547 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e2e4e3f-f248-11f1-8146-0040a6864989
+2026-12-07 15:13:52,547 - distributed.core - INFO - Starting established connection to tcp://10.80.1.191:50406
+2026-12-07 15:13:52,767 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e495fe9-f248-11f1-b38b-0040a687424c
+2026-12-07 15:13:52,767 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:35062
+2026-12-07 15:13:52,781 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e4e8cfa-f248-11f1-b392-0040a687424c
+2026-12-07 15:13:52,781 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:35072
+2026-12-07 15:13:52,782 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e4e59fb-f248-11f1-b384-0040a687424c
+2026-12-07 15:13:52,782 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:35070
+2026-12-07 15:13:52,800 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e4e7661-f248-11f1-b38e-0040a687424c
+2026-12-07 15:13:52,801 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:35074
+2026-12-07 15:13:52,801 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e4e5897-f248-11f1-b385-0040a687424c
+2026-12-07 15:13:52,801 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:35090
+2026-12-07 15:13:52,802 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e4e741d-f248-11f1-b377-0040a687424c
+2026-12-07 15:13:52,803 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:35106
+2026-12-07 15:13:52,803 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e4dd730-f248-11f1-b37a-0040a687424c
+2026-12-07 15:13:52,803 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:35122
+2026-12-07 15:13:52,803 - distributed.scheduler - INFO - Receive client connection: Client-worker-6e4e46a9-f248-11f1-b37f-0040a687424c
+2026-12-07 15:13:52,803 - distributed.core - INFO - Starting established connection to tcp://10.80.2.89:35132
+2026-12-07 15:16:32,030 - distributed.scheduler - INFO - Remove client Client-bridge-7-6a9a5b72-f248-11f1-8219-0040a6864989
+2026-12-07 15:16:32,031 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.1.191:33070; closing.
+2026-12-07 15:16:32,031 - distributed.scheduler - INFO - Remove client Client-bridge-6-6aa6c2d1-f248-11f1-8218-0040a6864989
+2026-12-07 15:16:32,031 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.1.191:33096; closing.
+2026-12-07 15:16:32,032 - distributed.scheduler - INFO - Remove client Client-bridge-7-6a9a5b72-f248-11f1-8219-0040a6864989
+2026-12-07 15:16:32,032 - distributed.scheduler - INFO - Remove client Client-bridge-6-6aa6c2d1-f248-11f1-8218-0040a6864989
+2026-12-07 15:16:32,036 - distributed.scheduler - INFO - Close client connection: Client-bridge-7-6a9a5b72-f248-11f1-8219-0040a6864989
+2026-12-07 15:16:32,036 - distributed.scheduler - INFO - Close client connection: Client-bridge-6-6aa6c2d1-f248-11f1-8218-0040a6864989
+2026-12-07 15:16:32,044 - distributed.scheduler - INFO - Remove client Client-bridge-0-6824cce9-f248-11f1-8212-0040a6864989
+2026-12-07 15:16:32,044 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.1.191:33056; closing.
+2026-12-07 15:16:32,044 - distributed.scheduler - INFO - Remove client Client-bridge-0-6824cce9-f248-11f1-8212-0040a6864989
+2026-12-07 15:16:32,049 - distributed.scheduler - INFO - Close client connection: Client-bridge-0-6824cce9-f248-11f1-8212-0040a6864989
+2026-12-07 15:16:32,064 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-07 15:16:33,066 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-07 15:16:36,516 - distributed.core - INFO - Event loop was unresponsive in Scheduler for 3.04s.  This is often caused by long-running GIL-holding functions or moving large chunks of data. This can cause timeouts and instability.
+2026-12-07 15:16:36,920 - distributed.scheduler - INFO - Remove client Client-deisa-652d3156-f248-11f1-81f6-0040a6864989
+2026-12-07 15:16:36,921 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.1.191:45528; closing.
+2026-12-07 15:16:36,921 - distributed.scheduler - INFO - Remove client Client-deisa-652d3156-f248-11f1-81f6-0040a6864989
+2026-12-07 15:16:36,922 - distributed.scheduler - INFO - Close client connection: Client-deisa-652d3156-f248-11f1-81f6-0040a6864989
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-07T15:16:44.408] error: *** STEP 6191316.0 ON g1201 CANCELLED AT 2026-12-07T15:16:44 DUE to SIGNAL Killed ***
+srun: error: g1201: task 0: Killed
+srun: Terminating StepId=6191316.0

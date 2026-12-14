@@ -1,0 +1,71 @@
+{
+  "benchmark": "ISAV 2026",
+  "repetitions": 1,
+  "complete": true,
+  "executions": {
+    "exec_0002": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-04 13:36:09",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 26.203678369522095,
+            "time_simulation_init": 9.13941,
+            "time_bridge_init": 7.11094,
+            "time_full_simulation": 415.35,
+            "time_analytics": 445.11485385894775,
+            "time_hyperblock": 37.20317196846008,
+            "time_checkpoint": 137.70080947875977,
+            "time_diagnostics": 111.43521308898926,
+            "time_pca": 209.6850733757019,
+            "time_total": 431.6
+          },
+          "submission_time": "2026-12-04 13:24:27",
+          "job_start": null
+        }
+      }
+    },
+    "exec_0003": {
+      "reps": {
+        "1": {
+          "status": "FAILED",
+          "error": null,
+          "end_time": "2026-12-04 13:35:08",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": null,
+          "submission_time": "2026-12-04 13:24:27",
+          "job_start": null
+        }
+      }
+    },
+    "exec_0001": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-04 13:33:29",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 27.723219871520996,
+            "time_simulation_init": 8.30013,
+            "time_bridge_init": 4.06607,
+            "time_full_simulation": 389.064,
+            "time_analytics": 413.33347368240356,
+            "time_hyperblock": 24.690815448760986,
+            "time_checkpoint": 84.51609182357788,
+            "time_diagnostics": 85.87898445129395,
+            "time_pca": 226.89936470985413,
+            "time_total": 401.43
+          },
+          "submission_time": "2026-12-04 13:24:27",
+          "job_start": null
+        }
+      }
+    }
+  }
+}

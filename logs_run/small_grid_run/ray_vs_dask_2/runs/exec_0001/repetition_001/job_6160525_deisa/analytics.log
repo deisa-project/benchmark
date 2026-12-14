@@ -1,0 +1,442 @@
+_register_callback_impl: callback 'compute_fluid_moments' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+_register_callback_impl: callback 'write_hyperblock_derivative' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+_register_callback_impl: callback 'write_checkpoint' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+_register_callback_impl: callback 'mergeable_pca' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+[gantt] checkpoint iter=0 start=1796375431.745789 end=1796375433.238545
+[gantt] diagnostics iter=2 start=1796375432.780147 end=1796375433.425375
+[gantt] diagnostics iter=0 start=1796375431.735435 end=1796375433.431131
+[gantt] diagnostics iter=4 start=1796375433.200942 end=1796375433.485694
+[gantt] checkpoint iter=6 start=1796375433.619450 end=1796375433.950845
+[gantt] diagnostics iter=6 start=1796375433.621033 end=1796375433.962204
+[gantt] diagnostics iter=8 start=1796375433.991006 end=1796375434.426529
+[pca] t=10 shape=(1, 48, 48, 8, 32) start=1796375434.336067 end=1796375434.636503 duration=0.300s explained_ratio=[0.995, 0.0018, 0.0016]
+[gantt] pca iter=10 start=1796375434.336067 end=1796375434.636735
+[gantt] checkpoint iter=8 start=1796375433.996202 end=1796375434.739739
+[gantt] hyperblock iter=10 start=1796375434.373014 end=1796375434.771950
+[gantt] diagnostics iter=10 start=1796375434.345626 end=1796375434.925693
+[gantt] moments_dt iter=10 start=1796375434.925736 end=1796375435.108103
+[gantt] hyperblock iter=12 start=1796375434.784434 end=1796375435.116759
+[gantt] diagnostics iter=12 start=1796375434.773721 end=1796375435.226278
+[gantt] moments_dt iter=12 start=1796375435.226321 end=1796375435.335866
+[gantt] hyperblock iter=14 start=1796375435.132732 end=1796375435.424607
+[gantt] checkpoint iter=14 start=1796375435.130980 end=1796375435.505564
+[gantt] diagnostics iter=14 start=1796375435.123857 end=1796375435.538414
+[gantt] moments_dt iter=14 start=1796375435.538450 end=1796375435.638915
+[gantt] hyperblock iter=16 start=1796375435.474653 end=1796375435.762774
+[gantt] diagnostics iter=16 start=1796375435.468368 end=1796375435.799162
+[gantt] moments_dt iter=16 start=1796375435.799196 end=1796375435.970290
+[gantt] hyperblock iter=18 start=1796375435.825055 end=1796375436.123874
+[gantt] checkpoint iter=18 start=1796375435.817279 end=1796375436.187805
+[gantt] diagnostics iter=18 start=1796375435.810559 end=1796375436.236301
+[gantt] moments_dt iter=18 start=1796375436.236408 end=1796375436.349680
+[pca] t=20 shape=(1, 48, 48, 8, 32) start=1796375436.137158 end=1796375436.383668 duration=0.247s explained_ratio=[0.9957, 0.0014, 0.0014]
+[gantt] pca iter=20 start=1796375436.137158 end=1796375436.385869
+[gantt] hyperblock iter=20 start=1796375436.155741 end=1796375436.436855
+[gantt] diagnostics iter=20 start=1796375436.149214 end=1796375436.467883
+[gantt] moments_dt iter=20 start=1796375436.467920 end=1796375436.634368
+[gantt] hyperblock iter=22 start=1796375436.504486 end=1796375436.803459
+[gantt] checkpoint iter=22 start=1796375436.503457 end=1796375436.880470
+[gantt] diagnostics iter=22 start=1796375436.495755 end=1796375436.939296
+[gantt] moments_dt iter=22 start=1796375436.939336 end=1796375437.050638
+[gantt] hyperblock iter=24 start=1796375436.841489 end=1796375437.124561
+[gantt] diagnostics iter=24 start=1796375436.835296 end=1796375437.165507
+[gantt] moments_dt iter=24 start=1796375437.165541 end=1796375437.334660
+[gantt] checkpoint iter=26 start=1796375437.178067 end=1796375437.545791
+[gantt] hyperblock iter=26 start=1796375437.181088 end=1796375437.546754
+[gantt] diagnostics iter=26 start=1796375437.172911 end=1796375437.609357
+[gantt] moments_dt iter=26 start=1796375437.609404 end=1796375437.723321
+[gantt] hyperblock iter=28 start=1796375437.505728 end=1796375437.813670
+[gantt] diagnostics iter=28 start=1796375437.507162 end=1796375437.904289
+[gantt] moments_dt iter=28 start=1796375437.904381 end=1796375438.032923
+[pca] t=30 shape=(1, 48, 48, 8, 32) start=1796375437.849424 end=1796375438.134787 duration=0.285s explained_ratio=[0.9959, 0.0014, 0.0014]
+[gantt] pca iter=30 start=1796375437.849424 end=1796375438.135015
+[gantt] hyperblock iter=30 start=1796375437.868969 end=1796375438.167048
+[gantt] checkpoint iter=30 start=1796375437.867425 end=1796375438.250357
+[gantt] diagnostics iter=30 start=1796375437.861791 end=1796375438.338586
+[gantt] moments_dt iter=30 start=1796375438.338624 end=1796375438.482903
+[gantt] hyperblock iter=32 start=1796375438.200155 end=1796375438.579304
+[gantt] diagnostics iter=32 start=1796375438.201251 end=1796375438.620068
+[gantt] moments_dt iter=32 start=1796375438.620105 end=1796375438.748504
+[gantt] hyperblock iter=34 start=1796375438.556759 end=1796375438.917633
+[gantt] checkpoint iter=34 start=1796375438.548575 end=1796375438.947978
+[gantt] diagnostics iter=34 start=1796375438.542367 end=1796375438.978082
+[gantt] moments_dt iter=34 start=1796375438.978117 end=1796375439.105010
+[gantt] hyperblock iter=36 start=1796375438.881100 end=1796375439.175258
+[gantt] diagnostics iter=36 start=1796375438.882251 end=1796375439.216571
+[gantt] moments_dt iter=36 start=1796375439.216604 end=1796375439.388990
+[gantt] hyperblock iter=38 start=1796375439.231734 end=1796375439.511124
+[gantt] diagnostics iter=38 start=1796375439.224377 end=1796375439.653181
+[gantt] moments_dt iter=38 start=1796375439.653241 end=1796375439.767390
+[gantt] hyperblock iter=40 start=1796375439.562606 end=1796375439.837205
+[gantt] checkpoint iter=38 start=1796375439.233012 end=1796375439.955199
+[pca] t=40 shape=(1, 48, 48, 8, 32) start=1796375439.547635 end=1796375439.996956 duration=0.449s explained_ratio=[0.9959, 0.0014, 0.0014]
+[gantt] pca iter=40 start=1796375439.547635 end=1796375439.997096
+[gantt] diagnostics iter=40 start=1796375439.564084 end=1796375440.078986
+[gantt] moments_dt iter=40 start=1796375440.079028 end=1796375440.247609
+[gantt] hyperblock iter=42 start=1796375439.930150 end=1796375440.303482
+[gantt] diagnostics iter=42 start=1796375439.919199 end=1796375440.386152
+[gantt] moments_dt iter=42 start=1796375440.386210 end=1796375440.500348
+[gantt] hyperblock iter=44 start=1796375440.267987 end=1796375440.589184
+[gantt] diagnostics iter=44 start=1796375440.260387 end=1796375440.690585
+[gantt] moments_dt iter=44 start=1796375440.690647 end=1796375440.786919
+[gantt] checkpoint iter=44 start=1796375440.265993 end=1796375440.947442
+[gantt] hyperblock iter=46 start=1796375440.607246 end=1796375441.002953
+[gantt] hyperblock iter=48 start=1796375440.973557 end=1796375441.412829
+[pca] t=50 shape=(1, 48, 48, 8, 32) start=1796375441.344734 end=1796375441.475594 duration=0.131s explained_ratio=[0.9964, 0.0017, 0.0012]
+[gantt] pca iter=50 start=1796375441.344734 end=1796375441.476065
+[gantt] diagnostics iter=46 start=1796375440.602182 end=1796375441.606831
+[gantt] diagnostics iter=48 start=1796375440.967053 end=1796375441.651329
+[gantt] checkpoint iter=50 start=1796375441.381546 end=1796375441.761269
+[gantt] moments_dt iter=46 start=1796375441.606979 end=1796375441.998110
+[gantt] hyperblock iter=50 start=1796375441.388171 end=1796375442.012021
+[gantt] moments_dt iter=48 start=1796375441.651384 end=1796375442.051642
+[gantt] diagnostics iter=50 start=1796375441.376362 end=1796375442.178993
+[gantt] hyperblock iter=52 start=1796375441.720979 end=1796375442.310767
+[gantt] diagnostics iter=52 start=1796375441.713325 end=1796375442.333550
+[gantt] checkpoint iter=54 start=1796375442.060104 end=1796375442.427083
+[gantt] moments_dt iter=50 start=1796375442.179200 end=1796375442.510532
+[gantt] hyperblock iter=54 start=1796375442.062154 end=1796375442.649907
+[gantt] moments_dt iter=52 start=1796375442.333610 end=1796375442.705498
+[gantt] diagnostics iter=54 start=1796375442.053988 end=1796375442.715647
+[gantt] hyperblock iter=56 start=1796375442.392910 end=1796375442.959387
+[gantt] diagnostics iter=56 start=1796375442.387145 end=1796375442.975289
+[gantt] moments_dt iter=54 start=1796375442.715684 end=1796375443.029456
+[gantt] checkpoint iter=58 start=1796375442.755637 end=1796375443.104037
+[pca] t=60 shape=(1, 48, 48, 8, 32) start=1796375443.055056 end=1796375443.174652 duration=0.120s explained_ratio=[0.996, 0.0025, 0.0006]
+[gantt] pca iter=60 start=1796375443.055056 end=1796375443.174698
+[gantt] hyperblock iter=58 start=1796375442.731441 end=1796375443.313651
+[gantt] moments_dt iter=56 start=1796375442.975354 end=1796375443.339818
+[gantt] diagnostics iter=58 start=1796375442.725444 end=1796375443.348858
+[gantt] hyperblock iter=60 start=1796375443.064952 end=1796375443.640509
+[gantt] diagnostics iter=60 start=1796375443.066140 end=1796375443.647311
+[gantt] moments_dt iter=58 start=1796375443.349023 end=1796375443.661139
+[gantt] checkpoint iter=62 start=1796375443.411755 end=1796375443.787987
+[gantt] moments_dt iter=60 start=1796375443.647348 end=1796375443.929649
+[gantt] hyperblock iter=62 start=1796375443.411679 end=1796375443.944638
+[gantt] diagnostics iter=62 start=1796375443.405400 end=1796375443.969706
+[gantt] moments_dt iter=62 start=1796375443.969743 end=1796375444.271143
+[gantt] diagnostics iter=64 start=1796375443.744891 end=1796375444.275451
+[gantt] hyperblock iter=64 start=1796375443.751019 end=1796375444.290075
+[gantt] checkpoint iter=66 start=1796375444.088626 end=1796375444.456398
+[gantt] moments_dt iter=64 start=1796375444.275489 end=1796375444.495569
+[gantt] hyperblock iter=66 start=1796375444.096269 end=1796375444.533086
+[gantt] diagnostics iter=66 start=1796375444.090146 end=1796375444.569292
+[gantt] moments_dt iter=66 start=1796375444.569330 end=1796375444.725468
+[gantt] hyperblock iter=68 start=1796375444.435855 end=1796375444.770785
+[gantt] diagnostics iter=68 start=1796375444.425751 end=1796375444.831750
+[pca] t=70 shape=(1, 48, 48, 8, 32) start=1796375444.782823 end=1796375444.889101 duration=0.106s explained_ratio=[0.9961, 0.0015, 0.0013]
+[gantt] pca iter=70 start=1796375444.782823 end=1796375444.889367
+[gantt] moments_dt iter=68 start=1796375444.837037 end=1796375444.979491
+[gantt] hyperblock iter=70 start=1796375444.813865 end=1796375445.141083
+[gantt] checkpoint iter=70 start=1796375444.802200 end=1796375445.199996
+[gantt] diagnostics iter=70 start=1796375444.803773 end=1796375445.280114
+[gantt] moments_dt iter=70 start=1796375445.280152 end=1796375445.441251
+[gantt] hyperblock iter=72 start=1796375445.146245 end=1796375445.526765
+[gantt] diagnostics iter=72 start=1796375445.147530 end=1796375445.565296
+[gantt] moments_dt iter=72 start=1796375445.565332 end=1796375445.678417
+[gantt] hyperblock iter=74 start=1796375445.497947 end=1796375445.843421
+[gantt] checkpoint iter=74 start=1796375445.499760 end=1796375445.889100
+[gantt] diagnostics iter=74 start=1796375445.487669 end=1796375445.915653
+[gantt] moments_dt iter=74 start=1796375445.915689 end=1796375446.024593
+[gantt] hyperblock iter=76 start=1796375445.840099 end=1796375446.107456
+[gantt] diagnostics iter=76 start=1796375445.833973 end=1796375446.150590
+[gantt] moments_dt iter=76 start=1796375446.150624 end=1796375446.324437
+[gantt] hyperblock iter=78 start=1796375446.177564 end=1796375446.545041
+[gantt] checkpoint iter=78 start=1796375446.175185 end=1796375446.581749
+[gantt] diagnostics iter=78 start=1796375446.168067 end=1796375446.608073
+[pca] t=80 shape=(1, 48, 48, 8, 32) start=1796375446.502165 end=1796375446.641511 duration=0.139s explained_ratio=[0.997, 0.0014, 0.0013]
+[gantt] pca iter=80 start=1796375446.502165 end=1796375446.641640
+[gantt] moments_dt iter=78 start=1796375446.608111 end=1796375446.736122
+[gantt] hyperblock iter=80 start=1796375446.528984 end=1796375446.811509
+[gantt] diagnostics iter=80 start=1796375446.512927 end=1796375446.853633
+[gantt] moments_dt iter=80 start=1796375446.853667 end=1796375447.028629
+[gantt] hyperblock iter=82 start=1796375446.874144 end=1796375447.166662
+[gantt] checkpoint iter=82 start=1796375446.866983 end=1796375447.241358
+[gantt] diagnostics iter=82 start=1796375446.860868 end=1796375447.294897
+[gantt] moments_dt iter=82 start=1796375447.298606 end=1796375447.421201
+[gantt] hyperblock iter=84 start=1796375447.203684 end=1796375447.500660
+[gantt] diagnostics iter=84 start=1796375447.197986 end=1796375447.537312
+[gantt] moments_dt iter=84 start=1796375447.537346 end=1796375447.709518
+[gantt] hyperblock iter=86 start=1796375447.551683 end=1796375447.870516
+[gantt] checkpoint iter=86 start=1796375447.544131 end=1796375447.917609
+[gantt] diagnostics iter=86 start=1796375447.546471 end=1796375447.960116
+[gantt] moments_dt iter=86 start=1796375447.960153 end=1796375448.070251
+[gantt] hyperblock iter=88 start=1796375447.888705 end=1796375448.160668
+[gantt] diagnostics iter=88 start=1796375447.880501 end=1796375448.214436
+[pca] t=90 shape=(1, 48, 48, 8, 32) start=1796375448.208281 end=1796375448.334413 duration=0.126s explained_ratio=[0.9962, 0.0014, 0.0014]
+[gantt] pca iter=90 start=1796375448.208281 end=1796375448.334818
+[gantt] moments_dt iter=88 start=1796375448.214473 end=1796375448.386371
+[gantt] hyperblock iter=90 start=1796375448.224744 end=1796375448.527422
+[gantt] checkpoint iter=90 start=1796375448.231009 end=1796375448.609982
+[gantt] diagnostics iter=90 start=1796375448.225950 end=1796375448.644845
+[gantt] moments_dt iter=90 start=1796375448.644949 end=1796375448.762052
+[gantt] hyperblock iter=92 start=1796375448.559834 end=1796375448.846929
+[gantt] diagnostics iter=92 start=1796375448.561001 end=1796375448.873122
+[gantt] moments_dt iter=92 start=1796375448.873155 end=1796375449.037296
+[gantt] hyperblock iter=94 start=1796375448.904702 end=1796375449.235220
+[gantt] checkpoint iter=94 start=1796375448.911417 end=1796375449.297265
+[gantt] diagnostics iter=94 start=1796375448.905944 end=1796375449.335875
+[gantt] moments_dt iter=94 start=1796375449.335919 end=1796375449.462245
+[gantt] hyperblock iter=96 start=1796375449.250582 end=1796375449.536911
+[gantt] diagnostics iter=96 start=1796375449.242335 end=1796375449.567245
+[gantt] moments_dt iter=96 start=1796375449.567279 end=1796375449.739878
+[gantt] hyperblock iter=98 start=1796375449.592190 end=1796375449.890947
+[gantt] checkpoint iter=98 start=1796375449.590804 end=1796375449.965581
+[gantt] diagnostics iter=98 start=1796375449.584355 end=1796375450.012890
+[pca] t=100 shape=(1, 48, 48, 8, 32) start=1796375449.916464 end=1796375450.031826 duration=0.115s explained_ratio=[0.9964, 0.0014, 0.0013]
+[gantt] pca iter=100 start=1796375449.916464 end=1796375450.033150
+[gantt] moments_dt iter=98 start=1796375450.012948 end=1796375450.160952
+[gantt] hyperblock iter=100 start=1796375449.935932 end=1796375450.257590
+[gantt] diagnostics iter=100 start=1796375449.923719 end=1796375450.327142
+[gantt] moments_dt iter=100 start=1796375450.327267 end=1796375450.462864
+[gantt] checkpoint iter=102 start=1796375450.268179 end=1796375450.645473
+[gantt] hyperblock iter=102 start=1796375450.266440 end=1796375450.693404
+[gantt] diagnostics iter=102 start=1796375450.269744 end=1796375450.745884
+[gantt] moments_dt iter=102 start=1796375450.745933 end=1796375450.885151
+[gantt] hyperblock iter=104 start=1796375450.620988 end=1796375450.954313
+[gantt] diagnostics iter=104 start=1796375450.606189 end=1796375451.025256
+[gantt] moments_dt iter=104 start=1796375451.025434 end=1796375451.148490
+[gantt] checkpoint iter=106 start=1796375450.964215 end=1796375451.325906
+[gantt] hyperblock iter=106 start=1796375450.947757 end=1796375451.391256
+[gantt] diagnostics iter=106 start=1796375450.948985 end=1796375451.423098
+[gantt] moments_dt iter=106 start=1796375451.423150 end=1796375451.553831
+[gantt] hyperblock iter=108 start=1796375451.286906 end=1796375451.680831
+[gantt] diagnostics iter=108 start=1796375451.287978 end=1796375451.728773
+[pca] t=110 shape=(1, 48, 48, 8, 32) start=1796375451.609962 end=1796375451.774291 duration=0.164s explained_ratio=[0.9971, 0.0011, 0.001]
+[gantt] pca iter=110 start=1796375451.609962 end=1796375451.774878
+[gantt] moments_dt iter=108 start=1796375451.728812 end=1796375451.853514
+[gantt] hyperblock iter=110 start=1796375451.643776 end=1796375451.973514
+[gantt] checkpoint iter=110 start=1796375451.636951 end=1796375452.035074
+[gantt] diagnostics iter=110 start=1796375451.630245 end=1796375452.114380
+[gantt] moments_dt iter=110 start=1796375452.114425 end=1796375452.285041
+[gantt] hyperblock iter=112 start=1796375451.983909 end=1796375452.310354
+[gantt] diagnostics iter=112 start=1796375451.977789 end=1796375452.467685
+[gantt] moments_dt iter=112 start=1796375452.468174 end=1796375452.598738
+[gantt] hyperblock iter=114 start=1796375452.327197 end=1796375452.713830
+[gantt] checkpoint iter=114 start=1796375452.343580 end=1796375452.745868
+[gantt] diagnostics iter=114 start=1796375452.321602 end=1796375452.828146
+[gantt] moments_dt iter=114 start=1796375452.828183 end=1796375452.968489
+[gantt] hyperblock iter=116 start=1796375452.681216 end=1796375453.061206
+[gantt] diagnostics iter=116 start=1796375452.676136 end=1796375453.133848
+[gantt] moments_dt iter=116 start=1796375453.133885 end=1796375453.232527
+[gantt] hyperblock iter=118 start=1796375453.028754 end=1796375453.360321
+[gantt] checkpoint iter=118 start=1796375453.021574 end=1796375453.402711
+[pca] t=120 shape=(1, 48, 48, 8, 32) start=1796375453.352909 end=1796375453.465481 duration=0.113s explained_ratio=[0.9981, 0.0009, 0.0006]
+[gantt] pca iter=120 start=1796375453.352909 end=1796375453.465586
+[gantt] diagnostics iter=118 start=1796375453.023623 end=1796375453.472480
+[gantt] moments_dt iter=118 start=1796375453.472597 end=1796375453.577596
+[gantt] hyperblock iter=120 start=1796375453.363193 end=1796375453.661634
+[gantt] diagnostics iter=120 start=1796375453.364771 end=1796375453.691346
+[gantt] moments_dt iter=120 start=1796375453.691380 end=1796375453.857534
+[gantt] hyperblock iter=122 start=1796375453.712049 end=1796375453.997316
+[gantt] checkpoint iter=122 start=1796375453.710112 end=1796375454.081473
+[gantt] diagnostics iter=122 start=1796375453.703923 end=1796375454.143037
+[gantt] moments_dt iter=122 start=1796375454.143074 end=1796375454.246612
+[gantt] hyperblock iter=124 start=1796375454.057944 end=1796375454.332872
+[gantt] diagnostics iter=124 start=1796375454.042665 end=1796375454.374094
+[gantt] moments_dt iter=124 start=1796375454.374137 end=1796375454.530825
+[gantt] hyperblock iter=126 start=1796375454.403841 end=1796375454.702311
+[gantt] checkpoint iter=126 start=1796375454.395943 end=1796375454.769866
+[gantt] diagnostics iter=126 start=1796375454.385844 end=1796375454.839880
+[gantt] moments_dt iter=126 start=1796375454.839920 end=1796375454.955960
+[gantt] hyperblock iter=128 start=1796375454.737190 end=1796375455.040957
+[gantt] diagnostics iter=128 start=1796375454.729239 end=1796375455.126511
+[pca] t=130 shape=(1, 48, 48, 8, 32) start=1796375455.056887 end=1796375455.170773 duration=0.114s explained_ratio=[0.9963, 0.0018, 0.0017]
+[gantt] pca iter=130 start=1796375455.056887 end=1796375455.170882
+[gantt] moments_dt iter=128 start=1796375455.126557 end=1796375455.260586
+[gantt] hyperblock iter=130 start=1796375455.095221 end=1796375455.380013
+[gantt] checkpoint iter=130 start=1796375455.078622 end=1796375455.461701
+[gantt] diagnostics iter=130 start=1796375455.080299 end=1796375455.512388
+[gantt] moments_dt iter=130 start=1796375455.512473 end=1796375455.634086
+[gantt] hyperblock iter=132 start=1796375455.417010 end=1796375455.702404
+[gantt] diagnostics iter=132 start=1796375455.418192 end=1796375455.750349
+[gantt] moments_dt iter=132 start=1796375455.750384 end=1796375455.919852
+[gantt] hyperblock iter=134 start=1796375455.757462 end=1796375456.038423
+[gantt] checkpoint iter=134 start=1796375455.763670 end=1796375456.152397
+[gantt] diagnostics iter=134 start=1796375455.758599 end=1796375456.184414
+[gantt] moments_dt iter=134 start=1796375456.184739 end=1796375456.318427
+[gantt] hyperblock iter=136 start=1796375456.103998 end=1796375456.393597
+[gantt] diagnostics iter=136 start=1796375456.098139 end=1796375456.425660
+[gantt] moments_dt iter=136 start=1796375456.425694 end=1796375456.590934
+[gantt] hyperblock iter=138 start=1796375456.446145 end=1796375456.811339
+[gantt] checkpoint iter=138 start=1796375456.439376 end=1796375456.826311
+[pca] t=140 shape=(1, 48, 48, 8, 32) start=1796375456.767131 end=1796375456.876985 duration=0.110s explained_ratio=[0.9959, 0.0018, 0.0015]
+[gantt] pca iter=140 start=1796375456.767131 end=1796375456.877363
+[gantt] diagnostics iter=138 start=1796375456.440868 end=1796375456.884732
+[gantt] moments_dt iter=138 start=1796375456.884768 end=1796375456.983590
+[gantt] hyperblock iter=140 start=1796375456.787923 end=1796375457.087602
+[gantt] diagnostics iter=140 start=1796375456.788986 end=1796375457.114429
+[gantt] moments_dt iter=140 start=1796375457.114464 end=1796375457.293968
+[gantt] hyperblock iter=142 start=1796375457.141980 end=1796375457.467744
+[gantt] checkpoint iter=142 start=1796375457.132964 end=1796375457.525512
+[gantt] diagnostics iter=142 start=1796375457.135089 end=1796375457.593421
+[gantt] moments_dt iter=142 start=1796375457.593468 end=1796375457.677656
+[gantt] hyperblock iter=144 start=1796375457.477706 end=1796375457.802644
+[gantt] diagnostics iter=144 start=1796375457.472149 end=1796375457.875558
+[gantt] moments_dt iter=144 start=1796375457.875598 end=1796375458.023573
+[gantt] hyperblock iter=146 start=1796375457.823901 end=1796375458.109942
+[gantt] checkpoint iter=146 start=1796375457.822628 end=1796375458.198129
+[gantt] diagnostics iter=146 start=1796375457.815508 end=1796375458.250907
+[gantt] moments_dt iter=146 start=1796375458.250954 end=1796375458.372018
+[gantt] hyperblock iter=148 start=1796375458.163461 end=1796375458.460546
+[gantt] diagnostics iter=148 start=1796375458.156789 end=1796375458.542381
+[pca] t=150 shape=(1, 48, 48, 8, 32) start=1796375458.485923 end=1796375458.597085 duration=0.111s explained_ratio=[0.9962, 0.0016, 0.0015]
+[gantt] pca iter=150 start=1796375458.485923 end=1796375458.598114
+[gantt] moments_dt iter=148 start=1796375458.542426 end=1796375458.669176
+[gantt] checkpoint iter=150 start=1796375458.503308 end=1796375458.897682
+[gantt] hyperblock iter=150 start=1796375458.501983 end=1796375458.899083
+[gantt] diagnostics iter=150 start=1796375458.505103 end=1796375458.964279
+[gantt] moments_dt iter=150 start=1796375458.964317 end=1796375459.078336
+[gantt] hyperblock iter=152 start=1796375458.840322 end=1796375459.167782
+[gantt] diagnostics iter=152 start=1796375458.841377 end=1796375459.253214
+[gantt] moments_dt iter=152 start=1796375459.253263 end=1796375459.370281
+[gantt] hyperblock iter=154 start=1796375459.187423 end=1796375459.476212
+[gantt] checkpoint iter=154 start=1796375459.185498 end=1796375459.575268
+[gantt] diagnostics iter=154 start=1796375459.179375 end=1796375459.594197
+[gantt] moments_dt iter=154 start=1796375459.594242 end=1796375459.695561
+[gantt] hyperblock iter=156 start=1796375459.529134 end=1796375459.799225
+[gantt] diagnostics iter=156 start=1796375459.523005 end=1796375459.841745
+[gantt] moments_dt iter=156 start=1796375459.841786 end=1796375460.020931
+[gantt] hyperblock iter=158 start=1796375459.863883 end=1796375460.169409
+[gantt] checkpoint iter=158 start=1796375459.862038 end=1796375460.239392
+[pca] t=160 shape=(1, 48, 48, 8, 32) start=1796375460.188320 end=1796375460.304715 duration=0.116s explained_ratio=[0.9967, 0.0014, 0.0014]
+[gantt] pca iter=160 start=1796375460.188320 end=1796375460.304981
+[gantt] diagnostics iter=158 start=1796375459.864739 end=1796375460.319980
+[gantt] moments_dt iter=158 start=1796375460.320017 end=1796375460.438468
+[gantt] hyperblock iter=160 start=1796375460.210820 end=1796375460.529320
+[gantt] diagnostics iter=160 start=1796375460.198056 end=1796375460.616823
+[gantt] moments_dt iter=160 start=1796375460.616865 end=1796375460.783694
+[gantt] hyperblock iter=162 start=1796375460.543942 end=1796375460.931296
+[gantt] checkpoint iter=162 start=1796375460.567798 end=1796375460.940248
+[gantt] diagnostics iter=162 start=1796375460.545439 end=1796375461.029250
+[gantt] moments_dt iter=162 start=1796375461.029292 end=1796375461.173031
+[gantt] hyperblock iter=164 start=1796375460.903342 end=1796375461.238353
+[gantt] diagnostics iter=164 start=1796375460.898183 end=1796375461.327357
+[gantt] moments_dt iter=164 start=1796375461.327590 end=1796375461.433248
+[gantt] hyperblock iter=166 start=1796375461.249434 end=1796375461.564350
+[gantt] checkpoint iter=166 start=1796375461.247593 end=1796375461.628950
+[gantt] diagnostics iter=166 start=1796375461.241674 end=1796375461.658539
+[gantt] moments_dt iter=166 start=1796375461.658574 end=1796375461.750621
+[gantt] hyperblock iter=168 start=1796375461.595150 end=1796375461.860915
+[gantt] diagnostics iter=168 start=1796375461.589100 end=1796375461.923175
+[pca] t=170 shape=(1, 48, 48, 8, 32) start=1796375461.914754 end=1796375462.027466 duration=0.113s explained_ratio=[0.9966, 0.0022, 0.0007]
+[gantt] pca iter=170 start=1796375461.914754 end=1796375462.027556
+[gantt] moments_dt iter=168 start=1796375461.923213 end=1796375462.098728
+[gantt] hyperblock iter=170 start=1796375461.951860 end=1796375462.260413
+[gantt] checkpoint iter=170 start=1796375461.934307 end=1796375462.313917
+[gantt] diagnostics iter=170 start=1796375461.936434 end=1796375462.382212
+[gantt] moments_dt iter=170 start=1796375462.382318 end=1796375462.481894
+[gantt] hyperblock iter=172 start=1796375462.285537 end=1796375462.579562
+[gantt] diagnostics iter=172 start=1796375462.274961 end=1796375462.623019
+[gantt] moments_dt iter=172 start=1796375462.624213 end=1796375462.788211
+[gantt] hyperblock iter=174 start=1796375462.616625 end=1796375462.913284
+[gantt] checkpoint iter=174 start=1796375462.625620 end=1796375462.996096
+[gantt] diagnostics iter=174 start=1796375462.617782 end=1796375463.044837
+[gantt] moments_dt iter=174 start=1796375463.044900 end=1796375463.172305
+[gantt] hyperblock iter=176 start=1796375462.954608 end=1796375463.261002
+[gantt] diagnostics iter=176 start=1796375462.956151 end=1796375463.293061
+[gantt] moments_dt iter=176 start=1796375463.293095 end=1796375463.467999
+[gantt] hyperblock iter=178 start=1796375463.310176 end=1796375463.615533
+[gantt] checkpoint iter=178 start=1796375463.309832 end=1796375463.686569
+[pca] t=180 shape=(1, 48, 48, 8, 32) start=1796375463.629151 end=1796375463.740900 duration=0.112s explained_ratio=[0.9968, 0.0013, 0.0013]
+[gantt] pca iter=180 start=1796375463.629151 end=1796375463.741168
+[gantt] diagnostics iter=178 start=1796375463.302645 end=1796375463.788039
+[gantt] moments_dt iter=178 start=1796375463.788075 end=1796375463.884696
+[gantt] hyperblock iter=180 start=1796375463.645309 end=1796375464.029640
+[gantt] diagnostics iter=180 start=1796375463.648365 end=1796375464.070879
+[gantt] moments_dt iter=180 start=1796375464.070917 end=1796375464.194774
+[gantt] hyperblock iter=182 start=1796375463.998566 end=1796375464.298008
+[gantt] checkpoint iter=182 start=1796375464.009620 end=1796375464.388532
+[gantt] diagnostics iter=182 start=1796375463.991868 end=1796375464.427913
+[gantt] moments_dt iter=182 start=1796375464.427950 end=1796375464.517278
+[gantt] hyperblock iter=184 start=1796375464.335519 end=1796375464.632500
+[gantt] diagnostics iter=184 start=1796375464.337237 end=1796375464.662476
+[gantt] moments_dt iter=184 start=1796375464.662509 end=1796375464.824114
+[gantt] checkpoint iter=186 start=1796375464.682856 end=1796375465.053383
+[gantt] hyperblock iter=186 start=1796375464.685554 end=1796375465.118266
+[gantt] diagnostics iter=186 start=1796375464.676347 end=1796375465.151093
+[gantt] moments_dt iter=186 start=1796375465.151137 end=1796375465.238081
+[gantt] hyperblock iter=188 start=1796375465.014172 end=1796375465.364865
+[gantt] diagnostics iter=188 start=1796375465.015753 end=1796375465.428273
+[pca] t=190 shape=(1, 48, 48, 8, 32) start=1796375465.344179 end=1796375465.460921 duration=0.117s explained_ratio=[0.9967, 0.0015, 0.0011]
+[gantt] pca iter=190 start=1796375465.344179 end=1796375465.461147
+[gantt] moments_dt iter=188 start=1796375465.428311 end=1796375465.563442
+[gantt] checkpoint iter=190 start=1796375465.379518 end=1796375465.766744
+[gantt] hyperblock iter=190 start=1796375465.372534 end=1796375465.787839
+[gantt] diagnostics iter=190 start=1796375465.366764 end=1796375465.825347
+[gantt] moments_dt iter=190 start=1796375465.825392 end=1796375465.932058
+[gantt] hyperblock iter=192 start=1796375465.709091 end=1796375466.035043
+[gantt] diagnostics iter=192 start=1796375465.710665 end=1796375466.129294
+[gantt] moments_dt iter=192 start=1796375466.129368 end=1796375466.246297
+[gantt] hyperblock iter=194 start=1796375466.052521 end=1796375466.349100
+[gantt] checkpoint iter=194 start=1796375466.058859 end=1796375466.397352
+[gantt] diagnostics iter=194 start=1796375466.053721 end=1796375466.472638
+[gantt] moments_dt iter=194 start=1796375466.472675 end=1796375466.568244
+[gantt] hyperblock iter=196 start=1796375466.414965 end=1796375466.686967
+[gantt] diagnostics iter=196 start=1796375466.399932 end=1796375466.734523
+[gantt] moments_dt iter=196 start=1796375466.734559 end=1796375466.889991
+[gantt] hyperblock iter=198 start=1796375466.756519 end=1796375467.072417
+[gantt] checkpoint iter=198 start=1796375466.753995 end=1796375467.128875
+[gantt] diagnostics iter=198 start=1796375466.744166 end=1796375467.176925
+[pca] t=200 shape=(1, 48, 48, 8, 32) start=1796375467.076414 end=1796375467.186685 duration=0.110s explained_ratio=[0.9967, 0.0014, 0.0012]
+[gantt] pca iter=200 start=1796375467.076414 end=1796375467.186735
+[gantt] moments_dt iter=198 start=1796375467.176970 end=1796375467.268659
+[gantt] hyperblock iter=200 start=1796375467.100424 end=1796375467.353097
+[gantt] diagnostics iter=200 start=1796375467.094224 end=1796375467.401313
+[gantt] moments_dt iter=200 start=1796375467.401354 end=1796375467.455564
+Time analytics: 41.100651025772095
+Time diagnostics: 45.58557629585266
+Time moments derivative: 14.700059175491333
+Time hyperblock: 33.126365423202515
+Time checkpoint: 20.64853525161743
+Time pca: 3.207429885864258
+Memory [all_callbacks] (process): no samples
+Memory [spilled_memory] (spilled): no samples
+Traceback (most recent call last):
+  File "/lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/processing/diagnostics.py", line 339, in <module>
+    with contextlib.ExitStack() as sampling:
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/python-3.13.13-5erz/lib/python3.13/contextlib.py", line 619, in __exit__
+    raise exc
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/python-3.13.13-5erz/lib/python3.13/contextlib.py", line 604, in __exit__
+    if cb(*exc_details):
+       ~~^^^^^^^^^^^^^^
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/client.py", line 6311, in __exit__
+    client.sync(self.__aexit__, exc_type, exc_value, traceback, code=code)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/utils.py", line 376, in sync
+    return sync(
+        self.loop, func, *args, callback_timeout=callback_timeout, **kwargs
+    )
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/utils.py", line 452, in sync
+    raise error
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/utils.py", line 426, in f
+    result = yield future
+             ^^^^^^^^^^^^
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-tornado-6.5.8-ci2k/lib/python3.13/site-packages/tornado/gen.py", line 783, in run
+    value = future.result()
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/client.py", line 6296, in __aexit__
+    data = await client.scheduler.performance_report(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        start=self.start, last_count=self.last_count, code=code, mode=self.mode
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/core.py", line 1259, in send_recv_from_rpc
+    return await send_recv(comm=comm, op=key, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/core.py", line 1043, in send_recv
+    raise exc.with_traceback(tb)
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/core.py", line 834, in _handle_comm
+    result = await result
+    
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/scheduler.py", line 8500, in performance_report
+    compute, scheduler, workers = map(
+    ^^^^^^^^^^^^^^^
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/scheduler.py", line 8497, in profile_to_figure
+    figure, source = profile.plot_figure(data, sizing_mode="stretch_both")
+    ^^^^^^^^^^^
+  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/profile.py", line 484, in plot_figure
+    from bokeh.models import HoverTool
+      ^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'bokeh'

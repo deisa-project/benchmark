@@ -1,0 +1,49 @@
+{
+  "benchmark": "ISAV 2026",
+  "repetitions": 1,
+  "complete": true,
+  "executions": {
+    "exec_0002": {
+      "reps": {
+        "1": {
+          "status": "FAILED",
+          "error": null,
+          "end_time": "2026-12-13 20:15:42",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": null,
+          "submission_time": "2026-12-13 18:45:34",
+          "job_start": null
+        }
+      }
+    },
+    "exec_0001": {
+      "reps": {
+        "1": {
+          "status": "FAILED",
+          "error": null,
+          "end_time": "2026-12-13 19:44:29",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": null,
+          "submission_time": "2026-12-13 18:45:34",
+          "job_start": null
+        }
+      }
+    },
+    "exec_0003": {
+      "reps": {
+        "1": {
+          "status": "FAILED",
+          "error": null,
+          "end_time": "2026-12-13 20:27:15",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": null,
+          "submission_time": "2026-12-13 18:45:34",
+          "job_start": null
+        }
+      }
+    }
+  }
+}

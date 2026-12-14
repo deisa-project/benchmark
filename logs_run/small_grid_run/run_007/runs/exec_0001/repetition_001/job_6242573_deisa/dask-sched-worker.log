@@ -1,0 +1,23 @@
+2026-12-13 19:13:49,217 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.1.65:44535'
+2026-12-13 19:13:51,605 - distributed.worker - INFO -       Start worker at:     tcp://10.80.1.65:33103
+2026-12-13 19:13:51,606 - distributed.worker - INFO -          Listening to:     tcp://10.80.1.65:33103
+2026-12-13 19:13:51,606 - distributed.worker - INFO -          dashboard at:           10.80.1.65:37821
+2026-12-13 19:13:51,606 - distributed.worker - INFO - Waiting to connect to:      tcp://10.80.1.65:8786
+2026-12-13 19:13:51,606 - distributed.worker - INFO - -------------------------------------------------
+2026-12-13 19:13:51,606 - distributed.worker - INFO -               Threads:                         42
+2026-12-13 19:13:51,606 - distributed.worker - INFO -                Memory:                 224.00 GiB
+2026-12-13 19:13:51,606 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-gbak0oiv
+2026-12-13 19:13:51,606 - distributed.worker - INFO - -------------------------------------------------
+2026-12-13 19:13:51,851 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-13 19:13:51,852 - distributed.worker - INFO -         Registered to:      tcp://10.80.1.65:8786
+2026-12-13 19:13:51,852 - distributed.worker - INFO - -------------------------------------------------
+2026-12-13 19:13:51,852 - distributed.core - INFO - Starting established connection to tcp://10.80.1.65:8786
+[2026-12-13T19:43:23.293] error: *** STEP 6242573.2 ON g1025 CANCELLED AT 2026-12-13T19:43:23 DUE TO TIME LIMIT ***
+2026-12-13 19:43:23,297 - distributed._signals - INFO - Received signal SIGTERM (15)
+2026-12-13 19:43:23,297 - distributed.nanny - INFO - Closing Nanny at 'tcp://10.80.1.65:44535'. Reason: signal-15
+2026-12-13 19:43:23,297 - distributed.nanny - INFO - Nanny asking worker to close. Reason: signal-15
+2026-12-13 19:43:23,300 - distributed.worker - INFO - Stopping worker at tcp://10.80.1.65:33103. Reason: scheduler-close
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: error: g1025: task 0: Terminated
+srun: Terminating StepId=6242573.2

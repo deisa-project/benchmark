@@ -1,0 +1,88 @@
+{
+  "benchmark": "ISAV 2026",
+  "repetitions": 1,
+  "complete": true,
+  "executions": {
+    "exec_0002": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-08 13:11:33",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 16.269044637680054,
+            "time_simulation_init": 7.39925,
+            "time_bridge_init": 5.78829,
+            "time_full_simulation": 167.874,
+            "time_analytics": 176.5947232246399,
+            "time_to_first_data": 13.033023118972778,
+            "time_analytics_after_first_data": 163.56170010566711,
+            "time_hyperblock": 74.86708450317383,
+            "time_checkpoint": 46.3137891292572,
+            "time_diagnostics": 108.01198196411133,
+            "time_pca": 17.704081058502197,
+            "time_total": 181.061
+          },
+          "submission_time": "2026-12-08 13:06:01",
+          "job_start": null
+        }
+      }
+    },
+    "exec_0001": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-08 13:11:03",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 10.406649351119995,
+            "time_simulation_init": 6.33958,
+            "time_bridge_init": 0.274375,
+            "time_full_simulation": 173.976,
+            "time_analytics": 175.16561007499695,
+            "time_to_first_data": 4.770942211151123,
+            "time_analytics_after_first_data": 170.39466786384583,
+            "time_hyperblock": 87.63753294944763,
+            "time_checkpoint": 91.86028861999512,
+            "time_diagnostics": 102.42712450027466,
+            "time_pca": 11.381163358688354,
+            "time_total": 180.59
+          },
+          "submission_time": "2026-12-08 13:06:01",
+          "job_start": null
+        }
+      }
+    },
+    "exec_0003": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-08 13:11:33",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 17.078936100006104,
+            "time_simulation_init": 7.3649,
+            "time_bridge_init": 5.375,
+            "time_full_simulation": 169.433,
+            "time_analytics": 178.08939957618713,
+            "time_to_first_data": 13.017125844955444,
+            "time_analytics_after_first_data": 165.0722737312317,
+            "time_hyperblock": 80.11307668685913,
+            "time_checkpoint": 71.92374873161316,
+            "time_diagnostics": 107.90124821662903,
+            "time_pca": 23.24644136428833,
+            "time_total": 182.173
+          },
+          "submission_time": "2026-12-08 13:06:01",
+          "job_start": null
+        }
+      }
+    }
+  }
+}

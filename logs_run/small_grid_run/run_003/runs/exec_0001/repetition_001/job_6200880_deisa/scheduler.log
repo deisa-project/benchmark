@@ -1,0 +1,205 @@
+2026-12-08 14:22:32,081 - distributed.scheduler - INFO - -----------------------------------------------
+2026-12-08 14:22:33,280 - distributed.http.proxy - INFO - To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-12-08 14:22:33,311 - distributed.scheduler - INFO - State start
+2026-12-08 14:22:33,315 - distributed.scheduler - INFO - -----------------------------------------------
+2026-12-08 14:22:33,315 - distributed.scheduler - INFO -   Scheduler at:    tcp://10.80.2.220:8786
+2026-12-08 14:22:33,316 - distributed.scheduler - INFO -   dashboard at:  http://10.80.2.220:8787/status
+2026-12-08 14:22:33,318 - distributed.scheduler - INFO - Registering Worker plugin shuffle
+2026-12-08 14:22:37,529 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.220:43157 name: tcp://10.80.2.220:43157
+2026-12-08 14:22:37,591 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.220:43157
+2026-12-08 14:22:37,592 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:58488
+2026-12-08 14:22:37,592 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.220:37759 name: tcp://10.80.2.220:37759
+2026-12-08 14:22:37,592 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.220:37759
+2026-12-08 14:22:37,592 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:58470
+2026-12-08 14:22:37,592 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.220:35675 name: tcp://10.80.2.220:35675
+2026-12-08 14:22:37,593 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.220:35675
+2026-12-08 14:22:37,593 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:58450
+2026-12-08 14:22:37,593 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.220:42895 name: tcp://10.80.2.220:42895
+2026-12-08 14:22:37,593 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.220:42895
+2026-12-08 14:22:37,593 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:58472
+2026-12-08 14:22:37,594 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.220:35763 name: tcp://10.80.2.220:35763
+2026-12-08 14:22:37,594 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.220:35763
+2026-12-08 14:22:37,594 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:58466
+2026-12-08 14:22:37,594 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.2.220:38521 name: tcp://10.80.2.220:38521
+2026-12-08 14:22:37,594 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.2.220:38521
+2026-12-08 14:22:37,594 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:58454
+2026-12-08 14:22:39,263 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.0.45:46777 name: tcp://10.80.0.45:46777
+2026-12-08 14:22:39,264 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.0.45:46777
+2026-12-08 14:22:39,264 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:34066
+2026-12-08 14:22:39,264 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.0.45:34095 name: tcp://10.80.0.45:34095
+2026-12-08 14:22:39,264 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.0.45:34095
+2026-12-08 14:22:39,264 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:34044
+2026-12-08 14:22:39,264 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.0.45:32983 name: tcp://10.80.0.45:32983
+2026-12-08 14:22:39,265 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.0.45:32983
+2026-12-08 14:22:39,265 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:34058
+2026-12-08 14:22:39,265 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.0.45:38855 name: tcp://10.80.0.45:38855
+2026-12-08 14:22:39,265 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.0.45:38855
+2026-12-08 14:22:39,265 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:34034
+2026-12-08 14:22:39,265 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.0.45:42991 name: tcp://10.80.0.45:42991
+2026-12-08 14:22:39,265 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.0.45:42991
+2026-12-08 14:22:39,265 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:34052
+2026-12-08 14:22:39,266 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.0.45:37281 name: tcp://10.80.0.45:37281
+2026-12-08 14:22:39,266 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.0.45:37281
+2026-12-08 14:22:39,266 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:34062
+2026-12-08 14:22:39,267 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.0.45:39173 name: tcp://10.80.0.45:39173
+2026-12-08 14:22:39,267 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.0.45:39173
+2026-12-08 14:22:39,267 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:34016
+2026-12-08 14:22:39,267 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.0.45:37371 name: tcp://10.80.0.45:37371
+2026-12-08 14:22:39,267 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.0.45:37371
+2026-12-08 14:22:39,267 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:34028
+2026-12-08 14:22:48,474 - distributed.scheduler - INFO - Receive client connection: Client-deisa-7638cf00-f30a-11f1-8fff-0040a6867ae7
+2026-12-08 14:22:48,475 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:43600
+2026-12-08 14:22:48,478 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-08 14:22:53,136 - distributed.scheduler - INFO - Receive client connection: Client-worker-7905934f-f30a-11f1-b929-0040a686809b
+2026-12-08 14:22:53,137 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:49716
+2026-12-08 14:22:54,729 - distributed.scheduler - INFO - Receive client connection: Client-bridge-0-79f5ad13-f30a-11f1-901b-0040a6867ae7
+2026-12-08 14:22:54,730 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:41498
+2026-12-08 14:22:54,806 - distributed.scheduler - INFO - Receive client connection: Client-bridge-7-7a016d4d-f30a-11f1-9022-0040a6867ae7
+2026-12-08 14:22:54,806 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:41508
+2026-12-08 14:22:54,809 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-08 14:22:54,816 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-08 14:22:54,833 - distributed.worker - INFO - Run out-of-band function 'lambda'
+2026-12-08 14:22:54,887 - distributed.scheduler - INFO - Receive client connection: Client-bridge-6-7a0dde2c-f30a-11f1-9021-0040a6867ae7
+2026-12-08 14:22:54,887 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:41524
+2026-12-08 14:22:54,890 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-08 14:23:00,572 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d78c05c-f30a-11f1-8fbf-0040a6867ae7
+2026-12-08 14:23:00,572 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:41534
+2026-12-08 14:23:00,573 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d7a4660-f30a-11f1-8fcc-0040a6867ae7
+2026-12-08 14:23:00,573 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:41544
+2026-12-08 14:23:00,580 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d7c4652-f30a-11f1-8fc4-0040a6867ae7
+2026-12-08 14:23:00,581 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:41558
+2026-12-08 14:23:00,600 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d7ee250-f30a-11f1-b925-0040a686809b
+2026-12-08 14:23:00,600 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:43876
+2026-12-08 14:23:00,631 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d81b25e-f30a-11f1-8fc6-0040a6867ae7
+2026-12-08 14:23:00,631 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:41570
+2026-12-08 14:23:00,632 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d818b9a-f30a-11f1-8fd2-0040a6867ae7
+2026-12-08 14:23:00,632 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:41586
+2026-12-08 14:23:00,632 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d81cb1a-f30a-11f1-8fd1-0040a6867ae7
+2026-12-08 14:23:00,632 - distributed.core - INFO - Starting established connection to tcp://10.80.2.220:41590
+2026-12-08 14:23:00,633 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d83a198-f30a-11f1-b912-0040a686809b
+2026-12-08 14:23:00,633 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:43892
+2026-12-08 14:23:00,637 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d849cf5-f30a-11f1-b91a-0040a686809b
+2026-12-08 14:23:00,637 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:43898
+2026-12-08 14:23:00,656 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d83f6f1-f30a-11f1-b914-0040a686809b
+2026-12-08 14:23:00,656 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:43914
+2026-12-08 14:23:00,656 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d8218f0-f30a-11f1-b922-0040a686809b
+2026-12-08 14:23:00,656 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:43930
+2026-12-08 14:23:00,657 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d84b13c-f30a-11f1-b91f-0040a686809b
+2026-12-08 14:23:00,657 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:43940
+2026-12-08 14:23:00,658 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d84099b-f30a-11f1-b90d-0040a686809b
+2026-12-08 14:23:00,658 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:43946
+2026-12-08 14:23:00,660 - distributed.scheduler - INFO - Receive client connection: Client-worker-7d84b96a-f30a-11f1-b90d-0040a686809b
+2026-12-08 14:23:00,660 - distributed.core - INFO - Starting established connection to tcp://10.80.0.45:43954
+2026-12-08 14:26:41,308 - distributed.scheduler - INFO - Remove client Client-bridge-7-7a016d4d-f30a-11f1-9022-0040a6867ae7
+2026-12-08 14:26:41,308 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.2.220:41508; closing.
+2026-12-08 14:26:41,309 - distributed.scheduler - INFO - Remove client Client-bridge-7-7a016d4d-f30a-11f1-9022-0040a6867ae7
+2026-12-08 14:26:41,309 - distributed.scheduler - INFO - Remove client Client-bridge-6-7a0dde2c-f30a-11f1-9021-0040a6867ae7
+2026-12-08 14:26:41,309 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.2.220:41524; closing.
+2026-12-08 14:26:41,309 - distributed.scheduler - INFO - Remove client Client-bridge-6-7a0dde2c-f30a-11f1-9021-0040a6867ae7
+2026-12-08 14:26:41,310 - distributed.scheduler - INFO - Close client connection: Client-bridge-7-7a016d4d-f30a-11f1-9022-0040a6867ae7
+2026-12-08 14:26:41,310 - distributed.scheduler - INFO - Close client connection: Client-bridge-6-7a0dde2c-f30a-11f1-9021-0040a6867ae7
+2026-12-08 14:26:41,323 - distributed.scheduler - INFO - Remove client Client-bridge-0-79f5ad13-f30a-11f1-901b-0040a6867ae7
+2026-12-08 14:26:41,323 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.2.220:41498; closing.
+2026-12-08 14:26:41,323 - distributed.scheduler - INFO - Remove client Client-bridge-0-79f5ad13-f30a-11f1-901b-0040a6867ae7
+2026-12-08 14:26:41,324 - distributed.scheduler - INFO - Close client connection: Client-bridge-0-79f5ad13-f30a-11f1-901b-0040a6867ae7
+2026-12-08 14:26:41,326 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:42,331 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:43,338 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:44,355 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:45,358 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:46,372 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:47,382 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:48,398 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:49,403 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:50,415 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:51,421 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:52,517 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:53,521 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:54,532 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:55,537 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:56,540 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:57,550 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:58,557 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:26:59,561 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:00,564 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:01,578 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:02,590 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:03,597 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:04,613 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:05,636 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:06,641 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:07,646 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:08,650 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:09,656 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:10,659 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:11,661 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:12,664 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:13,674 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:14,678 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:15,683 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:16,701 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:17,730 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:18,738 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:19,743 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:20,747 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:21,751 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:22,755 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:23,757 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:24,760 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:25,769 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:26,780 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:27,783 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:28,789 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:29,792 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:30,798 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:31,806 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:32,808 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:33,812 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:34,821 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:35,831 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:36,835 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:37,838 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:38,865 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:39,878 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:40,882 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:41,887 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:42,889 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:43,905 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:44,911 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:45,915 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:46,919 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:47,924 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:48,931 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:49,934 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:50,937 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:51,939 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:52,946 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:53,948 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:54,950 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:55,969 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:56,972 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:57,975 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:58,980 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:27:59,989 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:00,992 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:02,011 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:03,019 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:04,025 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:05,032 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:06,036 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:07,040 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:08,044 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:09,046 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:10,055 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:11,057 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:12,059 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-08 14:28:16,500 - distributed.core - INFO - Event loop was unresponsive in Scheduler for 4.03s.  This is often caused by long-running GIL-holding functions or moving large chunks of data. This can cause timeouts and instability.
+2026-12-08 14:28:16,959 - distributed.scheduler - INFO - Remove client Client-deisa-7638cf00-f30a-11f1-8fff-0040a6867ae7
+2026-12-08 14:28:16,959 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.2.220:43600; closing.
+2026-12-08 14:28:16,960 - distributed.scheduler - INFO - Remove client Client-deisa-7638cf00-f30a-11f1-8fff-0040a6867ae7
+2026-12-08 14:28:16,961 - distributed.scheduler - INFO - Close client connection: Client-deisa-7638cf00-f30a-11f1-8fff-0040a6867ae7
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-08T14:28:31.984] error: *** STEP 6200880.0 ON g1261 CANCELLED AT 2026-12-08T14:28:31 DUE to SIGNAL Killed ***
+srun: error: g1261: task 0: Killed
+srun: Terminating StepId=6200880.0

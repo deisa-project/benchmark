@@ -1,0 +1,232 @@
+[Ray HEAD] hostname: g1203
+[Ray HEAD] CPU set : 1-7,9-15,17-23,25-31,33-39,41-47,49-55
+2026-12-07 15:13:22,268	WARNING authentication_token_setup.py:76 -- Token authentication is disabled for this Ray cluster. Anyone with network access to the cluster can run arbitrary code and access its data. To enable token authentication, generate a token with `ray get-auth-token --generate` or set RAY_AUTH_MODE=token. For more information, see https://docs.ray.io/en/latest/ray-security/token-auth.html
+2026-12-07 15:13:22,258	INFO usage_lib.py:448 -- Usage stats collection is disabled.
+2026-12-07 15:13:22,264	INFO scripts.py:1043 -- Local node IP: 10.80.1.195
+2026-12-07 15:13:28,670	SUCC scripts.py:1084 -- --------------------
+2026-12-07 15:13:28,670	SUCC scripts.py:1085 -- Ray runtime started.
+2026-12-07 15:13:28,670	SUCC scripts.py:1086 -- --------------------
+2026-12-07 15:13:28,670	INFO scripts.py:1088 -- Next steps
+2026-12-07 15:13:28,670	INFO cli_output_helpers.py:16 -- Note: The following commands are intended for use on
+2026-12-07 15:13:28,670	INFO cli_output_helpers.py:17 -- the head node or within the cluster network.
+2026-12-07 15:13:28,670	INFO scripts.py:1092 -- To add another node to this Ray cluster, run
+2026-12-07 15:13:28,670	INFO scripts.py:1095 --   ray start --address='10.80.1.195:6379'
+2026-12-07 15:13:28,670	INFO scripts.py:1106 -- To connect to this Ray cluster:
+2026-12-07 15:13:28,670	INFO scripts.py:1108 -- import ray
+2026-12-07 15:13:28,670	INFO scripts.py:1109 -- ray.init(_node_ip_address='10.80.1.195')
+2026-12-07 15:13:28,670	INFO scripts.py:1142 -- To terminate the Ray runtime, run
+2026-12-07 15:13:28,670	INFO scripts.py:1143 --   ray stop
+2026-12-07 15:13:28,670	INFO scripts.py:1146 -- To view the status of the cluster, use
+2026-12-07 15:13:28,671	INFO scripts.py:1147 --   ray status
+2026-12-07 15:13:28,671	INFO scripts.py:1265 -- --block
+2026-12-07 15:13:28,671	INFO scripts.py:1266 -- This command will now block forever until terminated by a signal.
+2026-12-07 15:13:28,671	INFO scripts.py:1269 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-07 15:13:28,671	INFO scripts.py:1274 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-07_15-13-22_269176_3207161/logs/ray_process_exit.log
+2026-12-07 15:18:17,708	ERR scripts.py:1307 -- Some Ray subprocesses exited unexpectedly:
+2026-12-07 15:18:17,708	ERR scripts.py:87 -- raylet [exit code=-9]
+2026-12-07 15:18:17,709	ERR scripts.py:115 -- ----- BEGIN raylet.out tail (exit code(s)=-9 (signal 9)) -----
+2026-12-07 15:18:17,709	ERR scripts.py:122 -- [2026-12-07 15:18:03,455 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:03,455 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:03,455 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:03,456 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:05,206 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.1.195 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,210 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.1.195 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,210 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.1.195 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,210 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.5.38 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,210 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.1.195 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,210 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.1.195 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,210 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.1.195 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,210 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.1.195 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,211 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.5.38 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,211 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.1.195 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,211 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.5.38 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,211 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.5.38 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,211 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.5.38 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,211 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.5.38 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,211 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.5.38 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,211 W 3207426 3207426] (raylet) retryable_grpc_client.cc:85: Core worker 10.80.5.38 has been unavailable for more than 1 seconds
+[2026-12-07 15:18:05,213 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0f000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=97f08749ab9ccdecc28d0e02c8dec432ed918ff2b54b4207e52f1945
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=11000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=97f08749ab9ccdecc28d0e02c8dec432ed918ff2b54b4207e52f1945
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0b000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=97f08749ab9ccdecc28d0e02c8dec432ed918ff2b54b4207e52f1945
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0d000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=97f08749ab9ccdecc28d0e02c8dec432ed918ff2b54b4207e52f1945
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=08000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=10000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=97f08749ab9ccdecc28d0e02c8dec432ed918ff2b54b4207e52f1945
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=12000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=97f08749ab9ccdecc28d0e02c8dec432ed918ff2b54b4207e52f1945
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0c000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=97f08749ab9ccdecc28d0e02c8dec432ed918ff2b54b4207e52f1945
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0e000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=97f08749ab9ccdecc28d0e02c8dec432ed918ff2b54b4207e52f1945
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=0a000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=09000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=04000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=06000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=07000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=05000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) core_worker_client_pool.cc:55: Disconnecting core worker client because the worker is dead worker_id=03000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0f000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=11000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0b000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0d000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=08000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=10000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=12000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0c000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0e000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,214 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=0a000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,215 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=09000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,215 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=04000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,215 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=06000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,215 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=07000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,215 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=05000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:05,215 I 3207426 3207426] (raylet) ownership_object_directory.cc:250: Failed to get object location update. This should only happen if the worker / node is dead. worker_id=03000000ffffffffffffffffffffffffffffffffffffffffffffffff node_id=355b3f9f1e98b6f5d222e5ea6ca1768a9addf31fb5dd159c397a4686
+[2026-12-07 15:18:06,202 W 3207426 3207515] (raylet) memory_monitor_utils.cc:437: Got negative used memory for cgroup -1, setting it to zero
+[2026-12-07 15:18:08,529 I 3207426 3207426] (raylet) node_manager.cc:1484: Disconnecting driver, graceful=true, disconnect_type=3 worker_id=02000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=02000000
+[2026-12-07 15:18:08,529 I 3207426 3207426] (raylet) node_manager.cc:1652: Driver (pid=3211205) is disconnected. worker_id=02000000ffffffffffffffffffffffffffffffffffffffffffffffff job_id=02000000
+[2026-12-07 15:18:08,531 I 3207426 3207426] (raylet) worker_pool.cc:811: Job 02000000 already started in worker pool.
+[2026-12-07 15:18:08,574 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 2dd5f6ea6aac31b983a3761ea4c65ecf9a513f76cd9c3f6abcb4e0d3
+[2026-12-07 15:18:08,574 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 902d1a98d6266de39c672498f1bca02b586e49e7a846a178f3dce6a6
+[2026-12-07 15:18:08,574 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 9471b5c5891acd2825bc62c5090d734cf43be57293b9bd7c3d2d17cf
+[2026-12-07 15:18:08,574 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited c8778d85f6f5938fed7d1f5680b11770802c0484b2d9c68b620618d3
+[2026-12-07 15:18:08,575 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited e58142868936c4834ff49e8b7dc6ea08645a96b2a0a1d7480b06d48f
+[2026-12-07 15:18:08,575 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 159b00a1330df744ee5712333941d4569c8bf1456323e24adc5a5bf4
+[2026-12-07 15:18:08,575 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 8af6335abf7fdfede0161034caa8985ccf3ef2c0627aa7e0e43eba49
+[2026-12-07 15:18:08,575 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 8b4180d8ec90f1958e6fbe5b5b41994bd7930e9f9e3ac8a916ed7c6c
+[2026-12-07 15:18:08,575 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited c81be594a722f2b32e37948aa363709afa0bdf1372948c6401c63f5d
+[2026-12-07 15:18:08,575 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 21f2e19f705d2669548a945e7282efb1a3cff2c51331e04ef0953e90
+[2026-12-07 15:18:08,576 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 4109f341aca66c2e482ede4f35401e9909642b9167c574dde2466c72
+[2026-12-07 15:18:08,576 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited bc715fc8d1da7b45039c72276541b16fb6113d3369e0bcc2b1b371cb
+[2026-12-07 15:18:08,576 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited c67e5f9beb6c6161e156732c0455764bc2255195954abf56d629705b
+[2026-12-07 15:18:08,576 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 7ca6fc05f7564637c6d2c440eb84eab428633a0818293a15314a0e0e
+[2026-12-07 15:18:08,576 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 0c923e5839d82ab966840d76388c19202873d5f950c3a13ae88c563d
+[2026-12-07 15:18:08,576 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 40ad691b907347f5db6d889474d6a9844b9bf6a3a7e89df8f88be8fd
+[2026-12-07 15:18:08,576 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 168637e98657bdc37bce132b9dcd900911968bcdd036fa5acefedf9e
+[2026-12-07 15:18:08,577 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 8d594019210801cd50a84839da5f5ae39f6532384b4f63e317183353
+[2026-12-07 15:18:08,577 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 8363d3ec4128f120a06b3e8d0e3c803d1bd69eba628dc4d841d0f7bc
+[2026-12-07 15:18:08,577 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited bec64196bb4f2c2001d77c6f4e43d9bc91b03a8a2140452809a40f00
+[2026-12-07 15:18:08,577 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 984b4d2b57c551f7dc8b6d1c2ac4041015acd9a42390d961ef8f4eb2
+[2026-12-07 15:18:08,577 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 9fa231789d643b6f8ea9dd223d84dc394334433018873f01b720be03
+[2026-12-07 15:18:08,577 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited e923669116c4fad7fec2c7fcd94121bedaf3ba6aa139550cf4a3da26
+[2026-12-07 15:18:08,578 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 90076bfbe476cd63c41af3806903b8d5ce3bb83ee88c1467676b471a
+[2026-12-07 15:18:08,578 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 45200fdefa3cad83a8e784c1e266e65b78cecbbc9872aa38a1df916b
+[2026-12-07 15:18:08,578 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 688dda69f7131a05bf798dba17e9b70babfe8c75cf23cac2c9b3cb38
+[2026-12-07 15:18:08,578 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 38cf4d74d189346ed1621f340ae1ed85d0007e44e5cf18e18c65460d
+[2026-12-07 15:18:08,578 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 1d1b312b0f3a29316c26a5cf2f452829cf93a247f56cc0da530fbacc
+[2026-12-07 15:18:08,578 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 59438091088f933b6587530ae32af55cdfdb87f3ef3aa1df6875abde
+[2026-12-07 15:18:08,578 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 9471aeceefc1baa1597441a1707360fd6aa281c5c43f51b5c54b500e
+[2026-12-07 15:18:08,579 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 5de5bf31ca3c4c1d8bb2fcd2722e4434f38ca229107f6dde7da9bfc8
+[2026-12-07 15:18:08,579 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited fbb62de75e399706fd637c021fbb38441409638246da479773c62fc5
+[2026-12-07 15:18:08,579 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 963391fb5bfdbf09960c9995707f1bd0c72ff53350bce6cfc69e879b
+[2026-12-07 15:18:08,579 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 0f841fdce1d4029b4cc59098d320f20c4cefc830f0cf05353aac0277
+[2026-12-07 15:18:08,579 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 7e1f9d4610e56222507ea50bf9ac796b480b950201bc1033e7e19bb8
+[2026-12-07 15:18:08,580 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited e621bba973e7a6578ab422fc960dfe56411faaeea8e5cec2e58c5990
+[2026-12-07 15:18:08,580 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 1bf018cedc6e0e397ae3024aa02ca3a64003731cf5c627e794488a09
+[2026-12-07 15:18:08,580 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited ef326fabeaa6b9d357fc61409243437eb970fc76a3fe2405600d4de0
+[2026-12-07 15:18:08,580 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 8fe622dab3327874dbddf86867c42310afca7ac43493b7b289001cea
+[2026-12-07 15:18:08,581 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 331c03512af4bd056176710ccaeeac214a70ee99f38101fc1ba5510e
+[2026-12-07 15:18:08,581 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited c6a8fe685ee6c34f3c181fe48bdadcdd5f8550107c7adeee1ef7df7a
+[2026-12-07 15:18:08,581 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 4440bddcafbec2823d91ae2365d101633adf466a8a16ecd93deb021b
+[2026-12-07 15:18:08,582 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 5869d4d0ad1e4597987369096c0f5a8cd1c88d22fd22980e3343c6a7
+[2026-12-07 15:18:08,582 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 6c4b77588b67bec8dd40ea5fe90df8861378225be6d811e1e6e01bba
+[2026-12-07 15:18:08,582 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited da5f119e6625074ccc31deb7e5783ff812763134b08ce02f59d3ee53
+[2026-12-07 15:18:08,583 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 0293c0d5eba975b5350b42c06945518789b3797d7abffa098316db1f
+[2026-12-07 15:18:08,583 I 3207426 3207426] (raylet) worker_pool.cc:1307: Force exiting worker whose job has exited 2fe3e0d51afbda10f1c69b836167c1b9dc972a09d34684b59ca47a3f
+[2026-12-07 15:18:08,614 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=2dd5f6ea6aac31b983a3761ea4c65ecf9a513f76cd9c3f6abcb4e0d3 job_id=02000000
+[2026-12-07 15:18:08,614 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=bc715fc8d1da7b45039c72276541b16fb6113d3369e0bcc2b1b371cb job_id=02000000
+[2026-12-07 15:18:08,616 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=c67e5f9beb6c6161e156732c0455764bc2255195954abf56d629705b job_id=02000000
+[2026-12-07 15:18:08,616 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=4109f341aca66c2e482ede4f35401e9909642b9167c574dde2466c72 job_id=02000000
+[2026-12-07 15:18:08,617 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=e58142868936c4834ff49e8b7dc6ea08645a96b2a0a1d7480b06d48f job_id=02000000
+[2026-12-07 15:18:08,617 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=90076bfbe476cd63c41af3806903b8d5ce3bb83ee88c1467676b471a job_id=02000000
+[2026-12-07 15:18:08,617 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=45200fdefa3cad83a8e784c1e266e65b78cecbbc9872aa38a1df916b job_id=02000000
+[2026-12-07 15:18:08,618 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=159b00a1330df744ee5712333941d4569c8bf1456323e24adc5a5bf4 job_id=02000000
+[2026-12-07 15:18:08,618 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=c8778d85f6f5938fed7d1f5680b11770802c0484b2d9c68b620618d3 job_id=02000000
+[2026-12-07 15:18:08,618 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=59438091088f933b6587530ae32af55cdfdb87f3ef3aa1df6875abde job_id=02000000
+[2026-12-07 15:18:08,618 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=688dda69f7131a05bf798dba17e9b70babfe8c75cf23cac2c9b3cb38 job_id=02000000
+[2026-12-07 15:18:08,619 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=9471b5c5891acd2825bc62c5090d734cf43be57293b9bd7c3d2d17cf job_id=02000000
+[2026-12-07 15:18:08,619 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=e923669116c4fad7fec2c7fcd94121bedaf3ba6aa139550cf4a3da26 job_id=02000000
+[2026-12-07 15:18:08,619 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=c81be594a722f2b32e37948aa363709afa0bdf1372948c6401c63f5d job_id=02000000
+[2026-12-07 15:18:08,619 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=8d594019210801cd50a84839da5f5ae39f6532384b4f63e317183353 job_id=02000000
+[2026-12-07 15:18:08,619 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=902d1a98d6266de39c672498f1bca02b586e49e7a846a178f3dce6a6 job_id=02000000
+[2026-12-07 15:18:08,620 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=168637e98657bdc37bce132b9dcd900911968bcdd036fa5acefedf9e job_id=02000000
+[2026-12-07 15:18:08,620 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=8363d3ec4128f120a06b3e8d0e3c803d1bd69eba628dc4d841d0f7bc job_id=02000000
+[2026-12-07 15:18:08,621 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=0c923e5839d82ab966840d76388c19202873d5f950c3a13ae88c563d job_id=02000000
+[2026-12-07 15:18:08,621 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=5de5bf31ca3c4c1d8bb2fcd2722e4434f38ca229107f6dde7da9bfc8 job_id=02000000
+[2026-12-07 15:18:08,621 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,621 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=fbb62de75e399706fd637c021fbb38441409638246da479773c62fc5 job_id=02000000
+[2026-12-07 15:18:08,622 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=963391fb5bfdbf09960c9995707f1bd0c72ff53350bce6cfc69e879b job_id=02000000
+[2026-12-07 15:18:08,622 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=21f2e19f705d2669548a945e7282efb1a3cff2c51331e04ef0953e90 job_id=02000000
+[2026-12-07 15:18:08,622 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=9471aeceefc1baa1597441a1707360fd6aa281c5c43f51b5c54b500e job_id=02000000
+[2026-12-07 15:18:08,622 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=8af6335abf7fdfede0161034caa8985ccf3ef2c0627aa7e0e43eba49 job_id=02000000
+[2026-12-07 15:18:08,623 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=0f841fdce1d4029b4cc59098d320f20c4cefc830f0cf05353aac0277 job_id=02000000
+[2026-12-07 15:18:08,623 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=bec64196bb4f2c2001d77c6f4e43d9bc91b03a8a2140452809a40f00 job_id=02000000
+[2026-12-07 15:18:08,623 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=7ca6fc05f7564637c6d2c440eb84eab428633a0818293a15314a0e0e job_id=02000000
+[2026-12-07 15:18:08,623 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=8b4180d8ec90f1958e6fbe5b5b41994bd7930e9f9e3ac8a916ed7c6c job_id=02000000
+[2026-12-07 15:18:08,624 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=9fa231789d643b6f8ea9dd223d84dc394334433018873f01b720be03 job_id=02000000
+[2026-12-07 15:18:08,624 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=984b4d2b57c551f7dc8b6d1c2ac4041015acd9a42390d961ef8f4eb2 job_id=02000000
+[2026-12-07 15:18:08,624 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=1bf018cedc6e0e397ae3024aa02ca3a64003731cf5c627e794488a09 job_id=02000000
+[2026-12-07 15:18:08,625 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=e621bba973e7a6578ab422fc960dfe56411faaeea8e5cec2e58c5990 job_id=02000000
+[2026-12-07 15:18:08,625 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,625 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=ef326fabeaa6b9d357fc61409243437eb970fc76a3fe2405600d4de0 job_id=02000000
+[2026-12-07 15:18:08,625 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=40ad691b907347f5db6d889474d6a9844b9bf6a3a7e89df8f88be8fd job_id=02000000
+[2026-12-07 15:18:08,626 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=5869d4d0ad1e4597987369096c0f5a8cd1c88d22fd22980e3343c6a7 job_id=02000000
+[2026-12-07 15:18:08,626 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=8fe622dab3327874dbddf86867c42310afca7ac43493b7b289001cea job_id=02000000
+[2026-12-07 15:18:08,627 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=c6a8fe685ee6c34f3c181fe48bdadcdd5f8550107c7adeee1ef7df7a job_id=02000000
+[2026-12-07 15:18:08,627 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=331c03512af4bd056176710ccaeeac214a70ee99f38101fc1ba5510e job_id=02000000
+[2026-12-07 15:18:08,628 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=4440bddcafbec2823d91ae2365d101633adf466a8a16ecd93deb021b job_id=02000000
+[2026-12-07 15:18:08,628 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=1d1b312b0f3a29316c26a5cf2f452829cf93a247f56cc0da530fbacc job_id=02000000
+[2026-12-07 15:18:08,628 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,628 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=6c4b77588b67bec8dd40ea5fe90df8861378225be6d811e1e6e01bba job_id=02000000
+[2026-12-07 15:18:08,630 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=7e1f9d4610e56222507ea50bf9ac796b480b950201bc1033e7e19bb8 job_id=02000000
+[2026-12-07 15:18:08,630 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,630 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=2fe3e0d51afbda10f1c69b836167c1b9dc972a09d34684b59ca47a3f job_id=02000000
+[2026-12-07 15:18:08,630 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,630 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=da5f119e6625074ccc31deb7e5783ff812763134b08ce02f59d3ee53 job_id=02000000
+[2026-12-07 15:18:08,631 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,631 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=0293c0d5eba975b5350b42c06945518789b3797d7abffa098316db1f job_id=02000000
+[2026-12-07 15:18:08,632 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,633 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,633 I 3207426 3207426] (raylet) node_manager.cc:1477: Disconnecting worker, graceful=true, disconnect_type=3, has_creation_task_exception=false worker_id=38cf4d74d189346ed1621f340ae1ed85d0007e44e5cf18e18c65460d job_id=02000000
+[2026-12-07 15:18:08,633 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,634 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,634 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,634 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,636 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,637 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,642 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,643 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,644 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,647 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,649 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,650 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,654 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,654 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,656 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,657 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,659 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,661 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,666 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,667 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,667 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,670 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,670 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,673 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,673 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,673 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,674 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,675 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,676 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,677 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,677 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,679 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,679 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,680 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,681 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,682 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,683 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,683 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,685 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:08,782 W 3207426 3207472] (raylet) store.cc:366: Disconnecting client due to connection error with code 2: End of file
+[2026-12-07 15:18:11,206 W 3207426 3207515] (raylet) memory_monitor_utils.cc:437: Got negative used memory for cgroup -1, setting it to zero
+[2026-12-07 15:18:16,209 W 3207426 3207515] (raylet) memory_monitor_utils.cc:437: Got negative used memory for cgroup -1, setting it to zero
+
+2026-12-07 15:18:17,709	ERR scripts.py:128 -- ----- END raylet.out tail (exit code(s)=-9 (signal 9)) -----
+2026-12-07 15:18:17,709	ERR scripts.py:1315 -- Remaining processes will be killed.
+srun: error: g1203: task 0: Exited with exit code 1
+srun: Terminating StepId=6191317.1

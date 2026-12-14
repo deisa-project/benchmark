@@ -1,0 +1,8 @@
+deisa-ray: /lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_002/runs/exec_0002/repetition_001/job_6200399_deisa
+  fluid moments  201 calls,    108.01 s in total, finished at most   29.9 timesteps after its data
+  moments derivative 196 calls,     10.44 s in total, finished at most   13.5 timesteps after its data
+  hyperblock     196 calls,     74.87 s in total, finished at most    4.5 timesteps after its data
+  checkpoint     196 calls,     46.31 s in total, finished at most   25.6 timesteps after its data
+  PCA            100 calls,     17.70 s in total, finished at most   19.1 timesteps after its data
+written /lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_002/runs/exec_0002/repetition_001/job_6200399_deisa/callback_gantt.png
+Gantt written to /lus/scratch/CT5/gen2224/hstrappazzon/gysela-mini-app_insitu/benchmark/run_002/runs/exec_0002/repetition_001/job_6200399_deisa/task_gantt.png

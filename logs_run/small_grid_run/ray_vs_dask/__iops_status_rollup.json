@@ -1,0 +1,82 @@
+{
+  "benchmark": "ISAV 2026",
+  "repetitions": 1,
+  "complete": true,
+  "executions": {
+    "exec_0002": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-04 13:01:21",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 8.680702209472656,
+            "time_simulation_init": 7.76198,
+            "time_bridge_init": 2.87642,
+            "time_full_simulation": 42.5128,
+            "time_analytics": 51.72677779197693,
+            "time_hyperblock": 111.38526201248169,
+            "time_checkpoint": 9.805026292800903,
+            "time_diagnostics": 199.97698831558228,
+            "time_pca": 9.365770816802979,
+            "time_total": 53.1512
+          },
+          "submission_time": "2026-12-04 12:57:49",
+          "job_start": null
+        }
+      }
+    },
+    "exec_0001": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-04 12:59:51",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 5.102456331253052,
+            "time_simulation_init": 6.529,
+            "time_bridge_init": 0.193575,
+            "time_full_simulation": 41.5826,
+            "time_analytics": 42.6330828666687,
+            "time_hyperblock": 31.946828842163086,
+            "time_checkpoint": 21.23315191268921,
+            "time_diagnostics": 43.290741205215454,
+            "time_pca": 3.0112721920013428,
+            "time_total": 48.3051
+          },
+          "submission_time": "2026-12-04 12:57:49",
+          "job_start": null
+        }
+      }
+    },
+    "exec_0003": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-04 13:01:21",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 11.258291482925415,
+            "time_simulation_init": 7.80899,
+            "time_bridge_init": 2.93193,
+            "time_full_simulation": 44.8663,
+            "time_analytics": 49.34635853767395,
+            "time_hyperblock": 52.48996639251709,
+            "time_checkpoint": 28.77521252632141,
+            "time_diagnostics": 102.67010688781738,
+            "time_pca": 11.583304643630981,
+            "time_total": 55.6073
+          },
+          "submission_time": "2026-12-04 12:57:49",
+          "job_start": null
+        }
+      }
+    }
+  }
+}

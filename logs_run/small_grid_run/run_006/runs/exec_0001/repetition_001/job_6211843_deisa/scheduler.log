@@ -1,0 +1,69 @@
+2026-12-09 15:36:32,711 - distributed.scheduler - INFO - -----------------------------------------------
+2026-12-09 15:36:33,921 - distributed.http.proxy - INFO - To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-12-09 15:36:33,952 - distributed.scheduler - INFO - State start
+2026-12-09 15:36:33,956 - distributed.scheduler - INFO - -----------------------------------------------
+2026-12-09 15:36:33,956 - distributed.scheduler - INFO -   Scheduler at:    tcp://10.80.0.133:8786
+2026-12-09 15:36:33,957 - distributed.scheduler - INFO -   dashboard at:  http://10.80.0.133:8787/status
+2026-12-09 15:36:33,958 - distributed.scheduler - INFO - Registering Worker plugin shuffle
+2026-12-09 15:36:38,472 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.0.133:42277 name: tcp://10.80.0.133:42277
+2026-12-09 15:36:38,530 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.0.133:42277
+2026-12-09 15:36:38,530 - distributed.core - INFO - Starting established connection to tcp://10.80.0.133:50328
+2026-12-09 15:36:40,150 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.52:39353 name: tcp://10.80.1.52:39353
+2026-12-09 15:36:40,150 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.52:39353
+2026-12-09 15:36:40,150 - distributed.core - INFO - Starting established connection to tcp://10.80.1.52:49718
+2026-12-09 15:36:47,958 - distributed.scheduler - INFO - Receive client connection: Client-deisa-f6c6ba7a-f3dd-11f1-97c1-0040a6874516
+2026-12-09 15:36:47,958 - distributed.core - INFO - Starting established connection to tcp://10.80.0.133:55528
+2026-12-09 15:36:47,962 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-09 15:36:50,666 - distributed.scheduler - INFO - Receive client connection: Client-worker-f869cef9-f3dd-11f1-97ae-0040a6874516
+2026-12-09 15:36:50,666 - distributed.core - INFO - Starting established connection to tcp://10.80.0.133:55550
+2026-12-09 15:36:54,680 - distributed.scheduler - INFO - Receive client connection: Client-bridge-0-faca048e-f3dd-11f1-97dd-0040a6874516
+2026-12-09 15:36:54,680 - distributed.core - INFO - Starting established connection to tcp://10.80.0.133:50756
+2026-12-09 15:36:56,363 - distributed.scheduler - INFO - Receive client connection: Client-bridge-7-fbcb2a6f-f3dd-11f1-97e4-0040a6874516
+2026-12-09 15:36:56,363 - distributed.core - INFO - Starting established connection to tcp://10.80.0.133:50778
+2026-12-09 15:36:56,366 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-09 15:36:56,373 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-09 15:36:56,389 - distributed.worker - INFO - Run out-of-band function 'lambda'
+2026-12-09 15:36:56,442 - distributed.scheduler - INFO - Receive client connection: Client-bridge-6-fbd7534e-f3dd-11f1-97e3-0040a6874516
+2026-12-09 15:36:56,443 - distributed.core - INFO - Starting established connection to tcp://10.80.0.133:50792
+2026-12-09 15:36:56,445 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-09 15:37:02,420 - distributed.scheduler - INFO - Receive client connection: Client-worker-ff4f3d88-f3dd-11f1-a8f3-0040a68749ed
+2026-12-09 15:37:02,420 - distributed.core - INFO - Starting established connection to tcp://10.80.1.52:35312
+2026-12-09 15:37:02,612 - distributed.scheduler - INFO - Receive client connection: Client-worker-ff4e5891-f3dd-11f1-a8f3-0040a68749ed
+2026-12-09 15:37:02,612 - distributed.core - INFO - Starting established connection to tcp://10.80.1.52:35320
+2026-12-09 15:37:02,672 - distributed.scheduler - INFO - Receive client connection: Client-worker-ff4caf14-f3dd-11f1-a8f3-0040a68749ed
+2026-12-09 15:37:02,672 - distributed.core - INFO - Starting established connection to tcp://10.80.1.52:35334
+2026-12-09 15:37:02,672 - distributed.scheduler - INFO - Receive client connection: Client-worker-ff4e27b7-f3dd-11f1-a8f3-0040a68749ed
+2026-12-09 15:37:02,673 - distributed.core - INFO - Starting established connection to tcp://10.80.1.52:35350
+2026-12-09 15:37:02,673 - distributed.scheduler - INFO - Receive client connection: Client-worker-ff514906-f3dd-11f1-a8f3-0040a68749ed
+2026-12-09 15:37:02,673 - distributed.core - INFO - Starting established connection to tcp://10.80.1.52:35352
+2026-12-09 15:41:07,184 - distributed.scheduler - INFO - Remove client Client-bridge-7-fbcb2a6f-f3dd-11f1-97e4-0040a6874516
+2026-12-09 15:41:07,184 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.0.133:50778; closing.
+2026-12-09 15:41:07,184 - distributed.scheduler - INFO - Remove client Client-bridge-7-fbcb2a6f-f3dd-11f1-97e4-0040a6874516
+2026-12-09 15:41:07,185 - distributed.scheduler - INFO - Remove client Client-bridge-6-fbd7534e-f3dd-11f1-97e3-0040a6874516
+2026-12-09 15:41:07,185 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.0.133:50792; closing.
+2026-12-09 15:41:07,185 - distributed.scheduler - INFO - Remove client Client-bridge-6-fbd7534e-f3dd-11f1-97e3-0040a6874516
+2026-12-09 15:41:07,186 - distributed.scheduler - INFO - Close client connection: Client-bridge-7-fbcb2a6f-f3dd-11f1-97e4-0040a6874516
+2026-12-09 15:41:07,187 - distributed.scheduler - INFO - Close client connection: Client-bridge-6-fbd7534e-f3dd-11f1-97e3-0040a6874516
+2026-12-09 15:41:07,202 - distributed.scheduler - INFO - Remove client Client-bridge-0-faca048e-f3dd-11f1-97dd-0040a6874516
+2026-12-09 15:41:07,202 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.0.133:50756; closing.
+2026-12-09 15:41:07,202 - distributed.scheduler - INFO - Remove client Client-bridge-0-faca048e-f3dd-11f1-97dd-0040a6874516
+2026-12-09 15:41:07,202 - distributed.scheduler - INFO - Close client connection: Client-bridge-0-faca048e-f3dd-11f1-97dd-0040a6874516
+2026-12-09 15:41:07,203 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-09 15:41:08,205 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-09 15:41:09,209 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-09 15:41:10,213 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-09 15:41:11,222 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-09 15:41:12,227 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-09 15:41:13,235 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-09 15:41:14,245 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-09 15:41:15,256 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-09 15:43:00,576 - distributed.core - INFO - Event loop was unresponsive in Scheduler for 3.34s.  This is often caused by long-running GIL-holding functions or moving large chunks of data. This can cause timeouts and instability.
+2026-12-09 15:43:01,052 - distributed.scheduler - INFO - Remove client Client-deisa-f6c6ba7a-f3dd-11f1-97c1-0040a6874516
+2026-12-09 15:43:01,053 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.0.133:55528; closing.
+2026-12-09 15:43:01,053 - distributed.scheduler - INFO - Remove client Client-deisa-f6c6ba7a-f3dd-11f1-97c1-0040a6874516
+2026-12-09 15:43:01,054 - distributed.scheduler - INFO - Close client connection: Client-deisa-f6c6ba7a-f3dd-11f1-97c1-0040a6874516
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-09T15:43:15.189] error: *** STEP 6211843.0 ON g1067 CANCELLED AT 2026-12-09T15:43:15 DUE to SIGNAL Killed ***
+srun: error: g1067: task 0: Killed
+srun: Terminating StepId=6211843.0

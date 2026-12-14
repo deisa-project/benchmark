@@ -1,0 +1,117 @@
+2026-12-04 14:28:51,328 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.2.243:36995'
+2026-12-04 14:28:51,353 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.2.243:45081'
+2026-12-04 14:28:51,356 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.2.243:43573'
+2026-12-04 14:28:51,358 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.2.243:44391'
+2026-12-04 14:28:51,360 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.2.243:45665'
+2026-12-04 14:28:51,363 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.2.243:46603'
+2026-12-04 14:28:51,378 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.2.243:44819'
+2026-12-04 14:28:51,381 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.2.243:33691'
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Start worker at:    tcp://10.80.2.243:36265
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Start worker at:    tcp://10.80.2.243:36769
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Start worker at:    tcp://10.80.2.243:41483
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Start worker at:    tcp://10.80.2.243:35511
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          Listening to:    tcp://10.80.2.243:36265
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Start worker at:    tcp://10.80.2.243:46517
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          Listening to:    tcp://10.80.2.243:36769
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          Listening to:    tcp://10.80.2.243:41483
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Start worker at:    tcp://10.80.2.243:44195
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          dashboard at:          10.80.2.243:33653
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          Listening to:    tcp://10.80.2.243:35511
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Start worker at:    tcp://10.80.2.243:37403
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          dashboard at:          10.80.2.243:43775
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          Listening to:    tcp://10.80.2.243:46517
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          dashboard at:          10.80.2.243:44923
+2026-12-04 14:28:53,810 - distributed.worker - INFO - Waiting to connect to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          dashboard at:          10.80.2.243:44993
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          Listening to:    tcp://10.80.2.243:44195
+2026-12-04 14:28:53,810 - distributed.worker - INFO - Waiting to connect to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO - Waiting to connect to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          dashboard at:          10.80.2.243:43797
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          Listening to:    tcp://10.80.2.243:37403
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Start worker at:    tcp://10.80.2.243:43715
+2026-12-04 14:28:53,810 - distributed.worker - INFO - Waiting to connect to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          dashboard at:          10.80.2.243:34205
+2026-12-04 14:28:53,810 - distributed.worker - INFO - Waiting to connect to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          dashboard at:          10.80.2.243:42075
+2026-12-04 14:28:53,810 - distributed.worker - INFO - Waiting to connect to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          Listening to:    tcp://10.80.2.243:43715
+2026-12-04 14:28:53,810 - distributed.worker - INFO -               Threads:                          7
+2026-12-04 14:28:53,810 - distributed.worker - INFO - Waiting to connect to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -               Threads:                          7
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -                Memory:                  28.00 GiB
+2026-12-04 14:28:53,810 - distributed.worker - INFO -               Threads:                          7
+2026-12-04 14:28:53,810 - distributed.worker - INFO -          dashboard at:          10.80.2.243:33113
+2026-12-04 14:28:53,810 - distributed.worker - INFO -                Memory:                  28.00 GiB
+2026-12-04 14:28:53,810 - distributed.worker - INFO -               Threads:                          7
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-qt4idy6g
+2026-12-04 14:28:53,810 - distributed.worker - INFO - Waiting to connect to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,810 - distributed.worker - INFO -                Memory:                  28.00 GiB
+2026-12-04 14:28:53,810 - distributed.worker - INFO -               Threads:                          7
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-egc42u60
+2026-12-04 14:28:53,810 - distributed.worker - INFO -                Memory:                  28.00 GiB
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -               Threads:                          7
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-e6zvt4pw
+2026-12-04 14:28:53,810 - distributed.worker - INFO -               Threads:                          7
+2026-12-04 14:28:53,810 - distributed.worker - INFO -                Memory:                  28.00 GiB
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-rc67elua
+2026-12-04 14:28:53,810 - distributed.worker - INFO -                Memory:                  28.00 GiB
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-n7am0287
+2026-12-04 14:28:53,810 - distributed.worker - INFO -                Memory:                  28.00 GiB
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-bw7cmck7
+2026-12-04 14:28:53,810 - distributed.worker - INFO -               Threads:                          7
+2026-12-04 14:28:53,810 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-08wze6zb
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,810 - distributed.worker - INFO -                Memory:                  28.00 GiB
+2026-12-04 14:28:53,810 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,811 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,811 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-7_rgl8w7
+2026-12-04 14:28:53,811 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,908 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-04 14:28:53,909 - distributed.worker - INFO -         Registered to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,909 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,909 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-04 14:28:53,909 - distributed.core - INFO - Starting established connection to tcp://10.80.1.243:8786
+2026-12-04 14:28:53,909 - distributed.worker - INFO -         Registered to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,909 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,910 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-04 14:28:53,910 - distributed.core - INFO - Starting established connection to tcp://10.80.1.243:8786
+2026-12-04 14:28:53,910 - distributed.worker - INFO -         Registered to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,910 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,910 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-04 14:28:53,910 - distributed.worker - INFO -         Registered to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,910 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,910 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-04 14:28:53,910 - distributed.core - INFO - Starting established connection to tcp://10.80.1.243:8786
+2026-12-04 14:28:53,911 - distributed.worker - INFO -         Registered to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,911 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,911 - distributed.core - INFO - Starting established connection to tcp://10.80.1.243:8786
+2026-12-04 14:28:53,911 - distributed.core - INFO - Starting established connection to tcp://10.80.1.243:8786
+2026-12-04 14:28:53,911 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-04 14:28:53,912 - distributed.worker - INFO -         Registered to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,912 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,912 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-04 14:28:53,912 - distributed.core - INFO - Starting established connection to tcp://10.80.1.243:8786
+2026-12-04 14:28:53,912 - distributed.worker - INFO -         Registered to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,912 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-04 14:28:53,912 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,913 - distributed.worker - INFO -         Registered to:     tcp://10.80.1.243:8786
+2026-12-04 14:28:53,913 - distributed.worker - INFO - -------------------------------------------------
+2026-12-04 14:28:53,913 - distributed.core - INFO - Starting established connection to tcp://10.80.1.243:8786
+2026-12-04 14:28:53,913 - distributed.core - INFO - Starting established connection to tcp://10.80.1.243:8786
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-04T14:35:57.524] error: *** STEP 6162914.1 ON g1278 CANCELLED AT 2026-12-04T14:35:57 DUE to SIGNAL Killed ***
+srun: error: g1278: task 0: Killed
+srun: Terminating StepId=6162914.1

@@ -1,0 +1,21 @@
+2026-12-09 15:36:37,740 - distributed.nanny.memory - WARNING - Ignoring provided memory limit 255GiB due to system memory limit of 250.44 GiB
+2026-12-09 15:36:37,742 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.1.52:35307'
+2026-12-09 15:36:40,062 - distributed.worker - INFO -       Start worker at:     tcp://10.80.1.52:39353
+2026-12-09 15:36:40,062 - distributed.worker - INFO -          Listening to:     tcp://10.80.1.52:39353
+2026-12-09 15:36:40,062 - distributed.worker - INFO -          dashboard at:           10.80.1.52:44255
+2026-12-09 15:36:40,062 - distributed.worker - INFO - Waiting to connect to:     tcp://10.80.0.133:8786
+2026-12-09 15:36:40,062 - distributed.worker - INFO - -------------------------------------------------
+2026-12-09 15:36:40,062 - distributed.worker - INFO -               Threads:                         56
+2026-12-09 15:36:40,062 - distributed.worker - INFO -                Memory:                 250.44 GiB
+2026-12-09 15:36:40,062 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-at1bym3x
+2026-12-09 15:36:40,062 - distributed.worker - INFO - -------------------------------------------------
+2026-12-09 15:36:40,150 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-09 15:36:40,151 - distributed.worker - INFO -         Registered to:     tcp://10.80.0.133:8786
+2026-12-09 15:36:40,151 - distributed.worker - INFO - -------------------------------------------------
+2026-12-09 15:36:40,151 - distributed.core - INFO - Starting established connection to tcp://10.80.0.133:8786
+2026-12-09 15:36:54,684 - distributed.worker - INFO - Run out-of-band function 'gethostname'
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-09T15:43:15.190] error: *** STEP 6211843.2 ON g1068 CANCELLED AT 2026-12-09T15:43:15 DUE to SIGNAL Killed ***
+srun: error: g1068: task 0: Killed
+srun: Terminating StepId=6211843.2

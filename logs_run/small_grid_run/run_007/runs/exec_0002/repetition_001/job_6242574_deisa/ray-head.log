@@ -1,0 +1,25 @@
+[Ray HEAD] hostname: g1032
+[Ray HEAD] CPU set : 1-7,9-15,17-23,25-31,33-39,41-47,49-55
+2026-12-13 19:43:54,050	INFO usage_lib.py:447 -- Usage stats collection is disabled.
+2026-12-13 19:43:54,050	INFO scripts.py:917 -- Local node IP: 10.80.0.236
+2026-12-13 19:43:56,921	SUCC scripts.py:956 -- --------------------
+2026-12-13 19:43:56,922	SUCC scripts.py:957 -- Ray runtime started.
+2026-12-13 19:43:56,922	SUCC scripts.py:958 -- --------------------
+2026-12-13 19:43:56,922	INFO scripts.py:960 -- Next steps
+2026-12-13 19:43:56,922	INFO scripts.py:963 -- To add another node to this Ray cluster, run
+2026-12-13 19:43:56,922	INFO scripts.py:966 --   ray start --address='10.80.0.236:6379'
+2026-12-13 19:43:56,922	INFO scripts.py:975 -- To connect to this Ray cluster:
+2026-12-13 19:43:56,922	INFO scripts.py:977 -- import ray
+2026-12-13 19:43:56,922	INFO scripts.py:978 -- ray.init(_node_ip_address='10.80.0.236')
+2026-12-13 19:43:56,922	INFO scripts.py:1009 -- To terminate the Ray runtime, run
+2026-12-13 19:43:56,922	INFO scripts.py:1010 --   ray stop
+2026-12-13 19:43:56,922	INFO scripts.py:1013 -- To view the status of the cluster, use
+2026-12-13 19:43:56,922	INFO scripts.py:1014 --   ray status
+2026-12-13 19:43:56,922	INFO scripts.py:1132 -- --block
+2026-12-13 19:43:56,922	INFO scripts.py:1133 -- This command will now block forever until terminated by a signal.
+2026-12-13 19:43:56,923	INFO scripts.py:1136 -- Running subprocesses are monitored and a message will be printed if any of them terminate unexpectedly. Subprocesses exit with SIGTERM will be treated as graceful, thus NOT reported.
+2026-12-13 19:43:56,923	INFO scripts.py:1141 -- Process exit logs will be saved to: /tmp/ray/session_2026-12-13_19-43-54_051342_2414168/logs/ray_process_exit.log
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-13T20:13:30.006] error: *** STEP 6242574.1 ON g1032 CANCELLED AT 2026-12-13T20:13:30 DUE TO TIME LIMIT ***
+srun: error: g1032: task 0: Terminated
+srun: Terminating StepId=6242574.1

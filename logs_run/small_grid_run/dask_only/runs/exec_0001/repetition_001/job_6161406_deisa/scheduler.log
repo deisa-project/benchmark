@@ -1,0 +1,72 @@
+2026-12-04 11:24:34,557 - distributed.scheduler - INFO - -----------------------------------------------
+2026-12-04 11:24:36,027 - distributed.http.proxy - INFO - To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-12-04 11:24:36,059 - distributed.scheduler - INFO - State start
+2026-12-04 11:24:36,063 - distributed.scheduler - INFO - -----------------------------------------------
+2026-12-04 11:24:36,064 - distributed.scheduler - INFO -   Scheduler at:    tcp://10.80.1.149:8786
+2026-12-04 11:24:36,064 - distributed.scheduler - INFO -   dashboard at:  http://10.80.1.149:8787/status
+2026-12-04 11:24:36,066 - distributed.scheduler - INFO - Registering Worker plugin shuffle
+2026-12-04 11:24:40,888 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.149:43965 name: tcp://10.80.1.149:43965
+2026-12-04 11:24:40,952 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.149:43965
+2026-12-04 11:24:40,952 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:42110
+2026-12-04 11:24:40,953 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.149:42143 name: tcp://10.80.1.149:42143
+2026-12-04 11:24:40,953 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.149:42143
+2026-12-04 11:24:40,953 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:42142
+2026-12-04 11:24:40,953 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.149:35223 name: tcp://10.80.1.149:35223
+2026-12-04 11:24:40,953 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.149:35223
+2026-12-04 11:24:40,953 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:42144
+2026-12-04 11:24:40,954 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.149:35049 name: tcp://10.80.1.149:35049
+2026-12-04 11:24:40,954 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.149:35049
+2026-12-04 11:24:40,954 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:42128
+2026-12-04 11:24:40,954 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.149:37999 name: tcp://10.80.1.149:37999
+2026-12-04 11:24:40,954 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.149:37999
+2026-12-04 11:24:40,954 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:42120
+2026-12-04 11:24:40,955 - distributed.scheduler - INFO - Register worker addr: tcp://10.80.1.149:39137 name: tcp://10.80.1.149:39137
+2026-12-04 11:24:40,955 - distributed.scheduler - INFO - Starting worker compute stream, tcp://10.80.1.149:39137
+2026-12-04 11:24:40,955 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:42124
+2026-12-04 11:24:49,188 - distributed.scheduler - INFO - Receive client connection: Client-deisa-ef3877a6-efcc-11f1-aac9-0040a68742f4
+2026-12-04 11:24:49,189 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:42196
+2026-12-04 11:24:49,192 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-04 11:24:51,762 - distributed.scheduler - INFO - Receive client connection: Client-worker-f0c7bcb8-efcc-11f1-aa96-0040a68742f4
+2026-12-04 11:24:51,762 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:58964
+2026-12-04 11:24:55,232 - distributed.scheduler - INFO - Receive client connection: Client-bridge-0-f2d49e4a-efcc-11f1-aae4-0040a68742f4
+2026-12-04 11:24:55,232 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:58980
+2026-12-04 11:24:55,308 - distributed.scheduler - INFO - Receive client connection: Client-bridge-3-f2e06254-efcc-11f1-aae7-0040a68742f4
+2026-12-04 11:24:55,308 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:58990
+2026-12-04 11:24:55,311 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-04 11:24:55,318 - distributed.worker - INFO - Run out-of-band function 'check_variable'
+2026-12-04 11:24:55,333 - distributed.worker - INFO - Run out-of-band function 'lambda'
+2026-12-04 11:25:01,046 - distributed.scheduler - INFO - Receive client connection: Client-worker-f6555abc-efcc-11f1-aa8e-0040a68742f4
+2026-12-04 11:25:01,046 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:46496
+2026-12-04 11:25:01,066 - distributed.scheduler - INFO - Receive client connection: Client-worker-f6556b72-efcc-11f1-aa92-0040a68742f4
+2026-12-04 11:25:01,066 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:46510
+2026-12-04 11:25:01,068 - distributed.scheduler - INFO - Receive client connection: Client-worker-f6567572-efcc-11f1-aa92-0040a68742f4
+2026-12-04 11:25:01,068 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:46522
+2026-12-04 11:25:01,070 - distributed.scheduler - INFO - Receive client connection: Client-worker-f6591df7-efcc-11f1-aa9c-0040a68742f4
+2026-12-04 11:25:01,070 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:46534
+2026-12-04 11:25:01,073 - distributed.scheduler - INFO - Receive client connection: Client-worker-f659abf2-efcc-11f1-aaa1-0040a68742f4
+2026-12-04 11:25:01,073 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:46538
+2026-12-04 11:25:01,083 - distributed.scheduler - INFO - Receive client connection: Client-worker-f65982b3-efcc-11f1-aa99-0040a68742f4
+2026-12-04 11:25:01,084 - distributed.core - INFO - Starting established connection to tcp://10.80.1.149:46542
+/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/scheduler.py:5669: UserWarning: Client desires key 'deisa-ndarray-9fdbc43fb0bd44b7826417532464af33' but key is unknown.
+  warnings.warn(f"Client desires key {k!r} but key is unknown.")
+/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-distributed-2025.5.0-ugfv/lib/python3.13/site-packages/distributed/scheduler.py:5669: UserWarning: Client desires key 'deisa-ndarray-fc496c80f3bb432586a3b37728d679e8' but key is unknown.
+  warnings.warn(f"Client desires key {k!r} but key is unknown.")
+2026-12-04 11:25:37,004 - distributed.scheduler - INFO - Remove client Client-bridge-3-f2e06254-efcc-11f1-aae7-0040a68742f4
+2026-12-04 11:25:37,005 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.1.149:58990; closing.
+2026-12-04 11:25:37,005 - distributed.scheduler - INFO - Remove client Client-bridge-3-f2e06254-efcc-11f1-aae7-0040a68742f4
+2026-12-04 11:25:37,007 - distributed.scheduler - INFO - Close client connection: Client-bridge-3-f2e06254-efcc-11f1-aae7-0040a68742f4
+2026-12-04 11:25:37,012 - distributed.scheduler - INFO - Remove client Client-bridge-0-f2d49e4a-efcc-11f1-aae4-0040a68742f4
+2026-12-04 11:25:37,012 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.1.149:58980; closing.
+2026-12-04 11:25:37,013 - distributed.scheduler - INFO - Remove client Client-bridge-0-f2d49e4a-efcc-11f1-aae4-0040a68742f4
+2026-12-04 11:25:37,013 - distributed.scheduler - INFO - Close client connection: Client-bridge-0-f2d49e4a-efcc-11f1-aae4-0040a68742f4
+2026-12-04 11:25:37,035 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-04 11:25:38,037 - distributed.worker - INFO - Run out-of-band function '_check_deisa_tasks'
+2026-12-04 11:25:39,885 - distributed.scheduler - INFO - Remove client Client-deisa-ef3877a6-efcc-11f1-aac9-0040a68742f4
+2026-12-04 11:25:39,886 - distributed.core - INFO - Received 'close-stream' from tcp://10.80.1.149:42196; closing.
+2026-12-04 11:25:39,886 - distributed.scheduler - INFO - Remove client Client-deisa-ef3877a6-efcc-11f1-aac9-0040a68742f4
+2026-12-04 11:25:39,887 - distributed.scheduler - INFO - Close client connection: Client-deisa-ef3877a6-efcc-11f1-aac9-0040a68742f4
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-04T11:25:43.713] error: *** STEP 6161406.0 ON g1006 CANCELLED AT 2026-12-04T11:25:43 DUE to SIGNAL Killed ***
+srun: error: g1006: task 0: Killed
+srun: Terminating StepId=6161406.0

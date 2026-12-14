@@ -1,0 +1,977 @@
+_register_callback_impl: callback 'compute_fluid_moments' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+_register_callback_impl: callback 'write_hyperblock_derivative' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+_register_callback_impl: callback 'write_checkpoint' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+_register_callback_impl: callback 'mergeable_pca' registered with precompute=False -- skipping precompute analysis; the bridge will use the legacy full-chunk scatter path.
+[gantt] checkpoint iter=0 start=1796731618.030718 end=1796731619.718498
+[gantt] diagnostics iter=5 start=1796731619.405392 end=1796731619.897370
+[gantt] diagnostics iter=0 start=1796731618.009479 end=1796731619.898030
+[gantt] checkpoint iter=10 start=1796731620.559767 end=1796731620.968333
+[gantt] diagnostics iter=10 start=1796731620.562024 end=1796731620.982902
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=15 start=1796731621.660575 end=1796731622.065465
+[gantt] diagnostics iter=15 start=1796731621.662880 end=1796731622.129064
+[gantt] diagnostics iter=20 start=1796731622.779716 end=1796731623.320361
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=20 start=1796731622.778172 end=1796731623.406590
+[gantt] hyperblock iter=25 start=1796731624.021290 end=1796731624.486987
+[gantt] diagnostics iter=25 start=1796731624.022589 end=1796731624.564507
+[gantt] moments_dt iter=25 start=1796731624.564551 end=1796731624.622818
+[gantt] checkpoint iter=25 start=1796731624.027806 end=1796731624.964802
+[pca] t=30 shape=(1, 48, 48, 8, 32) start=1796731625.238364 end=1796731625.575990 duration=0.338s explained_ratio=[0.997, 0.0014, 0.0014]
+[gantt] pca iter=30 start=1796731625.238364 end=1796731625.576129
+[gantt] hyperblock iter=30 start=1796731625.266155 end=1796731625.671902
+[gantt] checkpoint iter=30 start=1796731625.266104 end=1796731625.697139
+[gantt] diagnostics iter=30 start=1796731625.260746 end=1796731625.732641
+[gantt] moments_dt iter=30 start=1796731625.732676 end=1796731625.796762
+[gantt] hyperblock iter=35 start=1796731626.351308 end=1796731626.730053
+[gantt] checkpoint iter=35 start=1796731626.328453 end=1796731626.736704
+[gantt] diagnostics iter=35 start=1796731626.330313 end=1796731626.809050
+[gantt] moments_dt iter=35 start=1796731626.809086 end=1796731626.874208
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=40 start=1796731627.352688 end=1796731627.824921
+[gantt] checkpoint iter=40 start=1796731627.351919 end=1796731627.879665
+[gantt] diagnostics iter=40 start=1796731627.346761 end=1796731627.929431
+[gantt] moments_dt iter=40 start=1796731627.929472 end=1796731627.996916
+[gantt] hyperblock iter=45 start=1796731628.355311 end=1796731628.854727
+[gantt] checkpoint iter=45 start=1796731628.356831 end=1796731628.898109
+[gantt] diagnostics iter=45 start=1796731628.358893 end=1796731628.942196
+[gantt] moments_dt iter=45 start=1796731628.942231 end=1796731629.007694
+[pca] t=50 shape=(1, 48, 48, 8, 32) start=1796731629.305061 end=1796731629.429653 duration=0.125s explained_ratio=[0.9971, 0.0017, 0.0012]
+[gantt] pca iter=50 start=1796731629.305061 end=1796731629.429839
+[gantt] hyperblock iter=50 start=1796731629.334057 end=1796731629.734366
+[gantt] checkpoint iter=50 start=1796731629.334016 end=1796731629.756664
+[gantt] diagnostics iter=50 start=1796731629.328956 end=1796731629.780334
+[gantt] moments_dt iter=50 start=1796731629.780369 end=1796731629.845998
+[gantt] checkpoint iter=55 start=1796731630.297438 end=1796731630.713589
+[gantt] hyperblock iter=55 start=1796731630.299368 end=1796731630.715419
+[gantt] diagnostics iter=55 start=1796731630.300507 end=1796731630.742082
+[gantt] moments_dt iter=55 start=1796731630.742116 end=1796731630.803893
+[pca] t=60 shape=(1, 48, 48, 8, 32) start=1796731631.204720 end=1796731631.382298 duration=0.178s explained_ratio=[0.9972, 0.0026, 0.0002]
+[gantt] pca iter=60 start=1796731631.204720 end=1796731631.382497
+[gantt] hyperblock iter=60 start=1796731631.247026 end=1796731631.642334
+[gantt] checkpoint iter=60 start=1796731631.245024 end=1796731631.666577
+[gantt] diagnostics iter=60 start=1796731631.248759 end=1796731631.749061
+[gantt] moments_dt iter=60 start=1796731631.749097 end=1796731631.813169
+[gantt] hyperblock iter=65 start=1796731632.149444 end=1796731632.541244
+[gantt] checkpoint iter=65 start=1796731632.151402 end=1796731632.562471
+[gantt] diagnostics iter=65 start=1796731632.153262 end=1796731632.630351
+[gantt] moments_dt iter=65 start=1796731632.630387 end=1796731632.696289
+[pca] t=70 shape=(1, 48, 48, 8, 32) start=1796731633.135300 end=1796731633.293512 duration=0.158s explained_ratio=[0.9972, 0.0015, 0.0013]
+[gantt] pca iter=70 start=1796731633.135300 end=1796731633.293771
+[gantt] checkpoint iter=70 start=1796731633.149758 end=1796731633.577245
+[gantt] diagnostics iter=70 start=1796731633.151523 end=1796731633.634008
+[gantt] hyperblock iter=70 start=1796731633.148485 end=1796731633.647397
+[gantt] moments_dt iter=70 start=1796731633.634043 end=1796731633.699715
+[gantt] hyperblock iter=75 start=1796731634.126385 end=1796731634.552690
+[gantt] checkpoint iter=75 start=1796731634.127652 end=1796731634.600645
+[gantt] diagnostics iter=75 start=1796731634.129319 end=1796731634.653142
+[gantt] moments_dt iter=75 start=1796731634.653187 end=1796731634.714696
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=80 start=1796731635.129439 end=1796731635.559265
+[gantt] checkpoint iter=80 start=1796731635.130644 end=1796731635.571234
+[gantt] diagnostics iter=80 start=1796731635.132727 end=1796731635.594954
+[gantt] moments_dt iter=80 start=1796731635.595007 end=1796731635.657867
+[gantt] hyperblock iter=85 start=1796731636.096342 end=1796731636.525035
+[gantt] checkpoint iter=85 start=1796731636.102643 end=1796731636.566401
+[gantt] diagnostics iter=85 start=1796731636.097392 end=1796731636.614597
+[gantt] moments_dt iter=85 start=1796731636.614632 end=1796731636.679783
+[pca] t=90 shape=(1, 48, 48, 8, 32) start=1796731636.992266 end=1796731637.138206 duration=0.146s explained_ratio=[0.9972, 0.0014, 0.0014]
+[gantt] pca iter=90 start=1796731636.992266 end=1796731637.140154
+[gantt] checkpoint iter=90 start=1796731637.008114 end=1796731637.437510
+[gantt] hyperblock iter=90 start=1796731637.006797 end=1796731637.493477
+[gantt] diagnostics iter=90 start=1796731637.009905 end=1796731637.493866
+[gantt] moments_dt iter=90 start=1796731637.494061 end=1796731637.561770
+[gantt] hyperblock iter=95 start=1796731637.879039 end=1796731638.280992
+[gantt] checkpoint iter=95 start=1796731637.880344 end=1796731638.297634
+[gantt] diagnostics iter=95 start=1796731637.882434 end=1796731638.333191
+[gantt] moments_dt iter=95 start=1796731638.333226 end=1796731638.396064
+[pca] t=100 shape=(1, 48, 48, 8, 32) start=1796731638.722514 end=1796731638.902187 duration=0.180s explained_ratio=[0.9972, 0.0014, 0.0013]
+[gantt] pca iter=100 start=1796731638.722514 end=1796731638.903492
+[gantt] checkpoint iter=100 start=1796731638.734684 end=1796731639.197374
+[gantt] hyperblock iter=100 start=1796731638.735270 end=1796731639.223315
+[gantt] diagnostics iter=100 start=1796731638.737985 end=1796731639.273867
+[gantt] moments_dt iter=100 start=1796731639.273903 end=1796731639.341574
+[gantt] hyperblock iter=105 start=1796731639.642084 end=1796731640.048869
+[gantt] checkpoint iter=105 start=1796731639.642052 end=1796731640.061870
+[gantt] diagnostics iter=105 start=1796731639.636843 end=1796731640.094100
+[gantt] moments_dt iter=105 start=1796731640.094149 end=1796731640.161899
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=110 start=1796731640.545747 end=1796731640.966389
+[gantt] checkpoint iter=110 start=1796731640.543673 end=1796731640.974618
+[gantt] diagnostics iter=110 start=1796731640.546845 end=1796731641.050529
+[gantt] moments_dt iter=110 start=1796731641.050565 end=1796731641.111885
+[gantt] hyperblock iter=115 start=1796731641.601721 end=1796731642.016389
+[gantt] checkpoint iter=115 start=1796731641.599875 end=1796731642.033007
+[gantt] diagnostics iter=115 start=1796731641.603053 end=1796731642.102682
+[gantt] moments_dt iter=115 start=1796731642.102718 end=1796731642.172122
+[gantt] hyperblock iter=120 start=1796731642.472841 end=1796731642.945670
+[pca] t=120 shape=(1, 48, 48, 8, 32) start=1796731642.447538 end=1796731642.984897 duration=0.537s explained_ratio=[0.9989, 0.0009, 0.0001]
+[gantt] pca iter=120 start=1796731642.447538 end=1796731642.985260
+[gantt] checkpoint iter=120 start=1796731642.474510 end=1796731642.994419
+[gantt] diagnostics iter=120 start=1796731642.476688 end=1796731643.044697
+[gantt] moments_dt iter=120 start=1796731643.044733 end=1796731643.109153
+[gantt] checkpoint iter=125 start=1796731643.339844 end=1796731643.752512
+[gantt] hyperblock iter=125 start=1796731643.342018 end=1796731643.765378
+[gantt] diagnostics iter=125 start=1796731643.344612 end=1796731643.806912
+[gantt] moments_dt iter=125 start=1796731643.806962 end=1796731643.875479
+[pca] t=130 shape=(1, 48, 48, 8, 32) start=1796731644.179262 end=1796731644.343709 duration=0.164s explained_ratio=[0.9965, 0.0018, 0.0017]
+[gantt] pca iter=130 start=1796731644.179262 end=1796731644.343772
+[gantt] checkpoint iter=130 start=1796731644.194741 end=1796731644.630441
+[gantt] hyperblock iter=130 start=1796731644.193703 end=1796731644.643285
+[gantt] diagnostics iter=130 start=1796731644.196051 end=1796731644.704571
+[gantt] moments_dt iter=130 start=1796731644.704606 end=1796731644.771182
+[gantt] hyperblock iter=135 start=1796731645.073734 end=1796731645.832031
+[gantt] checkpoint iter=135 start=1796731645.073695 end=1796731645.868050
+[gantt] diagnostics iter=135 start=1796731645.074808 end=1796731645.916782
+[pca] t=140 shape=(1, 48, 48, 8, 32) start=1796731645.936154 end=1796731646.098088 duration=0.162s explained_ratio=[0.9967, 0.0018, 0.0015]
+[gantt] pca iter=140 start=1796731645.936154 end=1796731646.098171
+[gantt] moments_dt iter=135 start=1796731645.916819 end=1796731646.141007
+[gantt] checkpoint iter=140 start=1796731645.944882 end=1796731646.385374
+[gantt] hyperblock iter=140 start=1796731645.955080 end=1796731646.421698
+[gantt] diagnostics iter=140 start=1796731645.946636 end=1796731646.436385
+[gantt] moments_dt iter=140 start=1796731646.436435 end=1796731646.503752
+[gantt] checkpoint iter=145 start=1796731646.838750 end=1796731647.260846
+[gantt] hyperblock iter=145 start=1796731646.827694 end=1796731647.297023
+[gantt] diagnostics iter=145 start=1796731646.829622 end=1796731647.338675
+[gantt] moments_dt iter=145 start=1796731647.338711 end=1796731647.407629
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=150 start=1796731647.743518 end=1796731648.190826
+[gantt] hyperblock iter=150 start=1796731647.743566 end=1796731648.202686
+[gantt] diagnostics iter=150 start=1796731647.738106 end=1796731648.210940
+[gantt] moments_dt iter=150 start=1796731648.210975 end=1796731648.276855
+[gantt] hyperblock iter=155 start=1796731648.661188 end=1796731649.058115
+[gantt] checkpoint iter=155 start=1796731648.653894 end=1796731649.069793
+[gantt] diagnostics iter=155 start=1796731648.656070 end=1796731649.106905
+[gantt] moments_dt iter=155 start=1796731649.106945 end=1796731649.175827
+[pca] t=160 shape=(1, 48, 48, 8, 32) start=1796731649.555854 end=1796731649.718735 duration=0.163s explained_ratio=[0.9971, 0.0014, 0.0014]
+[gantt] pca iter=160 start=1796731649.555854 end=1796731649.718987
+[gantt] hyperblock iter=160 start=1796731649.574930 end=1796731649.990356
+[gantt] checkpoint iter=160 start=1796731649.576272 end=1796731650.000881
+[gantt] diagnostics iter=160 start=1796731649.578204 end=1796731650.116837
+[gantt] moments_dt iter=160 start=1796731650.116903 end=1796731650.182285
+[gantt] hyperblock iter=165 start=1796731650.469740 end=1796731650.872652
+[gantt] checkpoint iter=165 start=1796731650.467746 end=1796731650.895650
+[gantt] diagnostics iter=165 start=1796731650.471528 end=1796731651.009786
+[gantt] moments_dt iter=165 start=1796731651.009834 end=1796731651.073882
+[pca] t=170 shape=(1, 48, 48, 8, 32) start=1796731651.347754 end=1796731651.464866 duration=0.117s explained_ratio=[0.9973, 0.0022, 0.0005]
+[gantt] pca iter=170 start=1796731651.347754 end=1796731651.464978
+[gantt] hyperblock iter=170 start=1796731651.376082 end=1796731651.809427
+[gantt] checkpoint iter=170 start=1796731651.374287 end=1796731651.821517
+[gantt] diagnostics iter=170 start=1796731651.377386 end=1796731651.851370
+[gantt] moments_dt iter=170 start=1796731651.851419 end=1796731651.918184
+[gantt] checkpoint iter=175 start=1796731652.270055 end=1796731652.687135
+[gantt] hyperblock iter=175 start=1796731652.268857 end=1796731652.698298
+[gantt] diagnostics iter=175 start=1796731652.271812 end=1796731652.799833
+[gantt] moments_dt iter=175 start=1796731652.799870 end=1796731652.868745
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=180 start=1796731653.144746 end=1796731653.592111
+[gantt] hyperblock iter=180 start=1796731653.143403 end=1796731653.597778
+[gantt] diagnostics iter=180 start=1796731653.146563 end=1796731653.667825
+[gantt] moments_dt iter=180 start=1796731653.667873 end=1796731653.732119
+[gantt] hyperblock iter=185 start=1796731653.992412 end=1796731654.395566
+[gantt] checkpoint iter=185 start=1796731653.993537 end=1796731654.423486
+[gantt] diagnostics iter=185 start=1796731653.995264 end=1796731654.444592
+[gantt] moments_dt iter=185 start=1796731654.444628 end=1796731654.510353
+[pca] t=190 shape=(1, 48, 48, 8, 32) start=1796731654.833136 end=1796731655.067039 duration=0.234s explained_ratio=[0.9973, 0.0015, 0.0011]
+[gantt] pca iter=190 start=1796731654.833136 end=1796731655.067349
+[gantt] checkpoint iter=190 start=1796731654.905903 end=1796731655.365701
+[gantt] hyperblock iter=190 start=1796731654.919091 end=1796731655.383810
+[gantt] diagnostics iter=190 start=1796731654.907951 end=1796731655.401490
+[gantt] moments_dt iter=190 start=1796731655.401533 end=1796731655.466444
+[gantt] checkpoint iter=195 start=1796731655.713171 end=1796731656.130944
+[gantt] hyperblock iter=195 start=1796731655.714979 end=1796731656.161932
+[gantt] diagnostics iter=195 start=1796731655.716535 end=1796731656.220826
+[gantt] moments_dt iter=195 start=1796731656.220881 end=1796731656.288553
+[pca] t=200 shape=(1, 48, 48, 8, 32) start=1796731656.548190 end=1796731656.705664 duration=0.157s explained_ratio=[0.9973, 0.0014, 0.0012]
+[gantt] pca iter=200 start=1796731656.548190 end=1796731656.707437
+[gantt] checkpoint iter=200 start=1796731656.569501 end=1796731657.000293
+[gantt] diagnostics iter=200 start=1796731656.564270 end=1796731657.070860
+[gantt] hyperblock iter=200 start=1796731656.572061 end=1796731657.089680
+[gantt] moments_dt iter=200 start=1796731657.070916 end=1796731657.141107
+[gantt] checkpoint iter=205 start=1796731657.407897 end=1796731657.838150
+[gantt] hyperblock iter=205 start=1796731657.406687 end=1796731657.853407
+[gantt] diagnostics iter=205 start=1796731657.409620 end=1796731657.911101
+[gantt] moments_dt iter=205 start=1796731657.911151 end=1796731657.977951
+[pca] t=210 shape=(1, 48, 48, 8, 32) start=1796731658.239324 end=1796731658.379538 duration=0.140s explained_ratio=[0.9974, 0.0013, 0.0012]
+[gantt] pca iter=210 start=1796731658.239324 end=1796731658.379705
+[gantt] checkpoint iter=210 start=1796731658.254714 end=1796731658.708416
+[gantt] hyperblock iter=210 start=1796731658.253484 end=1796731658.737447
+[gantt] diagnostics iter=210 start=1796731658.256632 end=1796731658.763055
+[gantt] moments_dt iter=210 start=1796731658.763130 end=1796731658.828218
+[gantt] checkpoint iter=215 start=1796731659.100843 end=1796731659.531350
+[gantt] hyperblock iter=215 start=1796731659.099534 end=1796731659.545355
+[gantt] diagnostics iter=215 start=1796731659.102737 end=1796731659.603402
+[gantt] moments_dt iter=215 start=1796731659.603439 end=1796731659.670167
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=220 start=1796731659.961478 end=1796731660.424431
+[gantt] diagnostics iter=220 start=1796731659.964319 end=1796731660.456387
+[gantt] hyperblock iter=220 start=1796731659.963158 end=1796731660.466585
+[gantt] moments_dt iter=220 start=1796731660.456422 end=1796731660.527637
+[gantt] hyperblock iter=225 start=1796731660.816000 end=1796731661.225928
+[gantt] checkpoint iter=225 start=1796731660.829076 end=1796731661.249363
+[gantt] diagnostics iter=225 start=1796731660.817256 end=1796731661.267194
+[gantt] moments_dt iter=225 start=1796731661.267228 end=1796731661.328767
+[pca] t=230 shape=(1, 48, 48, 8, 32) start=1796731661.670220 end=1796731661.815767 duration=0.146s explained_ratio=[0.999, 0.0006, 0.0003]
+[gantt] pca iter=230 start=1796731661.670220 end=1796731661.816214
+[gantt] checkpoint iter=230 start=1796731661.695369 end=1796731662.121967
+[gantt] hyperblock iter=230 start=1796731661.688795 end=1796731662.147789
+[gantt] diagnostics iter=230 start=1796731661.683523 end=1796731662.197868
+[gantt] moments_dt iter=230 start=1796731662.197903 end=1796731662.267123
+[gantt] hyperblock iter=235 start=1796731662.575859 end=1796731662.987883
+[gantt] checkpoint iter=235 start=1796731662.582196 end=1796731662.995487
+[gantt] diagnostics iter=235 start=1796731662.577051 end=1796731663.071024
+[gantt] moments_dt iter=235 start=1796731663.071061 end=1796731663.134910
+[pca] t=240 shape=(1, 48, 48, 8, 32) start=1796731663.438945 end=1796731663.618693 duration=0.180s explained_ratio=[0.9972, 0.0022, 0.0005]
+[gantt] pca iter=240 start=1796731663.438945 end=1796731663.618784
+[gantt] hyperblock iter=240 start=1796731663.452442 end=1796731663.916804
+[gantt] checkpoint iter=240 start=1796731663.458945 end=1796731663.924016
+[gantt] diagnostics iter=240 start=1796731663.453632 end=1796731663.959192
+[gantt] moments_dt iter=240 start=1796731663.959229 end=1796731664.026330
+[gantt] checkpoint iter=245 start=1796731664.334399 end=1796731664.749403
+[gantt] hyperblock iter=245 start=1796731664.328671 end=1796731664.751141
+[gantt] diagnostics iter=245 start=1796731664.329268 end=1796731664.829873
+[gantt] moments_dt iter=245 start=1796731664.829910 end=1796731664.899430
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=250 start=1796731665.206223 end=1796731665.629108
+[gantt] hyperblock iter=250 start=1796731665.205946 end=1796731665.665965
+[gantt] diagnostics iter=250 start=1796731665.209005 end=1796731665.714076
+[gantt] moments_dt iter=250 start=1796731665.714111 end=1796731665.779303
+[gantt] hyperblock iter=255 start=1796731666.091607 end=1796731666.530712
+[gantt] checkpoint iter=255 start=1796731666.092662 end=1796731666.560465
+[gantt] diagnostics iter=255 start=1796731666.094644 end=1796731666.633206
+[gantt] moments_dt iter=255 start=1796731666.633243 end=1796731666.697771
+[pca] t=260 shape=(1, 48, 48, 8, 32) start=1796731666.914165 end=1796731667.055176 duration=0.141s explained_ratio=[0.9973, 0.0014, 0.0012]
+[gantt] pca iter=260 start=1796731666.914165 end=1796731667.055281
+[gantt] checkpoint iter=260 start=1796731666.927520 end=1796731667.386694
+[gantt] hyperblock iter=260 start=1796731666.939344 end=1796731667.404667
+[gantt] diagnostics iter=260 start=1796731666.929228 end=1796731667.411551
+[gantt] moments_dt iter=260 start=1796731667.411586 end=1796731667.480972
+[gantt] hyperblock iter=265 start=1796731667.785170 end=1796731668.214753
+[gantt] checkpoint iter=265 start=1796731667.782802 end=1796731668.215173
+[gantt] diagnostics iter=265 start=1796731667.786547 end=1796731668.243996
+[gantt] moments_dt iter=265 start=1796731668.244042 end=1796731668.310121
+[pca] t=270 shape=(1, 48, 48, 8, 32) start=1796731668.590302 end=1796731668.728216 duration=0.138s explained_ratio=[0.9972, 0.0013, 0.0013]
+[gantt] pca iter=270 start=1796731668.590302 end=1796731668.728452
+[gantt] hyperblock iter=270 start=1796731668.615907 end=1796731669.023381
+[gantt] checkpoint iter=270 start=1796731668.607338 end=1796731669.050410
+[gantt] diagnostics iter=270 start=1796731668.609925 end=1796731669.121372
+[gantt] moments_dt iter=270 start=1796731669.121414 end=1796731669.186852
+[gantt] hyperblock iter=275 start=1796731669.434866 end=1796731669.838143
+[gantt] checkpoint iter=275 start=1796731669.436091 end=1796731669.882570
+[gantt] diagnostics iter=275 start=1796731669.438171 end=1796731669.933434
+[gantt] moments_dt iter=275 start=1796731669.933472 end=1796731669.999675
+[pca] t=280 shape=(1, 48, 48, 8, 32) start=1796731670.277256 end=1796731670.433476 duration=0.156s explained_ratio=[0.9971, 0.002, 0.0008]
+[gantt] pca iter=280 start=1796731670.277256 end=1796731670.433780
+[gantt] hyperblock iter=280 start=1796731670.292632 end=1796731670.729506
+[gantt] checkpoint iter=280 start=1796731670.291049 end=1796731670.740961
+[gantt] diagnostics iter=280 start=1796731670.294005 end=1796731670.773508
+[gantt] moments_dt iter=280 start=1796731670.773544 end=1796731670.841231
+[gantt] hyperblock iter=285 start=1796731671.134526 end=1796731671.544480
+[gantt] checkpoint iter=285 start=1796731671.127138 end=1796731671.554556
+[gantt] diagnostics iter=285 start=1796731671.129385 end=1796731671.623532
+[gantt] moments_dt iter=285 start=1796731671.623583 end=1796731671.691239
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=290 start=1796731671.951589 end=1796731672.374400
+[gantt] checkpoint iter=290 start=1796731671.952811 end=1796731672.405243
+[gantt] diagnostics iter=290 start=1796731671.954290 end=1796731672.430618
+[gantt] moments_dt iter=290 start=1796731672.430657 end=1796731672.499017
+[gantt] hyperblock iter=295 start=1796731672.779924 end=1796731673.201099
+[gantt] checkpoint iter=295 start=1796731672.781048 end=1796731673.213308
+[gantt] diagnostics iter=295 start=1796731672.782791 end=1796731673.255447
+[gantt] moments_dt iter=295 start=1796731673.255482 end=1796731673.324247
+[pca] t=300 shape=(1, 48, 48, 8, 32) start=1796731673.592734 end=1796731673.747007 duration=0.154s explained_ratio=[0.997, 0.0015, 0.0013]
+[gantt] pca iter=300 start=1796731673.592734 end=1796731673.747109
+[gantt] checkpoint iter=300 start=1796731673.606505 end=1796731674.050282
+[gantt] hyperblock iter=300 start=1796731673.608382 end=1796731674.088393
+[gantt] diagnostics iter=300 start=1796731673.609985 end=1796731674.121161
+[gantt] moments_dt iter=300 start=1796731674.121205 end=1796731674.188367
+[gantt] hyperblock iter=305 start=1796731674.461480 end=1796731674.885801
+[gantt] checkpoint iter=305 start=1796731674.462546 end=1796731674.925634
+[gantt] diagnostics iter=305 start=1796731674.464742 end=1796731674.995798
+[gantt] moments_dt iter=305 start=1796731674.995836 end=1796731675.062418
+[pca] t=310 shape=(1, 48, 48, 8, 32) start=1796731675.268284 end=1796731675.429269 duration=0.161s explained_ratio=[0.9972, 0.0014, 0.0012]
+[gantt] pca iter=310 start=1796731675.268284 end=1796731675.429601
+[gantt] checkpoint iter=310 start=1796731675.283428 end=1796731675.727087
+[gantt] hyperblock iter=310 start=1796731675.282224 end=1796731675.732715
+[gantt] diagnostics iter=310 start=1796731675.285408 end=1796731675.804586
+[gantt] moments_dt iter=310 start=1796731675.804626 end=1796731675.874101
+[gantt] hyperblock iter=315 start=1796731676.127419 end=1796731676.520648
+[gantt] checkpoint iter=315 start=1796731676.128636 end=1796731676.544533
+[gantt] diagnostics iter=315 start=1796731676.130340 end=1796731676.613234
+[gantt] moments_dt iter=315 start=1796731676.613295 end=1796731676.681992
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=320 start=1796731676.959379 end=1796731677.420082
+[gantt] checkpoint iter=320 start=1796731676.965941 end=1796731677.460313
+[gantt] diagnostics iter=320 start=1796731676.960610 end=1796731677.525335
+[gantt] moments_dt iter=320 start=1796731677.525371 end=1796731677.592946
+[gantt] hyperblock iter=325 start=1796731677.804433 end=1796731678.208656
+[gantt] checkpoint iter=325 start=1796731677.805610 end=1796731678.229453
+[gantt] diagnostics iter=325 start=1796731677.807359 end=1796731678.294598
+[gantt] moments_dt iter=325 start=1796731678.294636 end=1796731678.363817
+[pca] t=330 shape=(1, 48, 48, 8, 32) start=1796731678.625905 end=1796731678.790160 duration=0.164s explained_ratio=[0.9977, 0.0013, 0.0009]
+[gantt] pca iter=330 start=1796731678.625905 end=1796731678.790368
+[gantt] checkpoint iter=330 start=1796731678.641108 end=1796731679.101134
+[gantt] hyperblock iter=330 start=1796731678.639946 end=1796731679.127104
+[gantt] diagnostics iter=330 start=1796731678.642616 end=1796731679.131294
+[gantt] moments_dt iter=330 start=1796731679.131327 end=1796731679.199082
+[gantt] hyperblock iter=335 start=1796731679.492870 end=1796731679.916837
+[gantt] checkpoint iter=335 start=1796731679.500461 end=1796731679.930929
+[gantt] diagnostics iter=335 start=1796731679.494181 end=1796731679.981935
+[gantt] moments_dt iter=335 start=1796731679.981972 end=1796731680.051805
+[pca] t=340 shape=(1, 48, 48, 8, 32) start=1796731680.315606 end=1796731680.449385 duration=0.134s explained_ratio=[0.998, 0.0012, 0.0007]
+[gantt] pca iter=340 start=1796731680.315606 end=1796731680.451137
+[gantt] hyperblock iter=340 start=1796731680.330763 end=1796731680.763942
+[gantt] checkpoint iter=340 start=1796731680.342465 end=1796731680.781550
+[gantt] diagnostics iter=340 start=1796731680.332020 end=1796731680.841157
+[gantt] moments_dt iter=340 start=1796731680.841199 end=1796731680.908833
+[gantt] hyperblock iter=345 start=1796731681.142325 end=1796731681.560107
+[gantt] checkpoint iter=345 start=1796731681.143374 end=1796731681.576619
+[gantt] diagnostics iter=345 start=1796731681.145186 end=1796731681.652587
+[gantt] moments_dt iter=345 start=1796731681.652624 end=1796731681.717752
+[pca] t=350 shape=(1, 48, 48, 8, 32) start=1796731681.924854 end=1796731682.074681 duration=0.150s explained_ratio=[0.9986, 0.001, 0.0003]
+[gantt] pca iter=350 start=1796731681.924854 end=1796731682.074879
+[gantt] hyperblock iter=350 start=1796731681.942280 end=1796731682.379744
+[gantt] checkpoint iter=350 start=1796731681.961837 end=1796731682.394553
+[gantt] diagnostics iter=350 start=1796731681.937203 end=1796731682.432017
+[gantt] moments_dt iter=350 start=1796731682.432062 end=1796731682.500865
+[gantt] checkpoint iter=355 start=1796731682.734888 end=1796731683.166685
+[gantt] hyperblock iter=355 start=1796731682.736943 end=1796731683.184934
+[gantt] diagnostics iter=355 start=1796731682.738123 end=1796731683.240205
+[gantt] moments_dt iter=355 start=1796731683.240263 end=1796731683.308460
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=360 start=1796731683.537905 end=1796731683.989015
+[gantt] checkpoint iter=360 start=1796731683.535328 end=1796731684.004056
+[gantt] diagnostics iter=360 start=1796731683.539463 end=1796731684.023959
+[gantt] moments_dt iter=360 start=1796731684.023995 end=1796731684.091805
+[gantt] hyperblock iter=365 start=1796731684.331807 end=1796731684.740161
+[gantt] checkpoint iter=365 start=1796731684.332863 end=1796731684.769629
+[gantt] diagnostics iter=365 start=1796731684.335446 end=1796731684.824422
+[gantt] moments_dt iter=365 start=1796731684.824463 end=1796731684.892916
+[pca] t=370 shape=(1, 48, 48, 8, 32) start=1796731685.121226 end=1796731685.264118 duration=0.143s explained_ratio=[0.9976, 0.0013, 0.001]
+[gantt] pca iter=370 start=1796731685.121226 end=1796731685.268753
+[gantt] checkpoint iter=370 start=1796731685.135486 end=1796731685.599675
+[gantt] hyperblock iter=370 start=1796731685.137229 end=1796731685.612040
+[gantt] diagnostics iter=370 start=1796731685.138175 end=1796731685.633840
+[gantt] moments_dt iter=370 start=1796731685.633884 end=1796731685.701977
+[gantt] hyperblock iter=375 start=1796731685.944432 end=1796731686.349498
+[gantt] checkpoint iter=375 start=1796731685.942366 end=1796731686.375064
+[gantt] diagnostics iter=375 start=1796731685.945666 end=1796731686.453219
+[gantt] moments_dt iter=375 start=1796731686.453280 end=1796731686.521807
+[pca] t=380 shape=(1, 48, 48, 8, 32) start=1796731686.729285 end=1796731686.895878 duration=0.167s explained_ratio=[0.9975, 0.0012, 0.0011]
+[gantt] pca iter=380 start=1796731686.729285 end=1796731686.895993
+[gantt] hyperblock iter=380 start=1796731686.749956 end=1796731687.196376
+[gantt] checkpoint iter=380 start=1796731686.749910 end=1796731687.199509
+[gantt] diagnostics iter=380 start=1796731686.744782 end=1796731687.231462
+[gantt] moments_dt iter=380 start=1796731687.231513 end=1796731687.298595
+[gantt] checkpoint iter=385 start=1796731687.552857 end=1796731687.983511
+[gantt] hyperblock iter=385 start=1796731687.543897 end=1796731687.987357
+[gantt] diagnostics iter=385 start=1796731687.545519 end=1796731687.996510
+[gantt] moments_dt iter=385 start=1796731687.996545 end=1796731688.064705
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=390 start=1796731688.402803 end=1796731688.807595
+[gantt] checkpoint iter=390 start=1796731688.395004 end=1796731688.838546
+[gantt] diagnostics iter=390 start=1796731688.389818 end=1796731688.886273
+[gantt] moments_dt iter=390 start=1796731688.886312 end=1796731688.953887
+[gantt] hyperblock iter=395 start=1796731689.186203 end=1796731689.601103
+[gantt] checkpoint iter=395 start=1796731689.183988 end=1796731689.614868
+[gantt] diagnostics iter=395 start=1796731689.187230 end=1796731689.682781
+[gantt] moments_dt iter=395 start=1796731689.682829 end=1796731689.752713
+[pca] t=400 shape=(1, 48, 48, 8, 32) start=1796731690.071239 end=1796731690.232500 duration=0.161s explained_ratio=[0.9974, 0.0021, 0.0004]
+[gantt] pca iter=400 start=1796731690.071239 end=1796731690.232550
+[gantt] hyperblock iter=400 start=1796731690.093497 end=1796731690.536067
+[gantt] checkpoint iter=400 start=1796731690.085578 end=1796731690.538620
+[gantt] diagnostics iter=400 start=1796731690.087802 end=1796731690.600505
+[gantt] moments_dt iter=400 start=1796731690.600542 end=1796731690.667916
+[gantt] checkpoint iter=405 start=1796731690.897836 end=1796731691.322775
+[gantt] hyperblock iter=405 start=1796731690.896626 end=1796731691.344007
+[gantt] diagnostics iter=405 start=1796731690.899222 end=1796731691.415030
+[gantt] moments_dt iter=405 start=1796731691.415071 end=1796731691.481703
+[pca] t=410 shape=(1, 48, 48, 8, 32) start=1796731691.766365 end=1796731691.925820 duration=0.159s explained_ratio=[0.9974, 0.0013, 0.0012]
+[gantt] pca iter=410 start=1796731691.766365 end=1796731691.926241
+[gantt] checkpoint iter=410 start=1796731691.786631 end=1796731692.228489
+[gantt] hyperblock iter=410 start=1796731691.780121 end=1796731692.230777
+[gantt] diagnostics iter=410 start=1796731691.781261 end=1796731692.298843
+[gantt] moments_dt iter=410 start=1796731692.298887 end=1796731692.366944
+[gantt] hyperblock iter=415 start=1796731692.575233 end=1796731693.000330
+[gantt] checkpoint iter=415 start=1796731692.576372 end=1796731693.102058
+[gantt] diagnostics iter=415 start=1796731692.578926 end=1796731693.184833
+[gantt] moments_dt iter=415 start=1796731693.184874 end=1796731693.254847
+[pca] t=420 shape=(1, 48, 48, 8, 32) start=1796731693.353980 end=1796731693.627380 duration=0.273s explained_ratio=[0.9974, 0.0014, 0.001]
+[gantt] pca iter=420 start=1796731693.353980 end=1796731693.627464
+[gantt] checkpoint iter=420 start=1796731693.372931 end=1796731693.926167
+[gantt] hyperblock iter=420 start=1796731693.371202 end=1796731693.961518
+[gantt] diagnostics iter=420 start=1796731693.375193 end=1796731694.010395
+[gantt] moments_dt iter=420 start=1796731694.010442 end=1796731694.078689
+[gantt] checkpoint iter=425 start=1796731694.179170 end=1796731694.632341
+[gantt] hyperblock iter=425 start=1796731694.167902 end=1796731694.655574
+[gantt] diagnostics iter=425 start=1796731694.169437 end=1796731694.731616
+[gantt] moments_dt iter=425 start=1796731694.731652 end=1796731694.803018
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=430 start=1796731694.972429 end=1796731695.491517
+[gantt] checkpoint iter=430 start=1796731694.989962 end=1796731695.508949
+[gantt] diagnostics iter=430 start=1796731694.973688 end=1796731695.544336
+[gantt] moments_dt iter=430 start=1796731695.544371 end=1796731695.616004
+[gantt] hyperblock iter=435 start=1796731695.785065 end=1796731696.200111
+[gantt] checkpoint iter=435 start=1796731695.783154 end=1796731696.223491
+[gantt] diagnostics iter=435 start=1796731695.786106 end=1796731696.250544
+[gantt] moments_dt iter=435 start=1796731696.250590 end=1796731696.319097
+[pca] t=440 shape=(1, 48, 48, 8, 32) start=1796731696.567806 end=1796731696.714069 duration=0.146s explained_ratio=[0.9975, 0.0013, 0.0012]
+[gantt] pca iter=440 start=1796731696.567806 end=1796731696.714191
+[gantt] hyperblock iter=440 start=1796731696.582797 end=1796731697.017533
+[gantt] checkpoint iter=440 start=1796731696.583945 end=1796731697.039162
+[gantt] diagnostics iter=440 start=1796731696.585382 end=1796731697.108680
+[gantt] moments_dt iter=440 start=1796731697.108729 end=1796731697.180663
+[gantt] hyperblock iter=445 start=1796731697.388312 end=1796731697.806066
+[gantt] checkpoint iter=445 start=1796731697.388286 end=1796731697.818420
+[gantt] diagnostics iter=445 start=1796731697.391201 end=1796731697.938040
+[gantt] moments_dt iter=445 start=1796731697.938077 end=1796731698.005152
+[pca] t=450 shape=(1, 48, 48, 8, 32) start=1796731698.172818 end=1796731698.324049 duration=0.151s explained_ratio=[0.9974, 0.0016, 0.0009]
+[gantt] pca iter=450 start=1796731698.172818 end=1796731698.324327
+[gantt] hyperblock iter=450 start=1796731698.187656 end=1796731698.611433
+[gantt] checkpoint iter=450 start=1796731698.188729 end=1796731698.642580
+[gantt] diagnostics iter=450 start=1796731698.190389 end=1796731698.685152
+[gantt] moments_dt iter=450 start=1796731698.685199 end=1796731698.754570
+[gantt] checkpoint iter=455 start=1796731698.996104 end=1796731699.563870
+[gantt] diagnostics iter=455 start=1796731698.999094 end=1796731699.614547
+[gantt] hyperblock iter=455 start=1796731698.998034 end=1796731699.635552
+[gantt] moments_dt iter=455 start=1796731699.614599 end=1796731699.685192
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=460 start=1796731699.799223 end=1796731700.244689
+[gantt] hyperblock iter=460 start=1796731699.792526 end=1796731700.270280
+[gantt] diagnostics iter=460 start=1796731699.794137 end=1796731700.324558
+[gantt] moments_dt iter=460 start=1796731700.324607 end=1796731700.390511
+[gantt] checkpoint iter=465 start=1796731700.604650 end=1796731701.034905
+[gantt] hyperblock iter=465 start=1796731700.603262 end=1796731701.035182
+[gantt] diagnostics iter=465 start=1796731700.607820 end=1796731701.061802
+[gantt] moments_dt iter=465 start=1796731701.061838 end=1796731701.129726
+[pca] t=470 shape=(1, 48, 48, 8, 32) start=1796731701.379816 end=1796731701.528975 duration=0.149s explained_ratio=[0.9982, 0.0014, 0.0004]
+[gantt] pca iter=470 start=1796731701.379816 end=1796731701.529191
+[gantt] hyperblock iter=470 start=1796731701.409423 end=1796731701.828385
+[gantt] checkpoint iter=470 start=1796731701.402507 end=1796731701.861509
+[gantt] diagnostics iter=470 start=1796731701.404083 end=1796731701.918934
+[gantt] moments_dt iter=470 start=1796731701.918979 end=1796731701.988176
+[gantt] hyperblock iter=475 start=1796731702.205430 end=1796731702.620150
+[gantt] checkpoint iter=475 start=1796731702.203612 end=1796731702.645667
+[gantt] diagnostics iter=475 start=1796731702.206646 end=1796731702.709871
+[gantt] moments_dt iter=475 start=1796731702.709908 end=1796731702.777405
+[pca] t=480 shape=(1, 48, 48, 8, 32) start=1796731702.984110 end=1796731703.121467 duration=0.137s explained_ratio=[0.9974, 0.0013, 0.0012]
+[gantt] pca iter=480 start=1796731702.984110 end=1796731703.126332
+[gantt] checkpoint iter=480 start=1796731702.997880 end=1796731703.441219
+[gantt] diagnostics iter=480 start=1796731703.001134 end=1796731703.506835
+[gantt] hyperblock iter=480 start=1796731702.999846 end=1796731703.519445
+[gantt] moments_dt iter=480 start=1796731703.506875 end=1796731703.576959
+[gantt] hyperblock iter=485 start=1796731703.821395 end=1796731704.233127
+[gantt] checkpoint iter=485 start=1796731703.828074 end=1796731704.265366
+[gantt] diagnostics iter=485 start=1796731703.823009 end=1796731704.324073
+[gantt] moments_dt iter=485 start=1796731704.324115 end=1796731704.395669
+[pca] t=490 shape=(1, 48, 48, 8, 32) start=1796731704.601666 end=1796731704.760418 duration=0.159s explained_ratio=[0.9972, 0.0015, 0.0012]
+[gantt] pca iter=490 start=1796731704.601666 end=1796731704.760534
+[gantt] checkpoint iter=490 start=1796731704.616722 end=1796731705.076310
+[gantt] hyperblock iter=490 start=1796731704.615670 end=1796731705.088797
+[gantt] diagnostics iter=490 start=1796731704.618203 end=1796731705.104287
+[gantt] moments_dt iter=490 start=1796731705.104331 end=1796731705.172096
+[gantt] checkpoint iter=495 start=1796731705.432856 end=1796731705.875290
+[gantt] diagnostics iter=495 start=1796731705.434601 end=1796731706.002365
+[gantt] hyperblock iter=495 start=1796731705.439787 end=1796731706.018032
+[gantt] moments_dt iter=495 start=1796731706.002413 end=1796731706.072208
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=500 start=1796731706.239542 end=1796731706.678602
+[gantt] diagnostics iter=500 start=1796731706.234384 end=1796731706.743020
+[gantt] hyperblock iter=500 start=1796731706.233153 end=1796731706.756225
+[gantt] moments_dt iter=500 start=1796731706.743058 end=1796731706.811918
+[gantt] hyperblock iter=505 start=1796731707.051353 end=1796731707.479199
+[gantt] checkpoint iter=505 start=1796731707.049354 end=1796731707.485955
+[gantt] diagnostics iter=505 start=1796731707.052379 end=1796731707.516518
+[gantt] moments_dt iter=505 start=1796731707.516566 end=1796731707.585568
+[pca] t=510 shape=(1, 48, 48, 8, 32) start=1796731707.830134 end=1796731707.999610 duration=0.169s explained_ratio=[0.9977, 0.0016, 0.0006]
+[gantt] pca iter=510 start=1796731707.830134 end=1796731707.999709
+[gantt] hyperblock iter=510 start=1796731707.844414 end=1796731708.284085
+[gantt] checkpoint iter=510 start=1796731707.850559 end=1796731708.304262
+[gantt] diagnostics iter=510 start=1796731707.845452 end=1796731708.331731
+[gantt] moments_dt iter=510 start=1796731708.331776 end=1796731708.399322
+[gantt] hyperblock iter=515 start=1796731708.649904 end=1796731709.081103
+[gantt] checkpoint iter=515 start=1796731708.651397 end=1796731709.103058
+[gantt] diagnostics iter=515 start=1796731708.644805 end=1796731709.124704
+[gantt] moments_dt iter=515 start=1796731709.124749 end=1796731709.193224
+[pca] t=520 shape=(1, 48, 48, 8, 32) start=1796731709.423806 end=1796731709.627512 duration=0.204s explained_ratio=[0.9976, 0.0017, 0.0006]
+[gantt] pca iter=520 start=1796731709.423806 end=1796731709.628974
+[gantt] checkpoint iter=520 start=1796731709.440879 end=1796731709.934197
+[gantt] hyperblock iter=520 start=1796731709.439323 end=1796731709.935700
+[gantt] diagnostics iter=520 start=1796731709.443323 end=1796731709.961285
+[gantt] moments_dt iter=520 start=1796731709.961324 end=1796731710.027649
+[gantt] checkpoint iter=525 start=1796731710.248468 end=1796731710.686802
+[gantt] hyperblock iter=525 start=1796731710.247316 end=1796731710.708709
+[gantt] diagnostics iter=525 start=1796731710.250141 end=1796731710.778233
+[gantt] moments_dt iter=525 start=1796731710.778280 end=1796731710.845988
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=530 start=1796731711.052036 end=1796731711.530790
+[gantt] hyperblock iter=530 start=1796731711.053641 end=1796731711.533538
+[gantt] diagnostics iter=530 start=1796731711.055063 end=1796731711.559711
+[gantt] moments_dt iter=530 start=1796731711.559757 end=1796731711.631014
+[gantt] hyperblock iter=535 start=1796731711.855114 end=1796731712.263026
+[gantt] checkpoint iter=535 start=1796731711.856343 end=1796731712.279399
+[gantt] diagnostics iter=535 start=1796731711.857872 end=1796731712.355313
+[gantt] moments_dt iter=535 start=1796731712.355350 end=1796731712.423022
+[pca] t=540 shape=(1, 48, 48, 8, 32) start=1796731712.635187 end=1796731712.771482 duration=0.136s explained_ratio=[0.9973, 0.0016, 0.001]
+[gantt] pca iter=540 start=1796731712.635187 end=1796731712.771605
+[gantt] hyperblock iter=540 start=1796731712.648836 end=1796731713.091487
+[gantt] checkpoint iter=540 start=1796731712.649990 end=1796731713.105612
+[gantt] diagnostics iter=540 start=1796731712.652278 end=1796731713.170842
+[gantt] moments_dt iter=540 start=1796731713.170879 end=1796731713.237889
+[gantt] hyperblock iter=545 start=1796731713.456752 end=1796731713.890998
+[gantt] checkpoint iter=545 start=1796731713.457877 end=1796731713.916406
+[gantt] diagnostics iter=545 start=1796731713.459555 end=1796731713.944690
+[gantt] moments_dt iter=545 start=1796731713.944765 end=1796731714.012192
+[pca] t=550 shape=(1, 48, 48, 8, 32) start=1796731714.245806 end=1796731714.380040 duration=0.134s explained_ratio=[0.9972, 0.0017, 0.001]
+[gantt] pca iter=550 start=1796731714.245806 end=1796731714.381771
+[gantt] hyperblock iter=550 start=1796731714.259612 end=1796731714.709414
+[gantt] checkpoint iter=550 start=1796731714.266035 end=1796731714.710526
+[gantt] diagnostics iter=550 start=1796731714.260780 end=1796731714.756167
+[gantt] moments_dt iter=550 start=1796731714.756224 end=1796731714.823613
+[gantt] hyperblock iter=555 start=1796731715.072332 end=1796731715.499594
+[gantt] checkpoint iter=555 start=1796731715.070059 end=1796731715.529738
+[gantt] diagnostics iter=555 start=1796731715.064982 end=1796731715.551113
+[gantt] moments_dt iter=555 start=1796731715.551161 end=1796731715.619807
+[pca] t=560 shape=(1, 48, 48, 8, 32) start=1796731715.854668 end=1796731716.001559 duration=0.147s explained_ratio=[0.9977, 0.0013, 0.001]
+[gantt] pca iter=560 start=1796731715.854668 end=1796731716.001638
+[gantt] checkpoint iter=560 start=1796731715.874917 end=1796731716.344983
+[gantt] diagnostics iter=560 start=1796731715.878749 end=1796731716.367776
+[gantt] hyperblock iter=560 start=1796731715.876894 end=1796731716.376743
+[gantt] moments_dt iter=560 start=1796731716.367813 end=1796731716.439335
+[gantt] checkpoint iter=565 start=1796731716.677774 end=1796731717.117624
+[gantt] hyperblock iter=565 start=1796731716.676564 end=1796731717.123331
+[gantt] diagnostics iter=565 start=1796731716.679524 end=1796731717.147720
+[gantt] moments_dt iter=565 start=1796731717.147758 end=1796731717.218255
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=570 start=1796731717.488101 end=1796731717.905899
+[gantt] checkpoint iter=570 start=1796731717.481335 end=1796731717.946013
+[gantt] diagnostics iter=570 start=1796731717.482949 end=1796731717.993220
+[gantt] moments_dt iter=570 start=1796731717.993311 end=1796731718.061746
+[gantt] hyperblock iter=575 start=1796731718.313990 end=1796731718.701873
+[gantt] checkpoint iter=575 start=1796731718.306963 end=1796731718.740162
+[gantt] diagnostics iter=575 start=1796731718.308850 end=1796731718.812349
+[gantt] moments_dt iter=575 start=1796731718.812387 end=1796731718.878158
+[pca] t=580 shape=(1, 48, 48, 8, 32) start=1796731719.088207 end=1796731719.270004 duration=0.182s explained_ratio=[0.9982, 0.0013, 0.0005]
+[gantt] pca iter=580 start=1796731719.088207 end=1796731719.270092
+[gantt] checkpoint iter=580 start=1796731719.110042 end=1796731719.543984
+[gantt] diagnostics iter=580 start=1796731719.102745 end=1796731719.603742
+[gantt] hyperblock iter=580 start=1796731719.110965 end=1796731719.613773
+[gantt] moments_dt iter=580 start=1796731719.603780 end=1796731719.674553
+[gantt] hyperblock iter=585 start=1796731719.938318 end=1796731720.385388
+[gantt] checkpoint iter=585 start=1796731719.925745 end=1796731720.412762
+[gantt] diagnostics iter=585 start=1796731719.928012 end=1796731720.487057
+[gantt] moments_dt iter=585 start=1796731720.487093 end=1796731720.558260
+[pca] t=590 shape=(1, 48, 48, 8, 32) start=1796731720.715886 end=1796731720.868323 duration=0.152s explained_ratio=[0.9978, 0.0013, 0.0008]
+[gantt] pca iter=590 start=1796731720.715886 end=1796731720.868553
+[gantt] checkpoint iter=590 start=1796731720.726155 end=1796731721.200680
+[gantt] hyperblock iter=590 start=1796731720.749665 end=1796731721.259088
+[gantt] diagnostics iter=590 start=1796731720.728336 end=1796731721.263793
+[gantt] moments_dt iter=590 start=1796731721.263828 end=1796731721.332026
+[gantt] checkpoint iter=595 start=1796731721.535473 end=1796731721.975852
+[gantt] hyperblock iter=595 start=1796731721.534334 end=1796731721.981616
+[gantt] diagnostics iter=595 start=1796731721.536857 end=1796731721.999766
+[gantt] moments_dt iter=595 start=1796731721.999803 end=1796731722.068369
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=600 start=1796731722.337279 end=1796731722.773186
+[gantt] checkpoint iter=600 start=1796731722.335642 end=1796731722.785379
+[gantt] diagnostics iter=600 start=1796731722.338630 end=1796731722.869162
+[gantt] moments_dt iter=600 start=1796731722.869214 end=1796731722.939971
+[gantt] hyperblock iter=605 start=1796731723.148272 end=1796731723.571221
+[gantt] checkpoint iter=605 start=1796731723.146551 end=1796731723.590357
+[gantt] diagnostics iter=605 start=1796731723.149378 end=1796731723.655000
+[gantt] moments_dt iter=605 start=1796731723.655038 end=1796731723.721795
+[pca] t=610 shape=(1, 48, 48, 8, 32) start=1796731723.936644 end=1796731724.098514 duration=0.162s explained_ratio=[0.9972, 0.0015, 0.0012]
+[gantt] pca iter=610 start=1796731723.936644 end=1796731724.098763
+[gantt] checkpoint iter=610 start=1796731723.951826 end=1796731724.394743
+[gantt] diagnostics iter=610 start=1796731723.953197 end=1796731724.439404
+[gantt] hyperblock iter=610 start=1796731723.950571 end=1796731724.446502
+[gantt] moments_dt iter=610 start=1796731724.439771 end=1796731724.510353
+[gantt] hyperblock iter=615 start=1796731724.758081 end=1796731725.174534
+[gantt] checkpoint iter=615 start=1796731724.756146 end=1796731725.208669
+[gantt] diagnostics iter=615 start=1796731724.759372 end=1796731725.281725
+[gantt] moments_dt iter=615 start=1796731725.281763 end=1796731725.349112
+[pca] t=620 shape=(1, 48, 48, 8, 32) start=1796731725.543010 end=1796731725.686323 duration=0.143s explained_ratio=[0.9968, 0.0023, 0.0008]
+[gantt] pca iter=620 start=1796731725.543010 end=1796731725.686543
+[gantt] checkpoint iter=620 start=1796731725.563297 end=1796731726.030421
+[gantt] diagnostics iter=620 start=1796731725.558144 end=1796731726.069513
+[gantt] hyperblock iter=620 start=1796731725.556992 end=1796731726.077520
+[gantt] moments_dt iter=620 start=1796731726.069550 end=1796731726.141002
+[gantt] hyperblock iter=625 start=1796731726.372993 end=1796731726.776194
+[gantt] checkpoint iter=625 start=1796731726.374284 end=1796731726.826835
+[gantt] diagnostics iter=625 start=1796731726.377019 end=1796731726.853083
+[gantt] moments_dt iter=625 start=1796731726.853128 end=1796731726.922573
+[pca] t=630 shape=(1, 48, 48, 8, 32) start=1796731727.241468 end=1796731727.406968 duration=0.165s explained_ratio=[0.9971, 0.0025, 0.0003]
+[gantt] pca iter=630 start=1796731727.241468 end=1796731727.407071
+[gantt] checkpoint iter=630 start=1796731727.260059 end=1796731727.695974
+[gantt] diagnostics iter=630 start=1796731727.260093 end=1796731727.773214
+[gantt] hyperblock iter=630 start=1796731727.258670 end=1796731727.776999
+[gantt] moments_dt iter=630 start=1796731727.773332 end=1796731727.845686
+[gantt] hyperblock iter=635 start=1796731728.074682 end=1796731728.488132
+[gantt] checkpoint iter=635 start=1796731728.067681 end=1796731728.512268
+[gantt] diagnostics iter=635 start=1796731728.069610 end=1796731728.544977
+[gantt] moments_dt iter=635 start=1796731728.545024 end=1796731728.616743
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=640 start=1796731728.876933 end=1796731729.307102
+[gantt] checkpoint iter=640 start=1796731728.888389 end=1796731729.333041
+[gantt] diagnostics iter=640 start=1796731728.878162 end=1796731729.360240
+[gantt] moments_dt iter=640 start=1796731729.360300 end=1796731729.429057
+[gantt] checkpoint iter=645 start=1796731729.681399 end=1796731730.123802
+[gantt] diagnostics iter=645 start=1796731729.683219 end=1796731730.193585
+[gantt] hyperblock iter=645 start=1796731729.688412 end=1796731730.203365
+[gantt] moments_dt iter=645 start=1796731730.193625 end=1796731730.264318
+[pca] t=650 shape=(1, 48, 48, 8, 32) start=1796731730.466058 end=1796731730.612181 duration=0.146s explained_ratio=[0.9979, 0.001, 0.001]
+[gantt] pca iter=650 start=1796731730.466058 end=1796731730.613749
+[gantt] hyperblock iter=650 start=1796731730.485285 end=1796731730.966108
+[gantt] checkpoint iter=650 start=1796731730.485351 end=1796731730.985061
+[gantt] diagnostics iter=650 start=1796731730.480225 end=1796731731.071168
+[gantt] moments_dt iter=650 start=1796731731.071218 end=1796731731.140749
+[gantt] checkpoint iter=655 start=1796731731.285038 end=1796731731.729446
+[gantt] hyperblock iter=655 start=1796731731.283680 end=1796731731.739314
+[gantt] diagnostics iter=655 start=1796731731.286689 end=1796731731.754973
+[gantt] moments_dt iter=655 start=1796731731.755009 end=1796731731.822899
+[pca] t=660 shape=(1, 48, 48, 8, 32) start=1796731732.064723 end=1796731732.219218 duration=0.154s explained_ratio=[0.9978, 0.0012, 0.0008]
+[gantt] pca iter=660 start=1796731732.064723 end=1796731732.219332
+[gantt] hyperblock iter=660 start=1796731732.076148 end=1796731732.546298
+[gantt] checkpoint iter=660 start=1796731732.083106 end=1796731732.551677
+[gantt] diagnostics iter=660 start=1796731732.077440 end=1796731732.572826
+[gantt] moments_dt iter=660 start=1796731732.572871 end=1796731732.640562
+[gantt] checkpoint iter=665 start=1796731732.893851 end=1796731733.316740
+[gantt] hyperblock iter=665 start=1796731732.882046 end=1796731733.323705
+[gantt] diagnostics iter=665 start=1796731732.883243 end=1796731733.341655
+[gantt] moments_dt iter=665 start=1796731733.341690 end=1796731733.411488
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=670 start=1796731733.672611 end=1796731734.109701
+[gantt] checkpoint iter=670 start=1796731733.673644 end=1796731734.138957
+[gantt] diagnostics iter=670 start=1796731733.676262 end=1796731734.200095
+[gantt] moments_dt iter=670 start=1796731734.200133 end=1796731734.269638
+[gantt] hyperblock iter=675 start=1796731734.480562 end=1796731734.912761
+[gantt] checkpoint iter=675 start=1796731734.481847 end=1796731734.929305
+[gantt] diagnostics iter=675 start=1796731734.483445 end=1796731734.969145
+[gantt] moments_dt iter=675 start=1796731734.969185 end=1796731735.036711
+[pca] t=680 shape=(1, 48, 48, 8, 32) start=1796731735.269499 end=1796731735.430720 duration=0.161s explained_ratio=[0.9981, 0.001, 0.0008]
+[gantt] pca iter=680 start=1796731735.269499 end=1796731735.431345
+[gantt] hyperblock iter=680 start=1796731735.283532 end=1796731735.724972
+[gantt] checkpoint iter=680 start=1796731735.284591 end=1796731735.745418
+[gantt] diagnostics iter=680 start=1796731735.286802 end=1796731735.780458
+[gantt] moments_dt iter=680 start=1796731735.780494 end=1796731735.850666
+[gantt] hyperblock iter=685 start=1796731736.092916 end=1796731736.501019
+[gantt] checkpoint iter=685 start=1796731736.114747 end=1796731736.525936
+[gantt] diagnostics iter=685 start=1796731736.094169 end=1796731736.601955
+[gantt] moments_dt iter=685 start=1796731736.602003 end=1796731736.671045
+[pca] t=690 shape=(1, 48, 48, 8, 32) start=1796731736.881240 end=1796731737.026402 duration=0.145s explained_ratio=[0.9983, 0.0009, 0.0007]
+[gantt] pca iter=690 start=1796731736.881240 end=1796731737.027877
+[gantt] checkpoint iter=690 start=1796731736.899182 end=1796731737.339864
+[gantt] hyperblock iter=690 start=1796731736.898140 end=1796731737.340350
+[gantt] diagnostics iter=690 start=1796731736.901577 end=1796731737.377090
+[gantt] moments_dt iter=690 start=1796731737.377138 end=1796731737.445951
+[gantt] hyperblock iter=695 start=1796731737.697384 end=1796731738.121855
+[gantt] checkpoint iter=695 start=1796731737.698582 end=1796731738.150985
+[gantt] diagnostics iter=695 start=1796731737.700264 end=1796731738.185871
+[gantt] moments_dt iter=695 start=1796731738.185907 end=1796731738.253402
+[pca] t=700 shape=(1, 48, 48, 8, 32) start=1796731738.483195 end=1796731738.641289 duration=0.158s explained_ratio=[0.9967, 0.0026, 0.0006]
+[gantt] pca iter=700 start=1796731738.483195 end=1796731738.641505
+[gantt] checkpoint iter=700 start=1796731738.500214 end=1796731738.960999
+[gantt] hyperblock iter=700 start=1796731738.523764 end=1796731738.967074
+[gantt] diagnostics iter=700 start=1796731738.494715 end=1796731739.016626
+[gantt] moments_dt iter=700 start=1796731739.016663 end=1796731739.083306
+[gantt] hyperblock iter=705 start=1796731739.313682 end=1796731739.734585
+[gantt] checkpoint iter=705 start=1796731739.314851 end=1796731739.756996
+[gantt] diagnostics iter=705 start=1796731739.316735 end=1796731739.786620
+[gantt] moments_dt iter=705 start=1796731739.786666 end=1796731739.856763
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=710 start=1796731740.131514 end=1796731740.588450
+[gantt] checkpoint iter=710 start=1796731740.133159 end=1796731740.591376
+[gantt] diagnostics iter=710 start=1796731740.124371 end=1796731740.602268
+[gantt] moments_dt iter=710 start=1796731740.602305 end=1796731740.672125
+[gantt] hyperblock iter=715 start=1796731740.951821 end=1796731741.425422
+[gantt] checkpoint iter=715 start=1796731740.953001 end=1796731741.449481
+[gantt] diagnostics iter=715 start=1796731740.954831 end=1796731741.476703
+[gantt] moments_dt iter=715 start=1796731741.476740 end=1796731741.543425
+[pca] t=720 shape=(1, 48, 48, 8, 32) start=1796731741.742297 end=1796731741.883482 duration=0.141s explained_ratio=[0.9979, 0.0012, 0.0007]
+[gantt] pca iter=720 start=1796731741.742297 end=1796731741.884826
+[gantt] checkpoint iter=720 start=1796731741.757416 end=1796731742.221213
+[gantt] hyperblock iter=720 start=1796731741.756242 end=1796731742.232966
+[gantt] diagnostics iter=720 start=1796731741.759926 end=1796731742.244514
+[gantt] moments_dt iter=720 start=1796731742.244548 end=1796731742.312914
+[gantt] hyperblock iter=725 start=1796731742.564605 end=1796731743.043774
+[gantt] checkpoint iter=725 start=1796731742.565896 end=1796731743.075401
+[gantt] diagnostics iter=725 start=1796731742.567500 end=1796731743.144812
+[gantt] moments_dt iter=725 start=1796731743.144851 end=1796731743.210428
+[pca] t=730 shape=(1, 48, 48, 8, 32) start=1796731743.357337 end=1796731743.491780 duration=0.134s explained_ratio=[0.9979, 0.0012, 0.0008]
+[gantt] pca iter=730 start=1796731743.357337 end=1796731743.492009
+[gantt] checkpoint iter=730 start=1796731743.377699 end=1796731743.815890
+[gantt] hyperblock iter=730 start=1796731743.376452 end=1796731743.824006
+[gantt] diagnostics iter=730 start=1796731743.378884 end=1796731743.839925
+[gantt] moments_dt iter=730 start=1796731743.839960 end=1796731743.909196
+[gantt] checkpoint iter=735 start=1796731744.193732 end=1796731744.574188
+[gantt] hyperblock iter=735 start=1796731744.192452 end=1796731744.591436
+[gantt] diagnostics iter=735 start=1796731744.196896 end=1796731744.681300
+[gantt] moments_dt iter=735 start=1796731744.681342 end=1796731744.750555
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=740 start=1796731745.001223 end=1796731745.447662
+[gantt] hyperblock iter=740 start=1796731745.000152 end=1796731745.463395
+[gantt] diagnostics iter=740 start=1796731745.003228 end=1796731745.502622
+[gantt] moments_dt iter=740 start=1796731745.502664 end=1796731745.571150
+[gantt] hyperblock iter=745 start=1796731745.806072 end=1796731746.211195
+[gantt] checkpoint iter=745 start=1796731745.807243 end=1796731746.247836
+[gantt] diagnostics iter=745 start=1796731745.808839 end=1796731746.282053
+[gantt] moments_dt iter=745 start=1796731746.282091 end=1796731746.349439
+[pca] t=750 shape=(1, 48, 48, 8, 32) start=1796731746.600851 end=1796731746.722644 duration=0.122s explained_ratio=[0.9974, 0.0019, 0.0006]
+[gantt] pca iter=750 start=1796731746.600851 end=1796731746.726645
+[gantt] hyperblock iter=750 start=1796731746.642950 end=1796731747.052740
+[gantt] checkpoint iter=750 start=1796731746.634089 end=1796731747.084141
+[gantt] diagnostics iter=750 start=1796731746.636668 end=1796731747.098926
+[gantt] moments_dt iter=750 start=1796731747.098962 end=1796731747.168234
+[gantt] checkpoint iter=755 start=1796731747.430829 end=1796731747.856925
+[gantt] diagnostics iter=755 start=1796731747.432751 end=1796731747.918916
+[gantt] hyperblock iter=755 start=1796731747.437903 end=1796731747.926868
+[gantt] moments_dt iter=755 start=1796731747.918956 end=1796731747.988934
+[pca] t=760 shape=(1, 48, 48, 8, 32) start=1796731748.215963 end=1796731748.361094 duration=0.145s explained_ratio=[0.9975, 0.0012, 0.0012]
+[gantt] pca iter=760 start=1796731748.215963 end=1796731748.361199
+[gantt] hyperblock iter=760 start=1796731748.245134 end=1796731748.656105
+[gantt] checkpoint iter=760 start=1796731748.236654 end=1796731748.671315
+[gantt] diagnostics iter=760 start=1796731748.238500 end=1796731748.755195
+[gantt] moments_dt iter=760 start=1796731748.755313 end=1796731748.824761
+[gantt] hyperblock iter=765 start=1796731749.056258 end=1796731749.461741
+[gantt] checkpoint iter=765 start=1796731749.049564 end=1796731749.488404
+[gantt] diagnostics iter=765 start=1796731749.051177 end=1796731749.561936
+[gantt] moments_dt iter=765 start=1796731749.561974 end=1796731749.632542
+[pca] t=770 shape=(1, 48, 48, 8, 32) start=1796731749.843883 end=1796731750.003583 duration=0.160s explained_ratio=[0.9977, 0.0015, 0.0008]
+[gantt] pca iter=770 start=1796731749.843883 end=1796731750.003835
+[gantt] hyperblock iter=770 start=1796731749.860283 end=1796731750.291927
+[gantt] checkpoint iter=770 start=1796731749.861398 end=1796731750.299774
+[gantt] diagnostics iter=770 start=1796731749.863115 end=1796731750.330196
+[gantt] moments_dt iter=770 start=1796731750.330233 end=1796731750.398559
+[gantt] checkpoint iter=775 start=1796731750.685104 end=1796731751.127998
+[gantt] hyperblock iter=775 start=1796731750.686983 end=1796731751.146231
+[gantt] diagnostics iter=775 start=1796731750.687881 end=1796731751.154613
+[gantt] moments_dt iter=775 start=1796731751.154647 end=1796731751.224131
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=780 start=1796731751.506280 end=1796731751.956419
+[gantt] checkpoint iter=780 start=1796731751.506360 end=1796731751.964005
+[gantt] diagnostics iter=780 start=1796731751.501259 end=1796731752.021853
+[gantt] moments_dt iter=780 start=1796731752.021899 end=1796731752.089090
+[gantt] hyperblock iter=785 start=1796731752.313587 end=1796731752.793264
+[gantt] checkpoint iter=785 start=1796731752.306870 end=1796731752.793591
+[gantt] diagnostics iter=785 start=1796731752.308429 end=1796731752.869889
+[gantt] moments_dt iter=785 start=1796731752.869928 end=1796731752.938149
+[pca] t=790 shape=(1, 48, 48, 8, 32) start=1796731753.094855 end=1796731753.212897 duration=0.118s explained_ratio=[0.9982, 0.001, 0.0006]
+[gantt] pca iter=790 start=1796731753.094855 end=1796731753.212975
+[gantt] hyperblock iter=790 start=1796731753.115452 end=1796731753.559167
+[gantt] checkpoint iter=790 start=1796731753.116581 end=1796731753.564041
+[gantt] diagnostics iter=790 start=1796731753.118119 end=1796731753.599082
+[gantt] moments_dt iter=790 start=1796731753.599119 end=1796731753.667773
+[gantt] hyperblock iter=795 start=1796731753.940128 end=1796731754.344689
+[gantt] checkpoint iter=795 start=1796731753.951999 end=1796731754.384977
+[gantt] diagnostics iter=795 start=1796731753.934739 end=1796731754.436723
+[gantt] moments_dt iter=795 start=1796731754.436760 end=1796731754.504204
+[pca] t=800 shape=(1, 48, 48, 8, 32) start=1796731754.722047 end=1796731754.857007 duration=0.135s explained_ratio=[0.9986, 0.0008, 0.0005]
+[gantt] pca iter=800 start=1796731754.722047 end=1796731754.858567
+[gantt] checkpoint iter=800 start=1796731754.740885 end=1796731755.194656
+[gantt] hyperblock iter=800 start=1796731754.739616 end=1796731755.221008
+[gantt] diagnostics iter=800 start=1796731754.743298 end=1796731755.261760
+[gantt] moments_dt iter=800 start=1796731755.261795 end=1796731755.329348
+[gantt] checkpoint iter=805 start=1796731755.558830 end=1796731755.993470
+[gantt] hyperblock iter=805 start=1796731755.547438 end=1796731755.997139
+[gantt] diagnostics iter=805 start=1796731755.548766 end=1796731756.020781
+[gantt] moments_dt iter=805 start=1796731756.020818 end=1796731756.088294
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=810 start=1796731756.350582 end=1796731756.801279
+[gantt] hyperblock iter=810 start=1796731756.349339 end=1796731756.806401
+[gantt] diagnostics iter=810 start=1796731756.352529 end=1796731756.825335
+[gantt] moments_dt iter=810 start=1796731756.825386 end=1796731756.895136
+[gantt] hyperblock iter=815 start=1796731757.178403 end=1796731757.563041
+[gantt] checkpoint iter=815 start=1796731757.166208 end=1796731757.591742
+[gantt] diagnostics iter=815 start=1796731757.167927 end=1796731757.670274
+[gantt] moments_dt iter=815 start=1796731757.670315 end=1796731757.736745
+[pca] t=820 shape=(1, 48, 48, 8, 32) start=1796731757.955832 end=1796731758.092891 duration=0.137s explained_ratio=[0.9974, 0.0016, 0.0009]
+[gantt] pca iter=820 start=1796731757.955832 end=1796731758.093157
+[gantt] hyperblock iter=820 start=1796731757.970119 end=1796731758.389513
+[gantt] checkpoint iter=820 start=1796731757.971402 end=1796731758.426746
+[gantt] diagnostics iter=820 start=1796731757.973942 end=1796731758.498346
+[gantt] moments_dt iter=820 start=1796731758.498398 end=1796731758.565945
+[gantt] checkpoint iter=825 start=1796731758.770957 end=1796731759.204179
+[gantt] hyperblock iter=825 start=1796731758.769698 end=1796731759.205315
+[gantt] diagnostics iter=825 start=1796731758.773262 end=1796731759.280326
+[gantt] moments_dt iter=825 start=1796731759.280364 end=1796731759.347151
+[pca] t=830 shape=(1, 48, 48, 8, 32) start=1796731759.558115 end=1796731759.712826 duration=0.155s explained_ratio=[0.9977, 0.0012, 0.0009]
+[gantt] pca iter=830 start=1796731759.558115 end=1796731759.712960
+[gantt] checkpoint iter=830 start=1796731759.572128 end=1796731760.044430
+[gantt] diagnostics iter=830 start=1796731759.575388 end=1796731760.065587
+[gantt] hyperblock iter=830 start=1796731759.574121 end=1796731760.072747
+[gantt] moments_dt iter=830 start=1796731760.065633 end=1796731760.133773
+[gantt] checkpoint iter=835 start=1796731760.381162 end=1796731760.834114
+[gantt] hyperblock iter=835 start=1796731760.410265 end=1796731760.841598
+[gantt] diagnostics iter=835 start=1796731760.383078 end=1796731760.861538
+[gantt] moments_dt iter=835 start=1796731760.861573 end=1796731760.927731
+[pca] t=840 shape=(1, 48, 48, 8, 32) start=1796731761.170892 end=1796731761.334994 duration=0.164s explained_ratio=[0.9979, 0.001, 0.0009]
+[gantt] pca iter=840 start=1796731761.170892 end=1796731761.335191
+[gantt] hyperblock iter=840 start=1796731761.188325 end=1796731761.635636
+[gantt] checkpoint iter=840 start=1796731761.188773 end=1796731761.654265
+[gantt] diagnostics iter=840 start=1796731761.192336 end=1796731761.689792
+[gantt] moments_dt iter=840 start=1796731761.689847 end=1796731761.758651
+[gantt] hyperblock iter=845 start=1796731762.007797 end=1796731762.450715
+[gantt] checkpoint iter=845 start=1796731762.009125 end=1796731762.450762
+[gantt] diagnostics iter=845 start=1796731762.010603 end=1796731762.466923
+[gantt] moments_dt iter=845 start=1796731762.466961 end=1796731762.536257
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=850 start=1796731762.808464 end=1796731763.264754
+[gantt] checkpoint iter=850 start=1796731762.809709 end=1796731763.291793
+[gantt] diagnostics iter=850 start=1796731762.811621 end=1796731763.374504
+[gantt] moments_dt iter=850 start=1796731763.374542 end=1796731763.443634
+[gantt] hyperblock iter=855 start=1796731763.615064 end=1796731764.015070
+[gantt] checkpoint iter=855 start=1796731763.616408 end=1796731764.052595
+[gantt] diagnostics iter=855 start=1796731763.617849 end=1796731764.086358
+[gantt] moments_dt iter=855 start=1796731764.086407 end=1796731764.157189
+[pca] t=860 shape=(1, 48, 48, 8, 32) start=1796731764.401067 end=1796731764.567771 duration=0.167s explained_ratio=[0.9977, 0.0018, 0.0003]
+[gantt] pca iter=860 start=1796731764.401067 end=1796731764.568014
+[gantt] checkpoint iter=860 start=1796731764.412067 end=1796731764.875932
+[gantt] hyperblock iter=860 start=1796731764.414198 end=1796731764.892521
+[gantt] diagnostics iter=860 start=1796731764.414635 end=1796731764.945185
+[gantt] moments_dt iter=860 start=1796731764.945220 end=1796731765.012927
+[gantt] hyperblock iter=865 start=1796731765.222968 end=1796731765.648356
+[gantt] checkpoint iter=865 start=1796731765.221291 end=1796731765.659059
+[gantt] diagnostics iter=865 start=1796731765.224190 end=1796731765.685210
+[gantt] moments_dt iter=865 start=1796731765.685246 end=1796731765.753117
+[pca] t=870 shape=(1, 48, 48, 8, 32) start=1796731766.007347 end=1796731766.153088 duration=0.146s explained_ratio=[0.9975, 0.0013, 0.0012]
+[gantt] pca iter=870 start=1796731766.007347 end=1796731766.153373
+[gantt] checkpoint iter=870 start=1796731766.029458 end=1796731766.452869
+[gantt] diagnostics iter=870 start=1796731766.032532 end=1796731766.510561
+[gantt] hyperblock iter=870 start=1796731766.031271 end=1796731766.529137
+[gantt] moments_dt iter=870 start=1796731766.510599 end=1796731766.583568
+[gantt] hyperblock iter=875 start=1796731766.850425 end=1796731767.276712
+[gantt] checkpoint iter=875 start=1796731766.851475 end=1796731767.299970
+[gantt] diagnostics iter=875 start=1796731766.852814 end=1796731767.348603
+[gantt] moments_dt iter=875 start=1796731767.348651 end=1796731767.417469
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=880 start=1796731767.658576 end=1796731768.120105
+[gantt] hyperblock iter=880 start=1796731767.656689 end=1796731768.165546
+[gantt] diagnostics iter=880 start=1796731767.651608 end=1796731768.167735
+[gantt] moments_dt iter=880 start=1796731768.167792 end=1796731768.236692
+[gantt] checkpoint iter=885 start=1796731768.457042 end=1796731768.895055
+[gantt] hyperblock iter=885 start=1796731768.480701 end=1796731768.895836
+[gantt] diagnostics iter=885 start=1796731768.459111 end=1796731768.980699
+[gantt] moments_dt iter=885 start=1796731768.980736 end=1796731769.051421
+[pca] t=890 shape=(1, 48, 48, 8, 32) start=1796731769.242666 end=1796731769.390018 duration=0.147s explained_ratio=[0.9977, 0.0013, 0.0009]
+[gantt] pca iter=890 start=1796731769.242666 end=1796731769.390130
+[gantt] checkpoint iter=890 start=1796731769.268377 end=1796731769.708976
+[gantt] hyperblock iter=890 start=1796731769.280400 end=1796731769.714247
+[gantt] diagnostics iter=890 start=1796731769.270324 end=1796731769.736682
+[gantt] moments_dt iter=890 start=1796731769.736716 end=1796731769.806701
+[gantt] hyperblock iter=895 start=1796731770.070886 end=1796731770.504827
+[gantt] checkpoint iter=895 start=1796731770.082715 end=1796731770.511632
+[gantt] diagnostics iter=895 start=1796731770.071270 end=1796731770.584993
+[gantt] moments_dt iter=895 start=1796731770.585046 end=1796731770.654219
+[pca] t=900 shape=(1, 48, 48, 8, 32) start=1796731770.859014 end=1796731771.011931 duration=0.153s explained_ratio=[0.9977, 0.0014, 0.0007]
+[gantt] pca iter=900 start=1796731770.859014 end=1796731771.012016
+[gantt] hyperblock iter=900 start=1796731770.885554 end=1796731771.319166
+[gantt] checkpoint iter=900 start=1796731770.877049 end=1796731771.322668
+[gantt] diagnostics iter=900 start=1796731770.877778 end=1796731771.350752
+[gantt] moments_dt iter=900 start=1796731771.350790 end=1796731771.420841
+[gantt] checkpoint iter=905 start=1796731771.692780 end=1796731772.143987
+[gantt] hyperblock iter=905 start=1796731771.691113 end=1796731772.157776
+[gantt] diagnostics iter=905 start=1796731771.695068 end=1796731772.214226
+[gantt] moments_dt iter=905 start=1796731772.214286 end=1796731772.282917
+[pca] t=910 shape=(1, 48, 48, 8, 32) start=1796731772.479343 end=1796731772.627482 duration=0.148s explained_ratio=[0.9987, 0.0008, 0.0004]
+[gantt] pca iter=910 start=1796731772.479343 end=1796731772.627626
+[gantt] hyperblock iter=910 start=1796731772.496957 end=1796731772.947384
+[gantt] checkpoint iter=910 start=1796731772.498195 end=1796731772.955812
+[gantt] diagnostics iter=910 start=1796731772.499774 end=1796731772.987965
+[gantt] moments_dt iter=910 start=1796731772.988002 end=1796731773.057281
+[gantt] checkpoint iter=915 start=1796731773.319603 end=1796731773.790713
+[gantt] hyperblock iter=915 start=1796731773.326451 end=1796731773.796858
+[gantt] diagnostics iter=915 start=1796731773.321315 end=1796731773.846525
+[gantt] moments_dt iter=915 start=1796731773.846561 end=1796731773.915407
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=920 start=1796731774.146853 end=1796731774.598701
+[gantt] hyperblock iter=920 start=1796731774.153736 end=1796731774.635983
+[gantt] diagnostics iter=920 start=1796731774.148605 end=1796731774.640478
+[gantt] moments_dt iter=920 start=1796731774.640513 end=1796731774.710091
+[gantt] hyperblock iter=925 start=1796731775.004521 end=1796731775.421280
+[gantt] checkpoint iter=925 start=1796731774.995999 end=1796731775.430206
+[gantt] diagnostics iter=925 start=1796731774.998257 end=1796731775.466214
+[gantt] moments_dt iter=925 start=1796731775.466256 end=1796731775.534014
+[pca] t=930 shape=(1, 48, 48, 8, 32) start=1796731775.801541 end=1796731775.921572 duration=0.120s explained_ratio=[0.9979, 0.0016, 0.0004]
+[gantt] pca iter=930 start=1796731775.801541 end=1796731775.921851
+[gantt] hyperblock iter=930 start=1796731775.824460 end=1796731776.255007
+[gantt] checkpoint iter=930 start=1796731775.846013 end=1796731776.277621
+[gantt] diagnostics iter=930 start=1796731775.825508 end=1796731776.302610
+[gantt] moments_dt iter=930 start=1796731776.302655 end=1796731776.372550
+[gantt] hyperblock iter=935 start=1796731776.650741 end=1796731777.056153
+[gantt] checkpoint iter=935 start=1796731776.643955 end=1796731777.085480
+[gantt] diagnostics iter=935 start=1796731776.645669 end=1796731777.159915
+[gantt] moments_dt iter=935 start=1796731777.159962 end=1796731777.228309
+[pca] t=940 shape=(1, 48, 48, 8, 32) start=1796731777.445225 end=1796731777.610289 duration=0.165s explained_ratio=[0.9982, 0.001, 0.0007]
+[gantt] pca iter=940 start=1796731777.445225 end=1796731777.610394
+[gantt] hyperblock iter=940 start=1796731777.468456 end=1796731777.899963
+[gantt] checkpoint iter=940 start=1796731777.466633 end=1796731777.929106
+[gantt] diagnostics iter=940 start=1796731777.469746 end=1796731777.960834
+[gantt] moments_dt iter=940 start=1796731777.960877 end=1796731778.029106
+[gantt] checkpoint iter=945 start=1796731778.301395 end=1796731778.745300
+[gantt] hyperblock iter=945 start=1796731778.300138 end=1796731778.757695
+[gantt] diagnostics iter=945 start=1796731778.302971 end=1796731778.827286
+[gantt] moments_dt iter=945 start=1796731778.827326 end=1796731778.895974
+Exception thrown for callback id: SVD did not converge
+[gantt] checkpoint iter=950 start=1796731779.110581 end=1796731779.558879
+[gantt] diagnostics iter=950 start=1796731779.112222 end=1796731779.620086
+[gantt] hyperblock iter=950 start=1796731779.109376 end=1796731779.634814
+[gantt] moments_dt iter=950 start=1796731779.620126 end=1796731779.692784
+[gantt] hyperblock iter=955 start=1796731779.915328 end=1796731780.350397
+[gantt] checkpoint iter=955 start=1796731779.926813 end=1796731780.383223
+[gantt] diagnostics iter=955 start=1796731779.916504 end=1796731780.401924
+[gantt] moments_dt iter=955 start=1796731780.401972 end=1796731780.471781
+[pca] t=960 shape=(1, 48, 48, 8, 32) start=1796731780.706639 end=1796731780.826863 duration=0.120s explained_ratio=[0.9981, 0.0009, 0.0009]
+[gantt] pca iter=960 start=1796731780.706639 end=1796731780.826992
+[gantt] hyperblock iter=960 start=1796731780.741359 end=1796731781.162004
+[gantt] checkpoint iter=960 start=1796731780.741446 end=1796731781.192515
+[gantt] diagnostics iter=960 start=1796731780.736279 end=1796731781.217831
+[gantt] moments_dt iter=960 start=1796731781.217867 end=1796731781.286008
+[gantt] hyperblock iter=965 start=1796731781.540103 end=1796731781.963499
+[gantt] checkpoint iter=965 start=1796731781.538283 end=1796731781.973745
+[gantt] diagnostics iter=965 start=1796731781.541301 end=1796731782.018061
+[gantt] moments_dt iter=965 start=1796731782.018100 end=1796731782.085397
+[pca] t=970 shape=(1, 48, 48, 8, 32) start=1796731782.333607 end=1796731782.476674 duration=0.143s explained_ratio=[0.998, 0.0014, 0.0005]
+[gantt] pca iter=970 start=1796731782.333607 end=1796731782.476800
+[gantt] checkpoint iter=970 start=1796731782.348967 end=1796731782.814981
+[gantt] hyperblock iter=970 start=1796731782.347766 end=1796731782.826359
+[gantt] diagnostics iter=970 start=1796731782.350356 end=1796731782.869326
+[gantt] moments_dt iter=970 start=1796731782.869363 end=1796731782.939951
+[gantt] hyperblock iter=975 start=1796731783.193885 end=1796731783.602041
+[gantt] checkpoint iter=975 start=1796731783.186980 end=1796731783.624578
+[gantt] diagnostics iter=975 start=1796731783.188815 end=1796731783.692995
+[gantt] moments_dt iter=975 start=1796731783.693050 end=1796731783.761086
+[pca] t=980 shape=(1, 48, 48, 8, 32) start=1796731783.985600 end=1796731784.135266 duration=0.150s explained_ratio=[0.9981, 0.0011, 0.0007]
+[gantt] pca iter=980 start=1796731783.985600 end=1796731784.135420
+[gantt] hyperblock iter=980 start=1796731784.009219 end=1796731784.425914
+[gantt] checkpoint iter=980 start=1796731784.007470 end=1796731784.450902
+[gantt] diagnostics iter=980 start=1796731784.010269 end=1796731784.479635
+[gantt] moments_dt iter=980 start=1796731784.479670 end=1796731784.547577
+[gantt] hyperblock iter=985 start=1796731784.869671 end=1796731785.289858
+[gantt] checkpoint iter=985 start=1796731784.862715 end=1796731785.300144
+[gantt] diagnostics iter=985 start=1796731784.864482 end=1796731785.334335
+[gantt] moments_dt iter=985 start=1796731785.334370 end=1796731785.404673
+Exception thrown for callback id: SVD did not converge
+[gantt] hyperblock iter=990 start=1796731785.669953 end=1796731786.104010
+[gantt] checkpoint iter=990 start=1796731785.676453 end=1796731786.130938
+[gantt] diagnostics iter=990 start=1796731785.671279 end=1796731786.165817
+[gantt] moments_dt iter=990 start=1796731786.165855 end=1796731786.233668
+[gantt] hyperblock iter=995 start=1796731786.487508 end=1796731786.851362
+[gantt] checkpoint iter=995 start=1796731786.494031 end=1796731787.033607
+[gantt] diagnostics iter=995 start=1796731786.488945 end=1796731787.043753
+[gantt] moments_dt iter=995 start=1796731787.043799 end=1796731787.111608
+[pca] t=1000 shape=(1, 48, 48, 8, 32) start=1796731787.279959 end=1796731787.421457 duration=0.141s explained_ratio=[0.9976, 0.0016, 0.0007]
+[gantt] pca iter=1000 start=1796731787.279959 end=1796731787.421564
+[gantt] hyperblock iter=1000 start=1796731787.294885 end=1796731787.739429
+[gantt] checkpoint iter=1000 start=1796731787.296087 end=1796731787.756990
+[gantt] diagnostics iter=1000 start=1796731787.297467 end=1796731787.799519
+[gantt] moments_dt iter=1000 start=1796731787.799555 end=1796731787.856407
+Time analytics: 175.16561007499695
+Time to first data: 4.770942211151123
+Time analytics after first data: 170.39466786384583
+Time diagnostics: 102.42712450027466
+Time moments derivative: 13.47458529472351
+Time hyperblock: 87.63753294944763
+Time checkpoint: 91.86028861999512
+Time pca: 11.381163358688354
+Memory [all_callbacks] (process): no samples
+Memory [spilled_memory] (spilled): no samples

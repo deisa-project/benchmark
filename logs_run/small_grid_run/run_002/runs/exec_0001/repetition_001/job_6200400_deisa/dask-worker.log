@@ -1,0 +1,524 @@
+2026-12-08 13:06:34,976 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.0.106:35483'
+2026-12-08 13:06:34,995 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.0.106:35975'
+2026-12-08 13:06:34,998 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.0.106:41349'
+2026-12-08 13:06:35,000 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.0.106:39487'
+2026-12-08 13:06:35,002 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.0.106:43953'
+2026-12-08 13:06:35,004 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.0.106:36895'
+2026-12-08 13:06:35,025 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.0.106:45117'
+2026-12-08 13:06:35,028 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.0.106:40319'
+2026-12-08 13:06:37,475 - distributed.worker - INFO -       Start worker at:    tcp://10.80.0.106:33189
+2026-12-08 13:06:37,475 - distributed.worker - INFO -       Start worker at:    tcp://10.80.0.106:46461
+2026-12-08 13:06:37,475 - distributed.worker - INFO -       Start worker at:    tcp://10.80.0.106:42343
+2026-12-08 13:06:37,475 - distributed.worker - INFO -       Start worker at:    tcp://10.80.0.106:39373
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          Listening to:    tcp://10.80.0.106:33189
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          Listening to:    tcp://10.80.0.106:46461
+2026-12-08 13:06:37,475 - distributed.worker - INFO -       Start worker at:    tcp://10.80.0.106:44427
+2026-12-08 13:06:37,475 - distributed.worker - INFO -       Start worker at:    tcp://10.80.0.106:43555
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          Listening to:    tcp://10.80.0.106:42343
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          dashboard at:          10.80.0.106:33235
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          Listening to:    tcp://10.80.0.106:39373
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          dashboard at:          10.80.0.106:43865
+2026-12-08 13:06:37,475 - distributed.worker - INFO -       Start worker at:    tcp://10.80.0.106:39971
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          dashboard at:          10.80.0.106:33979
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          Listening to:    tcp://10.80.0.106:44427
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          Listening to:    tcp://10.80.0.106:43555
+2026-12-08 13:06:37,476 - distributed.worker - INFO - Waiting to connect to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,476 - distributed.worker - INFO - Waiting to connect to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          dashboard at:          10.80.0.106:40053
+2026-12-08 13:06:37,476 - distributed.worker - INFO - Waiting to connect to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          Listening to:    tcp://10.80.0.106:39971
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          dashboard at:          10.80.0.106:45939
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          dashboard at:          10.80.0.106:38985
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO - Waiting to connect to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          dashboard at:          10.80.0.106:36345
+2026-12-08 13:06:37,476 - distributed.worker - INFO - Waiting to connect to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,476 - distributed.worker - INFO - Waiting to connect to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO - Waiting to connect to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,476 - distributed.worker - INFO -               Threads:                          7
+2026-12-08 13:06:37,476 - distributed.worker - INFO -               Threads:                          7
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO -               Threads:                          7
+2026-12-08 13:06:37,476 - distributed.worker - INFO -       Start worker at:    tcp://10.80.0.106:37913
+2026-12-08 13:06:37,476 - distributed.worker - INFO -                Memory:                  31.00 GiB
+2026-12-08 13:06:37,476 - distributed.worker - INFO -               Threads:                          7
+2026-12-08 13:06:37,476 - distributed.worker - INFO -                Memory:                  31.00 GiB
+2026-12-08 13:06:37,476 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-ety46sfc
+2026-12-08 13:06:37,476 - distributed.worker - INFO -                Memory:                  31.00 GiB
+2026-12-08 13:06:37,476 - distributed.worker - INFO -               Threads:                          7
+2026-12-08 13:06:37,476 - distributed.worker - INFO -               Threads:                          7
+2026-12-08 13:06:37,476 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-tc50akxe
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          Listening to:    tcp://10.80.0.106:37913
+2026-12-08 13:06:37,476 - distributed.worker - INFO -                Memory:                  31.00 GiB
+2026-12-08 13:06:37,476 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-mqpv4b5k
+2026-12-08 13:06:37,476 - distributed.worker - INFO -                Memory:                  31.00 GiB
+2026-12-08 13:06:37,476 - distributed.worker - INFO -               Threads:                          7
+2026-12-08 13:06:37,476 - distributed.worker - INFO -                Memory:                  31.00 GiB
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-4i56j9v6
+2026-12-08 13:06:37,476 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-v_dfk1l4
+2026-12-08 13:06:37,476 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-ooydh8_f
+2026-12-08 13:06:37,476 - distributed.worker - INFO -                Memory:                  31.00 GiB
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO -          dashboard at:          10.80.0.106:46605
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-qrf6pbsk
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO - Waiting to connect to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,476 - distributed.worker - INFO -               Threads:                          7
+2026-12-08 13:06:37,476 - distributed.worker - INFO -                Memory:                  31.00 GiB
+2026-12-08 13:06:37,476 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-t8l60hvj
+2026-12-08 13:06:37,476 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,574 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-08 13:06:37,574 - distributed.worker - INFO -         Registered to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,575 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,575 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-08 13:06:37,575 - distributed.worker - INFO -         Registered to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,575 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,575 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-08 13:06:37,575 - distributed.core - INFO - Starting established connection to tcp://10.80.0.76:8786
+2026-12-08 13:06:37,575 - distributed.worker - INFO -         Registered to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,575 - distributed.core - INFO - Starting established connection to tcp://10.80.0.76:8786
+2026-12-08 13:06:37,575 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,576 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-08 13:06:37,576 - distributed.core - INFO - Starting established connection to tcp://10.80.0.76:8786
+2026-12-08 13:06:37,576 - distributed.worker - INFO -         Registered to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,576 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-08 13:06:37,576 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,576 - distributed.worker - INFO -         Registered to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,576 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,576 - distributed.core - INFO - Starting established connection to tcp://10.80.0.76:8786
+2026-12-08 13:06:37,577 - distributed.core - INFO - Starting established connection to tcp://10.80.0.76:8786
+2026-12-08 13:06:37,577 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-08 13:06:37,577 - distributed.worker - INFO -         Registered to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,577 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,577 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-08 13:06:37,578 - distributed.worker - INFO -         Registered to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,578 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-08 13:06:37,578 - distributed.core - INFO - Starting established connection to tcp://10.80.0.76:8786
+2026-12-08 13:06:37,578 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,578 - distributed.worker - INFO -         Registered to:      tcp://10.80.0.76:8786
+2026-12-08 13:06:37,578 - distributed.worker - INFO - -------------------------------------------------
+2026-12-08 13:06:37,578 - distributed.core - INFO - Starting established connection to tcp://10.80.0.76:8786
+2026-12-08 13:06:37,579 - distributed.core - INFO - Starting established connection to tcp://10.80.0.76:8786
+2026-12-08 13:06:52,467 - distributed.core - INFO - Event loop was unresponsive in Worker for 4.71s.  This is often caused by long-running GIL-holding functions or moving large chunks of data. This can cause timeouts and instability.
+2026-12-08 13:07:01,078 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-30c16686-4ef1-42d1-bb24-4c5f6f1261c2
+State:     executing
+Task:  <Task 'local_pca-30c16686-4ef1-42d1-bb24-4c5f6f1261c2' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:01,080 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-a3176d50-0282-4e43-90f1-f4220f1a63b9
+State:     executing
+Task:  <Task 'local_pca-a3176d50-0282-4e43-90f1-f4220f1a63b9' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:03,365 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-bb5fe060-9ef0-4c31-b548-364ca601dc39
+State:     executing
+Task:  <Task 'local_pca-bb5fe060-9ef0-4c31-b548-364ca601dc39' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:07,393 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-701e49e6-3aaa-449e-81de-794f42ae4e8d
+State:     executing
+Task:  <Task 'local_pca-701e49e6-3aaa-449e-81de-794f42ae4e8d' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:07,393 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-16096870-7394-4d00-b4d6-97a7a13b3fa2
+State:     executing
+Task:  <Task 'local_pca-16096870-7394-4d00-b4d6-97a7a13b3fa2' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:15,192 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-508e478d-10b8-4fb4-aa16-38ded4dd250b
+State:     executing
+Task:  <Task 'local_pca-508e478d-10b8-4fb4-aa16-38ded4dd250b' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:15,194 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-f011099a-a383-4d24-ac21-974d96c40c33
+State:     executing
+Task:  <Task 'local_pca-f011099a-a383-4d24-ac21-974d96c40c33' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:20,598 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-8df9f684-90f0-4dc9-a837-6bf4fafda70d
+State:     executing
+Task:  <Task 'local_pca-8df9f684-90f0-4dc9-a837-6bf4fafda70d' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:20,598 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-48a5dd83-3247-42c6-a07d-76cb74a24dcf
+State:     executing
+Task:  <Task 'local_pca-48a5dd83-3247-42c6-a07d-76cb74a24dcf' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:27,809 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-a94bded2-109e-4c89-91da-765996ad5b08
+State:     executing
+Task:  <Task 'local_pca-a94bded2-109e-4c89-91da-765996ad5b08' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:27,823 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-e7ebb610-e687-46c6-8dea-4744ffa01dc6
+State:     executing
+Task:  <Task 'local_pca-e7ebb610-e687-46c6-8dea-4744ffa01dc6' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:33,214 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-ee94c5ad-08b5-46d7-8525-c045546b762c
+State:     executing
+Task:  <Task 'local_pca-ee94c5ad-08b5-46d7-8525-c045546b762c' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:33,214 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-2346f971-92b2-4555-9e7c-5a237927459e
+State:     executing
+Task:  <Task 'local_pca-2346f971-92b2-4555-9e7c-5a237927459e' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:40,029 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-00e78090-0f00-49e1-9c7b-44fb20a197a5
+State:     executing
+Task:  <Task 'local_pca-00e78090-0f00-49e1-9c7b-44fb20a197a5' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:40,030 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-165df145-6f01-4e0f-9a8c-9ab83bdac6fa
+State:     executing
+Task:  <Task 'local_pca-165df145-6f01-4e0f-9a8c-9ab83bdac6fa' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:45,277 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-85073d36-b115-4771-8737-e9e0300d4165
+State:     executing
+Task:  <Task 'local_pca-85073d36-b115-4771-8737-e9e0300d4165' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:45,277 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-554ea9d1-0b4b-4e09-b840-d4fcf54e8cf1
+State:     executing
+Task:  <Task 'local_pca-554ea9d1-0b4b-4e09-b840-d4fcf54e8cf1' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:52,017 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-969f3985-c3e2-4b80-81c1-6bd845493d89
+State:     executing
+Task:  <Task 'local_pca-969f3985-c3e2-4b80-81c1-6bd845493d89' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:52,017 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-d22443cb-b862-4ce2-9fa4-d2cfb4f0a91a
+State:     executing
+Task:  <Task 'local_pca-d22443cb-b862-4ce2-9fa4-d2cfb4f0a91a' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:57,024 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-7480949a-f409-4191-b867-c6de5224b0b2
+State:     executing
+Task:  <Task 'local_pca-7480949a-f409-4191-b867-c6de5224b0b2' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:07:57,026 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-e2f11625-73fa-44cb-ba74-266e92056370
+State:     executing
+Task:  <Task 'local_pca-e2f11625-73fa-44cb-ba74-266e92056370' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:03,604 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-7f15de07-0c48-4cb1-8003-71381cc860fa
+State:     executing
+Task:  <Task 'local_pca-7f15de07-0c48-4cb1-8003-71381cc860fa' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:03,605 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-9baa1985-e1d5-4f87-8b5e-42082362f2c5
+State:     executing
+Task:  <Task 'local_pca-9baa1985-e1d5-4f87-8b5e-42082362f2c5' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:08,437 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-b8ec2769-5425-4ffe-9d07-5c872787ca7a
+State:     executing
+Task:  <Task 'local_pca-b8ec2769-5425-4ffe-9d07-5c872787ca7a' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:08,437 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-97562880-7b5a-46ca-ac92-23e9966ebd96
+State:     executing
+Task:  <Task 'local_pca-97562880-7b5a-46ca-ac92-23e9966ebd96' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:15,013 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-b1735c72-654d-47b0-93cf-6234e0bf0561
+State:     executing
+Task:  <Task 'local_pca-b1735c72-654d-47b0-93cf-6234e0bf0561' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:15,014 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-9f8b3e5f-e36f-45fd-b51f-ffdbfb075da6
+State:     executing
+Task:  <Task 'local_pca-9f8b3e5f-e36f-45fd-b51f-ffdbfb075da6' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:19,858 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-c8669fa9-49af-40f8-938c-eff2cefcd0de
+State:     executing
+Task:  <Task 'local_pca-c8669fa9-49af-40f8-938c-eff2cefcd0de' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:19,860 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-5c8b31a7-5523-4010-8db4-26bac64affc6
+State:     executing
+Task:  <Task 'local_pca-5c8b31a7-5523-4010-8db4-26bac64affc6' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:26,299 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-e7d7ebf0-0eef-4f9a-a700-a15b4e48d227
+State:     executing
+Task:  <Task 'local_pca-e7d7ebf0-0eef-4f9a-a700-a15b4e48d227' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:26,299 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-0cbb70e1-9670-4acf-bb4c-11e78e7b6f9e
+State:     executing
+Task:  <Task 'local_pca-0cbb70e1-9670-4acf-bb4c-11e78e7b6f9e' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:31,124 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-619cdd8e-53fd-4087-ac30-7c1956f01f3e
+State:     executing
+Task:  <Task 'local_pca-619cdd8e-53fd-4087-ac30-7c1956f01f3e' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:37,552 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-0534ef78-aec3-4d5b-9ed0-0765ee2c319a
+State:     executing
+Task:  <Task 'local_pca-0534ef78-aec3-4d5b-9ed0-0765ee2c319a' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:37,552 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-516666c1-b51d-4a90-a415-6052ac8302f3
+State:     executing
+Task:  <Task 'local_pca-516666c1-b51d-4a90-a415-6052ac8302f3' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:42,398 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-554cd71c-284b-45e5-86f2-d36a19585ed5
+State:     executing
+Task:  <Task 'local_pca-554cd71c-284b-45e5-86f2-d36a19585ed5' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:42,399 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-6f20a8f5-1e11-44a8-bde9-5f317c1350b2
+State:     executing
+Task:  <Task 'local_pca-6f20a8f5-1e11-44a8-bde9-5f317c1350b2' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:48,940 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-988c89a8-73da-47f4-90ac-142a158178f5
+State:     executing
+Task:  <Task 'local_pca-988c89a8-73da-47f4-90ac-142a158178f5' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:48,941 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-adc132e9-2c5c-43f8-9d27-9b47136bd539
+State:     executing
+Task:  <Task 'local_pca-adc132e9-2c5c-43f8-9d27-9b47136bd539' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:53,754 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-45535e6b-944f-4652-a4e7-fecd90a96e35
+State:     executing
+Task:  <Task 'local_pca-45535e6b-944f-4652-a4e7-fecd90a96e35' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:08:53,754 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-ea831589-5f26-424b-9ffc-84a8081a4f4a
+State:     executing
+Task:  <Task 'local_pca-ea831589-5f26-424b-9ffc-84a8081a4f4a' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:00,192 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-9c59cdc2-2e8d-4b0e-80c1-78ccad72384a
+State:     executing
+Task:  <Task 'local_pca-9c59cdc2-2e8d-4b0e-80c1-78ccad72384a' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:00,192 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-17a188e9-eb80-4869-844c-f9f221cb917a
+State:     executing
+Task:  <Task 'local_pca-17a188e9-eb80-4869-844c-f9f221cb917a' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:05,068 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-2a332b2b-ea7b-4374-aaf2-a25f4725dd52
+State:     executing
+Task:  <Task 'local_pca-2a332b2b-ea7b-4374-aaf2-a25f4725dd52' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:05,068 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-37464f4f-44c4-4ec5-975e-678385aa1dce
+State:     executing
+Task:  <Task 'local_pca-37464f4f-44c4-4ec5-975e-678385aa1dce' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:11,567 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-5ea9c001-ecee-417a-96d5-9fc902929771
+State:     executing
+Task:  <Task 'local_pca-5ea9c001-ecee-417a-96d5-9fc902929771' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:11,567 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-00ecbd9a-969c-431b-8ff1-6862d8ef9b5c
+State:     executing
+Task:  <Task 'local_pca-00ecbd9a-969c-431b-8ff1-6862d8ef9b5c' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:16,421 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-8722d6a2-72d7-43cd-a96b-ceb9053c7f8c
+State:     executing
+Task:  <Task 'local_pca-8722d6a2-72d7-43cd-a96b-ceb9053c7f8c' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:16,421 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-7d117580-66f1-4719-b26f-d40aa079f971
+State:     executing
+Task:  <Task 'local_pca-7d117580-66f1-4719-b26f-d40aa079f971' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:22,874 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-e3b71a90-e581-469e-861a-99f911b7999c
+State:     executing
+Task:  <Task 'local_pca-e3b71a90-e581-469e-861a-99f911b7999c' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:22,874 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-a7e1a294-c0cf-41f4-a403-ac15646a20ba
+State:     executing
+Task:  <Task 'local_pca-a7e1a294-c0cf-41f4-a403-ac15646a20ba' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:27,733 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-41c8d549-70bd-4a2f-8dfa-379e541b7d2e
+State:     executing
+Task:  <Task 'local_pca-41c8d549-70bd-4a2f-8dfa-379e541b7d2e' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:27,733 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-f3b529ee-a519-4e67-b403-569ba02e5a41
+State:     executing
+Task:  <Task 'local_pca-f3b529ee-a519-4e67-b403-569ba02e5a41' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:34,199 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-6e088765-0774-49c9-8ece-659681bc13a1
+State:     executing
+Task:  <Task 'local_pca-6e088765-0774-49c9-8ece-659681bc13a1' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:34,199 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-16871456-9cb5-4984-b049-c92eb97a6aba
+State:     executing
+Task:  <Task 'local_pca-16871456-9cb5-4984-b049-c92eb97a6aba' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:39,176 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-b642350c-0cd7-4813-89de-1aaa6f29a621
+State:     executing
+Task:  <Task 'local_pca-b642350c-0cd7-4813-89de-1aaa6f29a621' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:39,178 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-c4eb392a-5eea-41cd-adeb-e01f56a5be9b
+State:     executing
+Task:  <Task 'local_pca-c4eb392a-5eea-41cd-adeb-e01f56a5be9b' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:45,733 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-f7f83cfa-ff6e-4e67-ae5d-24077e451d2b
+State:     executing
+Task:  <Task 'local_pca-f7f83cfa-ff6e-4e67-ae5d-24077e451d2b' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+2026-12-08 13:09:45,735 - distributed.worker - ERROR - Compute Failed
+Key:       local_pca-4c69cc4b-7f4e-424c-84d2-840fc3bf646a
+State:     executing
+Task:  <Task 'local_pca-4c69cc4b-7f4e-424c-84d2-840fc3bf646a' local_pca(..., ...)>
+Exception: "LinAlgError('SVD did not converge')"
+Traceback: '  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-deisa-dask-0.7.1-42ta/lib/python3.13/site-packages/deisa/dask/mergeable_pca.py", line 221, in local_pca\n    _, singular_values, components = np.linalg.svd(X - mean, full_matrices=False)\n                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1862, in svd\n    u, s, vh = gufunc(a, signature=signature)\n               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/lus/work/CT5/gen2224/SHARED/gysela-mini-app-compression-MI250-v2/install/linux-zen3/py-numpy-2.3.5-iz2v/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 172, in _raise_linalgerror_svd_nonconvergence\n    raise LinAlgError("SVD did not converge")\n'
+
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-08T13:09:59.571] error: *** STEP 6200400.2 ON g1275 CANCELLED AT 2026-12-08T13:09:59 DUE to SIGNAL Killed ***
+srun: error: g1275: task 0: Killed
+srun: Terminating StepId=6200400.2
