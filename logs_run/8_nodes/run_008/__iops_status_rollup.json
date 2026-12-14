@@ -1,0 +1,61 @@
+{
+  "benchmark": "ISAV 2026",
+  "repetitions": 1,
+  "complete": true,
+  "executions": {
+    "exec_0001": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-14 16:35:09",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 92.97521901130676,
+            "time_simulation_init": 6.56842,
+            "time_bridge_init": 2.0558,
+            "time_full_simulation": 298.425,
+            "time_analytics": 299.57907009124756,
+            "time_to_first_data": 1.6878693103790283,
+            "time_analytics_after_first_data": 297.89120078086853,
+            "time_hyperblock": 707.2360963821411,
+            "time_checkpoint": 232.57142686843872,
+            "time_diagnostics": 736.0504786968231,
+            "time_pca": 13.38611626625061,
+            "time_total": 307.05
+          },
+          "submission_time": "2026-12-14 16:28:04",
+          "job_start": null
+        }
+      }
+    },
+    "exec_0002": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-14 16:36:09",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 108.72673916816711,
+            "time_simulation_init": 7.48827,
+            "time_bridge_init": 6.1473,
+            "time_full_simulation": 319.538,
+            "time_analytics": 330.8568739891052,
+            "time_to_first_data": 12.372864484786987,
+            "time_analytics_after_first_data": 318.48400950431824,
+            "time_hyperblock": 340.94999289512634,
+            "time_checkpoint": 164.53791880607605,
+            "time_diagnostics": 507.587664604187,
+            "time_pca": 12.127002477645874,
+            "time_total": 333.173
+          },
+          "submission_time": "2026-12-14 16:28:04",
+          "job_start": null
+        }
+      }
+    }
+  }
+}

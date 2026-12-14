@@ -1,0 +1,20 @@
+2026-12-14 16:28:38,474 - distributed.nanny.memory - WARNING - Ignoring provided memory limit 255GiB due to system memory limit of 250.44 GiB
+2026-12-14 16:28:38,476 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.3.47:41855'
+2026-12-14 16:28:40,634 - distributed.worker - INFO -       Start worker at:     tcp://10.80.3.47:46419
+2026-12-14 16:28:40,634 - distributed.worker - INFO -          Listening to:     tcp://10.80.3.47:46419
+2026-12-14 16:28:40,634 - distributed.worker - INFO -          dashboard at:           10.80.3.47:37649
+2026-12-14 16:28:40,634 - distributed.worker - INFO - Waiting to connect to:      tcp://10.80.3.47:8786
+2026-12-14 16:28:40,634 - distributed.worker - INFO - -------------------------------------------------
+2026-12-14 16:28:40,635 - distributed.worker - INFO -               Threads:                         42
+2026-12-14 16:28:40,635 - distributed.worker - INFO -                Memory:                 250.44 GiB
+2026-12-14 16:28:40,635 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-jg0fd7x_
+2026-12-14 16:28:40,635 - distributed.worker - INFO - -------------------------------------------------
+2026-12-14 16:28:40,853 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-14 16:28:40,853 - distributed.worker - INFO -         Registered to:      tcp://10.80.3.47:8786
+2026-12-14 16:28:40,853 - distributed.worker - INFO - -------------------------------------------------
+2026-12-14 16:28:40,854 - distributed.core - INFO - Starting established connection to tcp://10.80.3.47:8786
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-14T16:34:16.255] error: *** STEP 6253602.2 ON g1293 CANCELLED AT 2026-12-14T16:34:16 DUE to SIGNAL Killed ***
+srun: error: g1293: task 0: Killed
+srun: Terminating StepId=6253602.2
