@@ -1,0 +1,21 @@
+dataset,nodes,execution,metric,dask,ray
+32 nodes,50 iterations,,time_pycall,18.1408,15.6778
+32 nodes,50 iterations,,time_simulation_init,11.3488,12.3265
+32 nodes,50 iterations,,time_bridge_init,1.5434,6.5713
+32 nodes,50 iterations,,time_full_simulation,115.0840,112.9060
+32 nodes,50 iterations,,time_analytics,406.0130,468.3169
+32 nodes,50 iterations,,time_hyperblock,41.7647,15.3606
+32 nodes,50 iterations,,time_checkpoint,78.2115,43.9226
+32 nodes,50 iterations,,time_diagnostics,37.4754,149.0951
+32 nodes,50 iterations,,time_total,127.9760,131.8040
+
+ratio vs dask
+32 nodes,50 iterations,,time_pycall,1.000,0.864
+32 nodes,50 iterations,,time_simulation_init,1.000,1.086
+32 nodes,50 iterations,,time_bridge_init,1.000,4.258
+32 nodes,50 iterations,,time_full_simulation,1.000,0.981
+32 nodes,50 iterations,,time_analytics,1.000,1.153
+32 nodes,50 iterations,,time_hyperblock,1.000,0.368
+32 nodes,50 iterations,,time_checkpoint,1.000,0.562
+32 nodes,50 iterations,,time_diagnostics,1.000,3.978
+32 nodes,50 iterations,,time_total,1.000,1.030

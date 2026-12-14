@@ -1,0 +1,1955 @@
+==========================================
+      GYSELA DEISA BENCH MINI APP         
+==========================================
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000216][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000219][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000220][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000217][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000221][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000222][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000218][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000223][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000080][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000208][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000026][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000081][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000209][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000031][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000082][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000210][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000083][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000215][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000084][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000241][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000027][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000085][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000242][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000024][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000086][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000211][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000243][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000025][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000087][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000214][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000245][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000028][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000213][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000247][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000029][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000212][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000244][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000030][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000246][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000240][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000192][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000195][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000196][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000193][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000194][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000199][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000197][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000198][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000128][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000130][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000129][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000131][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000132][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000134][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000103][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000135][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000100][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000133][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000102][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000097][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000152][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000098][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000153][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000101][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000096][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000099][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000155][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000154][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000156][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000157][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000158][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000159][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000038][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000039][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000149][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000035][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000148][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000037][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000146][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000032][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000033][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000034][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000036][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000144][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000140][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000145][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000138][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000147][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000142][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000150][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000184][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000151][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000186][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000136][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000187][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000170][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000137][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000190][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000139][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000191][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000171][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000141][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000185][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000143][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000188][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000056][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000189][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000172][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000058][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000169][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000060][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000173][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000062][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000175][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000063][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000233][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000174][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000057][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000234][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000059][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000236][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000168][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000061][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000232][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000235][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000122][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000237][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000127][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000238][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000120][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000239][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000123][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000090][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000091][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000121][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000124][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000095][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000125][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000093][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000088][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000126][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000089][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000092][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000016][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000094][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000020][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000022][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000176][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000017][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000177][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000018][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000203][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000019][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000206][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000021][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000010][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000023][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000183][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000011][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000182][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000014][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000162][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000179][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000015][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000207][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000164][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000181][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000008][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000201][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000165][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000178][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000009][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000202][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000163][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000180][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000013][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000204][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000161][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000012][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000205][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000200][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000166][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000167][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000160][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000073][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000108][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000051][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000075][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000109][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000053][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000079][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000105][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000050][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000072][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000104][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000248][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000049][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000074][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000110][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000249][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000048][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000076][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000111][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000052][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000077][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000040][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000107][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000114][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000250][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000055][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000078][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000041][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000106][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000113][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000253][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000054][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000042][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000112][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000254][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000251][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000044][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000068][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000119][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000252][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000043][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000067][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000115][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000255][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000045][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000116][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000224][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000046][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000117][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000225][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000047][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000065][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000118][MPI] *** info: Plugin loaded successfully
+[13:00:55][Decl'HDF5] *** info: Plugin loaded successfully
+[13:00:55][MPI 000066][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000000][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000064][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000004][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000069][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000001][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000071][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000003][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000070][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000002][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000226][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000005][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000227][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000006][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000228][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000007][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000229][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000230][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000231][MPI] *** info: Plugin loaded successfully
+[13:00:55][MPI 000247][PDI] *** info: Initialization successful
+[13:00:55][MPI 000242][PDI] *** info: Initialization successful
+[13:00:55][MPI 000243][PDI] *** info: Initialization successful
+[13:00:55][MPI 000029][PDI] *** info: Initialization successful
+[13:00:55][MPI 000244][PDI] *** info: Initialization successful
+[13:00:55][MPI 000245][PDI] *** info: Initialization successful
+[13:00:55][MPI 000241][PDI] *** info: Initialization successful
+[13:00:55][MPI 000246][PDI] *** info: Initialization successful
+[13:00:55][MPI 000240][PDI] *** info: Initialization successful
+[13:00:55][MPI 000024][PDI] *** info: Initialization successful
+[13:00:55][MPI 000025][PDI] *** info: Initialization successful
+[13:00:55][MPI 000026][PDI] *** info: Initialization successful
+[13:00:55][MPI 000027][PDI] *** info: Initialization successful
+[13:00:55][MPI 000028][PDI] *** info: Initialization successful
+[13:00:55][MPI 000030][PDI] *** info: Initialization successful
+[13:00:55][MPI 000031][PDI] *** info: Initialization successful
+[13:00:55][MPI 000099][PDI] *** info: Initialization successful
+[13:00:55][MPI 000129][PDI] *** info: Initialization successful
+[13:00:55][MPI 000033][PDI] *** info: Initialization successful
+[13:00:55][MPI 000096][PDI] *** info: Initialization successful
+[13:00:55][MPI 000037][PDI] *** info: Initialization successful
+[13:00:55][MPI 000097][PDI] *** info: Initialization successful
+[13:00:55][MPI 000098][PDI] *** info: Initialization successful
+[13:00:55][MPI 000100][PDI] *** info: Initialization successful
+[13:00:55][MPI 000128][PDI] *** info: Initialization successful
+[13:00:55][MPI 000101][PDI] *** info: Initialization successful
+[13:00:55][MPI 000102][PDI] *** info: Initialization successful
+[13:00:55][MPI 000103][PDI] *** info: Initialization successful
+[13:00:55][MPI 000132][PDI] *** info: Initialization successful
+[13:00:55][MPI 000039][PDI] *** info: Initialization successful
+[13:00:55][MPI 000035][PDI] *** info: Initialization successful
+[13:00:55][MPI 000038][PDI] *** info: Initialization successful
+[13:00:55][MPI 000036][PDI] *** info: Initialization successful
+[13:00:55][MPI 000058][PDI] *** info: Initialization successful
+[13:00:55][MPI 000034][PDI] *** info: Initialization successful
+[13:00:55][MPI 000130][PDI] *** info: Initialization successful
+[13:00:55][MPI 000131][PDI] *** info: Initialization successful
+[13:00:55][MPI 000133][PDI] *** info: Initialization successful
+[13:00:55][MPI 000135][PDI] *** info: Initialization successful
+[13:00:55][MPI 000134][PDI] *** info: Initialization successful
+[13:00:55][MPI 000032][PDI] *** info: Initialization successful
+[13:00:55][MPI 000059][PDI] *** info: Initialization successful
+[13:00:55][MPI 000057][PDI] *** info: Initialization successful
+[13:00:55][MPI 000120][PDI] *** info: Initialization successful
+[13:00:55][MPI 000063][PDI] *** info: Initialization successful
+[13:00:55][MPI 000088][PDI] *** info: Initialization successful
+[13:00:55][MPI 000062][PDI] *** info: Initialization successful
+[13:00:55][MPI 000056][PDI] *** info: Initialization successful
+[13:00:55][MPI 000060][PDI] *** info: Initialization successful
+[13:00:55][MPI 000061][PDI] *** info: Initialization successful
+[13:00:55][MPI 000234][PDI] *** info: Initialization successful
+[13:00:55][MPI 000019][PDI] *** info: Initialization successful
+[13:00:55][MPI 000093][PDI] *** info: Initialization successful
+[13:00:55][MPI 000232][PDI] *** info: Initialization successful
+[13:00:55][MPI 000179][PDI] *** info: Initialization successful
+[13:00:55][MPI 000092][PDI] *** info: Initialization successful
+[13:00:55][MPI 000233][PDI] *** info: Initialization successful
+[13:00:55][MPI 000123][PDI] *** info: Initialization successful
+[13:00:55][MPI 000236][PDI] *** info: Initialization successful
+[13:00:55][MPI 000018][PDI] *** info: Initialization successful
+[13:00:55][MPI 000126][PDI] *** info: Initialization successful
+[13:00:55][MPI 000238][PDI] *** info: Initialization successful
+[13:00:55][MPI 000127][PDI] *** info: Initialization successful
+[13:00:55][MPI 000237][PDI] *** info: Initialization successful
+[13:00:55][MPI 000090][PDI] *** info: Initialization successful
+[13:00:55][MPI 000239][PDI] *** info: Initialization successful
+[13:00:55][MPI 000017][PDI] *** info: Initialization successful
+[13:00:55][MPI 000094][PDI] *** info: Initialization successful
+[13:00:55][MPI 000235][PDI] *** info: Initialization successful
+[13:00:55][MPI 000091][PDI] *** info: Initialization successful
+[13:00:55][MPI 000122][PDI] *** info: Initialization successful
+[13:00:55][MPI 000095][PDI] *** info: Initialization successful
+[13:00:55][MPI 000125][PDI] *** info: Initialization successful
+[13:00:55][MPI 000089][PDI] *** info: Initialization successful
+[13:00:55][MPI 000121][PDI] *** info: Initialization successful
+[13:00:55][MPI 000155][PDI] *** info: Initialization successful
+[13:00:55][MPI 000124][PDI] *** info: Initialization successful
+[13:00:55][MPI 000201][PDI] *** info: Initialization successful
+[13:00:55][MPI 000170][PDI] *** info: Initialization successful
+[13:00:55][MPI 000178][PDI] *** info: Initialization successful
+[13:00:55][MPI 000021][PDI] *** info: Initialization successful
+[13:00:55][MPI 000181][PDI] *** info: Initialization successful
+[13:00:55][MPI 000023][PDI] *** info: Initialization successful
+[13:00:55][MPI 000115][PDI] *** info: Initialization successful
+[13:00:55][MPI 000020][PDI] *** info: Initialization successful
+[13:00:55][MPI 000022][PDI] *** info: Initialization successful
+[13:00:55][MPI 000154][PDI] *** info: Initialization successful
+[13:00:55][MPI 000114][PDI] *** info: Initialization successful
+[13:00:55][MPI 000183][PDI] *** info: Initialization successful
+[13:00:55][MPI 000153][PDI] *** info: Initialization successful
+[13:00:55][MPI 000016][PDI] *** info: Initialization successful
+[13:00:55][MPI 000067][PDI] *** info: Initialization successful
+[13:00:55][MPI 000180][PDI] *** info: Initialization successful
+[13:00:55][MPI 000177][PDI] *** info: Initialization successful
+[13:00:55][MPI 000171][PDI] *** info: Initialization successful
+[13:00:55][MPI 000182][PDI] *** info: Initialization successful
+[13:00:55][MPI 000172][PDI] *** info: Initialization successful
+[13:00:55][MPI 000176][PDI] *** info: Initialization successful
+[13:00:55][MPI 000173][PDI] *** info: Initialization successful
+[13:00:55][MPI 000156][PDI] *** info: Initialization successful
+[13:00:55][MPI 000174][PDI] *** info: Initialization successful
+[13:00:55][MPI 000203][PDI] *** info: Initialization successful
+[13:00:55][MPI 000157][PDI] *** info: Initialization successful
+[13:00:55][MPI 000202][PDI] *** info: Initialization successful
+[13:00:55][MPI 000175][PDI] *** info: Initialization successful
+[13:00:55][MPI 000113][PDI] *** info: Initialization successful
+[13:00:55][MPI 000204][PDI] *** info: Initialization successful
+[13:00:55][MPI 000168][PDI] *** info: Initialization successful
+[13:00:55][MPI 000158][PDI] *** info: Initialization successful
+[13:00:55][MPI 000116][PDI] *** info: Initialization successful
+[13:00:55][MPI 000207][PDI] *** info: Initialization successful
+[13:00:55][MPI 000169][PDI] *** info: Initialization successful
+[13:00:55][MPI 000159][PDI] *** info: Initialization successful
+[13:00:55][MPI 000117][PDI] *** info: Initialization successful
+[13:00:55][MPI 000205][PDI] *** info: Initialization successful
+[13:00:55][MPI 000118][PDI] *** info: Initialization successful
+[13:00:55][MPI 000206][PDI] *** info: Initialization successful
+[13:00:55][MPI 000119][PDI] *** info: Initialization successful
+[13:00:55][MPI 000112][PDI] *** info: Initialization successful
+[13:00:55][MPI 000152][PDI] *** info: Initialization successful
+[13:00:55][MPI 000200][PDI] *** info: Initialization successful
+[13:00:55][MPI 000064][PDI] *** info: Initialization successful
+[13:00:55][MPI 000065][PDI] *** info: Initialization successful
+[13:00:55][MPI 000066][PDI] *** info: Initialization successful
+[13:00:55][MPI 000110][PDI] *** info: Initialization successful
+[13:00:55][MPI 000068][PDI] *** info: Initialization successful
+[13:00:55][MPI 000069][PDI] *** info: Initialization successful
+[13:00:55][MPI 000070][PDI] *** info: Initialization successful
+[13:00:55][MPI 000040][PDI] *** info: Initialization successful
+[13:00:55][MPI 000071][PDI] *** info: Initialization successful
+[13:00:55][MPI 000105][PDI] *** info: Initialization successful
+[13:00:55][MPI 000109][PDI] *** info: Initialization successful
+[13:00:55][MPI 000041][PDI] *** info: Initialization successful
+[13:00:55][MPI 000047][PDI] *** info: Initialization successful
+[13:00:55][MPI 000075][PDI] *** info: Initialization successful
+[13:00:55][MPI 000044][PDI] *** info: Initialization successful
+[13:00:55][MPI 000076][PDI] *** info: Initialization successful
+[13:00:55][MPI 000043][PDI] *** info: Initialization successful
+[13:00:55][MPI 000046][PDI] *** info: Initialization successful
+[13:00:55][MPI 000042][PDI] *** info: Initialization successful
+[13:00:55][MPI 000045][PDI] *** info: Initialization successful
+[13:00:55][MPI 000107][PDI] *** info: Initialization successful
+[13:00:55][MPI 000106][PDI] *** info: Initialization successful
+[13:00:55][MPI 000108][PDI] *** info: Initialization successful
+[13:00:55][MPI 000111][PDI] *** info: Initialization successful
+[13:00:55][MPI 000077][PDI] *** info: Initialization successful
+[13:00:55][MPI 000104][PDI] *** info: Initialization successful
+[13:00:55][MPI 000078][PDI] *** info: Initialization successful
+[13:00:55][MPI 000073][PDI] *** info: Initialization successful
+[13:00:55][MPI 000079][PDI] *** info: Initialization successful
+[13:00:55][MPI 000072][PDI] *** info: Initialization successful
+[13:00:55][MPI 000074][PDI] *** info: Initialization successful
+[13:00:55][MPI 000250][PDI] *** info: Initialization successful
+[13:00:55][MPI 000251][PDI] *** info: Initialization successful
+[13:00:55][MPI 000249][PDI] *** info: Initialization successful
+[13:00:55][MPI 000254][PDI] *** info: Initialization successful
+[13:00:55][MPI 000252][PDI] *** info: Initialization successful
+[13:00:55][MPI 000253][PDI] *** info: Initialization successful
+[13:00:55][MPI 000248][PDI] *** info: Initialization successful
+[13:00:55][MPI 000255][PDI] *** info: Initialization successful
+[13:00:55][MPI 000007][PDI] *** info: Initialization successful
+[13:00:55][MPI 000004][PDI] *** info: Initialization successful
+[13:00:55][MPI 000000][PDI] *** info: Initialization successful
+[13:00:55][MPI 000006][PDI] *** info: Initialization successful
+[13:00:55][MPI 000001][PDI] *** info: Initialization successful
+[13:00:55][MPI 000003][PDI] *** info: Initialization successful
+[13:00:55][MPI 000005][PDI] *** info: Initialization successful
+[13:00:55][MPI 000002][PDI] *** info: Initialization successful
+[13:00:55][MPI 000220][PDI] *** info: Initialization successful
+[13:00:55][MPI 000218][PDI] *** info: Initialization successful
+[13:00:55][MPI 000219][PDI] *** info: Initialization successful
+[13:00:55][MPI 000221][PDI] *** info: Initialization successful
+[13:00:55][MPI 000217][PDI] *** info: Initialization successful
+[13:00:55][MPI 000222][PDI] *** info: Initialization successful
+[13:00:55][MPI 000223][PDI] *** info: Initialization successful
+[13:00:55][MPI 000216][PDI] *** info: Initialization successful
+[13:00:55][MPI 000212][PDI] *** info: Initialization successful
+[13:00:55][MPI 000213][PDI] *** info: Initialization successful
+[13:00:55][MPI 000215][PDI] *** info: Initialization successful
+[13:00:55][MPI 000209][PDI] *** info: Initialization successful
+[13:00:55][MPI 000211][PDI] *** info: Initialization successful
+[13:00:55][MPI 000214][PDI] *** info: Initialization successful
+[13:00:55][MPI 000210][PDI] *** info: Initialization successful
+[13:00:55][MPI 000208][PDI] *** info: Initialization successful
+[13:00:55][MPI 000087][PDI] *** info: Initialization successful
+[13:00:55][MPI 000199][PDI] *** info: Initialization successful
+[13:00:55][MPI 000194][PDI] *** info: Initialization successful
+[13:00:55][MPI 000195][PDI] *** info: Initialization successful
+[13:00:55][MPI 000197][PDI] *** info: Initialization successful
+[13:00:55][MPI 000196][PDI] *** info: Initialization successful
+[13:00:55][MPI 000192][PDI] *** info: Initialization successful
+[13:00:55][MPI 000193][PDI] *** info: Initialization successful
+[13:00:55][MPI 000082][PDI] *** info: Initialization successful
+[13:00:55][MPI 000198][PDI] *** info: Initialization successful
+[13:00:55][MPI 000084][PDI] *** info: Initialization successful
+[13:00:55][MPI 000083][PDI] *** info: Initialization successful
+[13:00:55][MPI 000163][PDI] *** info: Initialization successful
+[13:00:55][MPI 000085][PDI] *** info: Initialization successful
+[13:00:55][MPI 000081][PDI] *** info: Initialization successful
+[13:00:55][MPI 000165][PDI] *** info: Initialization successful
+[13:00:55][MPI 000086][PDI] *** info: Initialization successful
+[13:00:55][MPI 000164][PDI] *** info: Initialization successful
+[13:00:55][MPI 000080][PDI] *** info: Initialization successful
+[13:00:55][MPI 000167][PDI] *** info: Initialization successful
+[13:00:55][MPI 000166][PDI] *** info: Initialization successful
+[13:00:55][MPI 000162][PDI] *** info: Initialization successful
+[13:00:55][MPI 000161][PDI] *** info: Initialization successful
+[13:00:55][MPI 000160][PDI] *** info: Initialization successful
+[13:00:55][MPI 000139][PDI] *** info: Initialization successful
+[13:00:55][MPI 000137][PDI] *** info: Initialization successful
+[13:00:55][MPI 000141][PDI] *** info: Initialization successful
+[13:00:55][MPI 000143][PDI] *** info: Initialization successful
+[13:00:55][MPI 000140][PDI] *** info: Initialization successful
+[13:00:55][MPI 000142][PDI] *** info: Initialization successful
+[13:00:55][MPI 000136][PDI] *** info: Initialization successful
+[13:00:55][MPI 000138][PDI] *** info: Initialization successful
+[13:00:55][MPI 000227][PDI] *** info: Initialization successful
+[13:00:55][MPI 000189][PDI] *** info: Initialization successful
+[13:00:55][MPI 000187][PDI] *** info: Initialization successful
+[13:00:55][MPI 000191][PDI] *** info: Initialization successful
+[13:00:55][MPI 000186][PDI] *** info: Initialization successful
+[13:00:55][MPI 000229][PDI] *** info: Initialization successful
+[13:00:55][MPI 000185][PDI] *** info: Initialization successful
+[13:00:55][MPI 000188][PDI] *** info: Initialization successful
+[13:00:55][MPI 000228][PDI] *** info: Initialization successful
+[13:00:55][MPI 000230][PDI] *** info: Initialization successful
+[13:00:55][MPI 000231][PDI] *** info: Initialization successful
+[13:00:55][MPI 000225][PDI] *** info: Initialization successful
+[13:00:55][MPI 000226][PDI] *** info: Initialization successful
+[13:00:55][MPI 000184][PDI] *** info: Initialization successful
+[13:00:55][MPI 000224][PDI] *** info: Initialization successful
+[13:00:55][MPI 000190][PDI] *** info: Initialization successful
+[13:00:55][MPI 000013][PDI] *** info: Initialization successful
+[13:00:55][MPI 000147][PDI] *** info: Initialization successful
+[13:00:55][MPI 000015][PDI] *** info: Initialization successful
+[13:00:55][MPI 000009][PDI] *** info: Initialization successful
+[13:00:55][MPI 000149][PDI] *** info: Initialization successful
+[13:00:55][MPI 000011][PDI] *** info: Initialization successful
+[13:00:55][MPI 000148][PDI] *** info: Initialization successful
+[13:00:55][MPI 000010][PDI] *** info: Initialization successful
+[13:00:55][MPI 000008][PDI] *** info: Initialization successful
+[13:00:55][MPI 000012][PDI] *** info: Initialization successful
+[13:00:55][MPI 000049][PDI] *** info: Initialization successful
+[13:00:55][MPI 000014][PDI] *** info: Initialization successful
+[13:00:55][MPI 000145][PDI] *** info: Initialization successful
+[13:00:55][MPI 000151][PDI] *** info: Initialization successful
+[13:00:55][MPI 000146][PDI] *** info: Initialization successful
+[13:00:55][MPI 000150][PDI] *** info: Initialization successful
+[13:00:55][MPI 000144][PDI] *** info: Initialization successful
+[13:00:55][MPI 000052][PDI] *** info: Initialization successful
+[13:00:55][MPI 000053][PDI] *** info: Initialization successful
+[13:00:55][MPI 000051][PDI] *** info: Initialization successful
+[13:00:55][MPI 000054][PDI] *** info: Initialization successful
+[13:00:55][MPI 000055][PDI] *** info: Initialization successful
+[13:00:55][MPI 000050][PDI] *** info: Initialization successful
+[13:00:55][MPI 000048][PDI] *** info: Initialization successful
+Input fdistribu file name: none
+case: landau_damping
+------ iteration 0 - 3.43450927734375 ------
+[gantt] timestep=0 time=1797249674.256147
+--------------------------timestep: 0 -----
+------ iteration 1 - 9.39811897277832 ------
+[gantt] timestep=1 time=1797249680.219763
+------ iteration 2 - 11.951374292373657 ------
+[gantt] timestep=2 time=1797249682.773011
+------ iteration 3 - 15.573425769805908 ------
+[gantt] timestep=3 time=1797249686.395062
+------ iteration 4 - 17.625805854797363 ------
+[gantt] timestep=4 time=1797249688.447440
+------ iteration 5 - 20.543013334274292 ------
+[gantt] timestep=5 time=1797249691.364655
+------ iteration 6 - 22.559020280838013 ------
+[gantt] timestep=6 time=1797249693.380661
+------ iteration 7 - 27.593430280685425 ------
+[gantt] timestep=7 time=1797249698.415085
+------ iteration 8 - 29.698853492736816 ------
+[gantt] timestep=8 time=1797249700.520494
+------ iteration 9 - 31.937578439712524 ------
+[gantt] timestep=9 time=1797249702.759222
+------ iteration 10 - 33.93684458732605 ------
+[gantt] timestep=10 time=1797249704.758479
+--------------------------timestep: 10 -----
+------ iteration 11 - 38.81360626220703 ------
+[gantt] timestep=11 time=1797249709.635247
+------ iteration 12 - 40.86570453643799 ------
+[gantt] timestep=12 time=1797249711.687357
+------ iteration 13 - 43.85739302635193 ------
+[gantt] timestep=13 time=1797249714.679058
+------ iteration 14 - 45.873069524765015 ------
+[gantt] timestep=14 time=1797249716.694704
+------ iteration 15 - 48.94613337516785 ------
+[gantt] timestep=15 time=1797249719.767766
+------ iteration 16 - 50.95769262313843 ------
+[gantt] timestep=16 time=1797249721.779351
+------ iteration 17 - 53.66974377632141 ------
+[gantt] timestep=17 time=1797249724.491386
+------ iteration 18 - 55.68826389312744 ------
+[gantt] timestep=18 time=1797249726.509897
+------ iteration 19 - 57.93718981742859 ------
+[gantt] timestep=19 time=1797249728.758823
+------ iteration 20 - 59.90469741821289 ------
+[gantt] timestep=20 time=1797249730.726329
+--------------------------timestep: 20 -----
+------ iteration 21 - 62.082470655441284 ------
+[gantt] timestep=21 time=1797249732.904116
+------ iteration 22 - 64.07853412628174 ------
+[gantt] timestep=22 time=1797249734.900170
+------ iteration 23 - 66.85468649864197 ------
+[gantt] timestep=23 time=1797249737.676329
+------ iteration 24 - 68.93408274650574 ------
+[gantt] timestep=24 time=1797249739.755718
+------ iteration 25 - 71.63959407806396 ------
+[gantt] timestep=25 time=1797249742.461227
+------ iteration 26 - 73.60035467147827 ------
+[gantt] timestep=26 time=1797249744.421992
+------ iteration 27 - 77.00448656082153 ------
+[gantt] timestep=27 time=1797249747.826120
+------ iteration 28 - 78.88026404380798 ------
+[gantt] timestep=28 time=1797249749.701913
+------ iteration 29 - 82.46330523490906 ------
+[gantt] timestep=29 time=1797249753.284941
+------ iteration 30 - 84.24727487564087 ------
+[gantt] timestep=30 time=1797249755.068909
+--------------------------timestep: 30 -----
+------ iteration 31 - 89.16243076324463 ------
+[gantt] timestep=31 time=1797249759.984075
+------ iteration 32 - 91.17695355415344 ------
+[gantt] timestep=32 time=1797249761.998586
+------ iteration 33 - 93.91623330116272 ------
+[gantt] timestep=33 time=1797249764.737868
+------ iteration 34 - 96.61671376228333 ------
+[gantt] timestep=34 time=1797249767.438361
+------ iteration 35 - 99.60342979431152 ------
+[gantt] timestep=35 time=1797249770.425060
+------ iteration 36 - 101.63111758232117 ------
+[gantt] timestep=36 time=1797249772.452751
+------ iteration 37 - 104.44720387458801 ------
+[gantt] timestep=37 time=1797249775.268847
+------ iteration 38 - 106.42328548431396 ------
+[gantt] timestep=38 time=1797249777.244919
+------ iteration 39 - 110.41985321044922 ------
+[gantt] timestep=39 time=1797249781.241511
+------ iteration 40 - 112.33852481842041 ------
+[gantt] timestep=40 time=1797249783.160166
+--------------------------timestep: 40 -----
+------ iteration 41 - 115.64947724342346 ------
+[gantt] timestep=41 time=1797249786.471109
+------ iteration 42 - 117.54697346687317 ------
+[gantt] timestep=42 time=1797249788.368623
+------ iteration 43 - 120.71513104438782 ------
+[gantt] timestep=43 time=1797249791.536762
+------ iteration 44 - 122.71680998802185 ------
+[gantt] timestep=44 time=1797249793.538443
+------ iteration 45 - 125.66028332710266 ------
+[gantt] timestep=45 time=1797249796.481920
+------ iteration 46 - 127.61740708351135 ------
+[gantt] timestep=46 time=1797249798.439040
+------ iteration 47 - 130.51342344284058 ------
+[gantt] timestep=47 time=1797249801.335065
+------ iteration 48 - 132.53840112686157 ------
+[gantt] timestep=48 time=1797249803.360032
+------ iteration 49 - 134.81488943099976 ------
+[gantt] timestep=49 time=1797249805.636523
+------ iteration 50 - 136.7520534992218 ------
+[gantt] timestep=50 time=1797249807.573687
+--------------------------timestep: 50 -----
+------ iteration 51 - 138.96745777130127 ------
+[gantt] timestep=51 time=1797249809.789092
+------ iteration 52 - 140.82663321495056 ------
+[gantt] timestep=52 time=1797249811.648268
+------ iteration 53 - 144.0644884109497 ------
+[gantt] timestep=53 time=1797249814.886122
+------ iteration 54 - 146.01693606376648 ------
+[gantt] timestep=54 time=1797249816.838572
+------ iteration 55 - 150.6803641319275 ------
+[gantt] timestep=55 time=1797249821.501997
+------ iteration 56 - 152.50490808486938 ------
+[gantt] timestep=56 time=1797249823.326539
+------ iteration 57 - 157.1176724433899 ------
+[gantt] timestep=57 time=1797249827.939306
+------ iteration 58 - 159.0198085308075 ------
+[gantt] timestep=58 time=1797249829.841443
+------ iteration 59 - 161.6325147151947 ------
+[gantt] timestep=59 time=1797249832.454152
+------ iteration 60 - 163.60095500946045 ------
+[gantt] timestep=60 time=1797249834.422601
+--------------------------timestep: 60 -----
+------ iteration 61 - 167.69520044326782 ------
+[gantt] timestep=61 time=1797249838.516860
+------ iteration 62 - 169.61057233810425 ------
+[gantt] timestep=62 time=1797249840.432206
+------ iteration 63 - 172.93877935409546 ------
+[gantt] timestep=63 time=1797249843.760412
+------ iteration 64 - 174.93711829185486 ------
+[gantt] timestep=64 time=1797249845.758764
+------ iteration 65 - 177.47777152061462 ------
+[gantt] timestep=65 time=1797249848.299440
+------ iteration 66 - 179.5715868473053 ------
+[gantt] timestep=66 time=1797249850.393218
+------ iteration 67 - 182.36083674430847 ------
+[gantt] timestep=67 time=1797249853.182469
+------ iteration 68 - 186.05132842063904 ------
+[gantt] timestep=68 time=1797249856.872969
+------ iteration 69 - 188.74791884422302 ------
+[gantt] timestep=69 time=1797249859.569552
+------ iteration 70 - 190.72352695465088 ------
+[gantt] timestep=70 time=1797249861.545170
+--------------------------timestep: 70 -----
+------ iteration 71 - 195.00728249549866 ------
+[gantt] timestep=71 time=1797249865.828914
+------ iteration 72 - 196.87677097320557 ------
+[gantt] timestep=72 time=1797249867.698411
+------ iteration 73 - 203.82632756233215 ------
+[gantt] timestep=73 time=1797249874.647972
+------ iteration 74 - 205.9335162639618 ------
+[gantt] timestep=74 time=1797249876.755148
+------ iteration 75 - 208.29578185081482 ------
+[gantt] timestep=75 time=1797249879.117419
+------ iteration 76 - 210.26352262496948 ------
+[gantt] timestep=76 time=1797249881.085157
+------ iteration 77 - 213.2525827884674 ------
+[gantt] timestep=77 time=1797249884.074215
+------ iteration 78 - 216.91651225090027 ------
+[gantt] timestep=78 time=1797249887.738143
+------ iteration 79 - 219.22564268112183 ------
+[gantt] timestep=79 time=1797249890.047278
+------ iteration 80 - 221.08367538452148 ------
+[gantt] timestep=80 time=1797249891.905309
+--------------------------timestep: 80 -----
+------ iteration 81 - 225.7735300064087 ------
+[gantt] timestep=81 time=1797249896.595164
+------ iteration 82 - 227.69193840026855 ------
+[gantt] timestep=82 time=1797249898.513581
+------ iteration 83 - 230.3157844543457 ------
+[gantt] timestep=83 time=1797249901.137454
+------ iteration 84 - 232.28786945343018 ------
+[gantt] timestep=84 time=1797249903.109504
+------ iteration 85 - 237.0666241645813 ------
+[gantt] timestep=85 time=1797249907.888257
+------ iteration 86 - 239.3114333152771 ------
+[gantt] timestep=86 time=1797249910.133072
+------ iteration 87 - 244.03107953071594 ------
+[gantt] timestep=87 time=1797249914.852713
+------ iteration 88 - 248.85576462745667 ------
+[gantt] timestep=88 time=1797249919.677398
+------ iteration 89 - 252.45648217201233 ------
+[gantt] timestep=89 time=1797249923.278117
+------ iteration 90 - 254.28115844726562 ------
+[gantt] timestep=90 time=1797249925.102796
+--------------------------timestep: 90 -----
+------ iteration 91 - 258.28267431259155 ------
+[gantt] timestep=91 time=1797249929.104309
+------ iteration 92 - 260.19027066230774 ------
+[gantt] timestep=92 time=1797249931.011936
+------ iteration 93 - 266.5807979106903 ------
+[gantt] timestep=93 time=1797249937.402432
+------ iteration 94 - 268.5466344356537 ------
+[gantt] timestep=94 time=1797249939.368269
+------ iteration 95 - 271.10860323905945 ------
+[gantt] timestep=95 time=1797249941.930240
+------ iteration 96 - 273.0847690105438 ------
+[gantt] timestep=96 time=1797249943.906400
+------ iteration 97 - 277.53668093681335 ------
+[gantt] timestep=97 time=1797249948.358318
+------ iteration 98 - 279.3594584465027 ------
+[gantt] timestep=98 time=1797249950.181090
+------ iteration 99 - 281.6376271247864 ------
+[gantt] timestep=99 time=1797249952.459260
+[gantt] timestep=100 time=1797249954.658776
+[gantt] end time=1797249955.686979
+Time pycall: 71.01075387001038
+The analytics have not finished after 300 s: exiting without them
+Time waiting for analytics: 300.6595423221588
+[13:10:56][MPI 000146][PDI] *** info: Finalization
+[13:10:56][MPI 000127][PDI] *** info: Finalization
+[13:10:56][MPI 000148][PDI] *** info: Finalization
+[13:10:56][MPI 000125][PDI] *** info: Finalization
+[13:10:56][MPI 000150][PDI] *** info: Finalization
+[13:10:56][MPI 000123][PDI] *** info: Finalization
+[13:10:56][MPI 000145][PDI] *** info: Finalization
+[13:10:56][MPI 000122][PDI] *** info: Finalization
+[13:10:56][MPI 000147][PDI] *** info: Finalization
+[13:10:56][MPI 000120][PDI] *** info: Finalization
+[13:10:56][MPI 000151][PDI] *** info: Finalization
+[13:10:56][MPI 000121][PDI] *** info: Finalization
+[13:10:56][MPI 000149][PDI] *** info: Finalization
+[13:10:56][MPI 000126][PDI] *** info: Finalization
+[13:10:56][MPI 000144][PDI] *** info: Finalization
+[13:10:56][MPI 000124][PDI] *** info: Finalization
+[13:10:56][MPI 000106][PDI] *** info: Finalization
+[13:10:56][MPI 000107][PDI] *** info: Finalization
+[13:10:56][MPI 000108][PDI] *** info: Finalization
+[13:10:56][MPI 000105][PDI] *** info: Finalization
+[13:10:56][MPI 000109][PDI] *** info: Finalization
+[13:10:56][MPI 000110][PDI] *** info: Finalization
+[13:10:56][MPI 000111][PDI] *** info: Finalization
+[13:10:56][MPI 000104][PDI] *** info: Finalization
+[13:10:56][MPI 000097][PDI] *** info: Finalization
+[13:10:56][MPI 000102][PDI] *** info: Finalization
+[13:10:56][MPI 000096][PDI] *** info: Finalization
+[13:10:56][MPI 000098][PDI] *** info: Finalization
+[13:10:56][MPI 000100][PDI] *** info: Finalization
+[13:10:56][MPI 000103][PDI] *** info: Finalization
+[13:10:56][MPI 000099][PDI] *** info: Finalization
+[13:10:56][MPI 000101][PDI] *** info: Finalization
+[13:10:56][MPI 000153][PDI] *** info: Finalization
+[13:10:56][MPI 000154][PDI] *** info: Finalization
+[13:10:56][MPI 000158][PDI] *** info: Finalization
+[13:10:56][MPI 000152][PDI] *** info: Finalization
+[13:10:56][MPI 000157][PDI] *** info: Finalization
+[13:10:56][MPI 000159][PDI] *** info: Finalization
+[13:10:56][MPI 000155][PDI] *** info: Finalization
+[13:10:56][MPI 000156][PDI] *** info: Finalization
+[13:10:56][MPI 000136][PDI] *** info: Finalization
+[13:10:56][MPI 000140][PDI] *** info: Finalization
+[13:10:56][MPI 000137][PDI] *** info: Finalization
+[13:10:56][MPI 000142][PDI] *** info: Finalization
+[13:10:56][MPI 000138][PDI] *** info: Finalization
+[13:10:56][MPI 000139][PDI] *** info: Finalization
+[13:10:56][MPI 000143][PDI] *** info: Finalization
+[13:10:56][MPI 000141][PDI] *** info: Finalization
+[13:10:56][MPI 000215][PDI] *** info: Finalization
+[13:10:56][MPI 000209][PDI] *** info: Finalization
+[13:10:56][MPI 000213][PDI] *** info: Finalization
+[13:10:56][MPI 000208][PDI] *** info: Finalization
+[13:10:56][MPI 000214][PDI] *** info: Finalization
+[13:10:56][MPI 000212][PDI] *** info: Finalization
+[13:10:56][MPI 000211][PDI] *** info: Finalization
+[13:10:56][MPI 000210][PDI] *** info: Finalization
+[13:10:56][MPI 000116][PDI] *** info: Finalization
+[13:10:56][MPI 000119][PDI] *** info: Finalization
+[13:10:56][MPI 000113][PDI] *** info: Finalization
+[13:10:56][MPI 000114][PDI] *** info: Finalization
+[13:10:56][MPI 000115][PDI] *** info: Finalization
+[13:10:56][MPI 000117][PDI] *** info: Finalization
+[13:10:56][MPI 000112][PDI] *** info: Finalization
+[13:10:56][MPI 000118][PDI] *** info: Finalization
+[13:10:56][MPI 000241][PDI] *** info: Finalization
+[13:10:56][MPI 000243][PDI] *** info: Finalization
+[13:10:56][MPI 000245][PDI] *** info: Finalization
+[13:10:56][MPI 000246][PDI] *** info: Finalization
+[13:10:56][MPI 000247][PDI] *** info: Finalization
+[13:10:56][MPI 000244][PDI] *** info: Finalization
+[13:10:56][MPI 000240][PDI] *** info: Finalization
+[13:10:56][MPI 000242][PDI] *** info: Finalization
+[13:10:56][MPI 000233][PDI] *** info: Finalization
+[13:10:56][MPI 000236][PDI] *** info: Finalization
+[13:10:56][MPI 000237][PDI] *** info: Finalization
+[13:10:56][MPI 000239][PDI] *** info: Finalization
+[13:10:56][MPI 000232][PDI] *** info: Finalization
+[13:10:56][MPI 000235][PDI] *** info: Finalization
+[13:10:56][MPI 000234][PDI] *** info: Finalization
+[13:10:56][MPI 000238][PDI] *** info: Finalization
+[13:10:56][MPI 000205][PDI] *** info: Finalization
+[13:10:56][MPI 000203][PDI] *** info: Finalization
+[13:10:56][MPI 000204][PDI] *** info: Finalization
+[13:10:56][MPI 000206][PDI] *** info: Finalization
+[13:10:56][MPI 000200][PDI] *** info: Finalization
+[13:10:56][MPI 000207][PDI] *** info: Finalization
+[13:10:56][MPI 000201][PDI] *** info: Finalization
+[13:10:56][MPI 000202][PDI] *** info: Finalization
+[13:10:56][MPI 000004][PDI] *** info: Finalization
+[13:10:56][MPI 000002][PDI] *** info: Finalization
+[13:10:56][MPI 000005][PDI] *** info: Finalization
+[13:10:56][MPI 000007][PDI] *** info: Finalization
+[13:10:56][MPI 000001][PDI] *** info: Finalization
+[13:10:56][MPI 000006][PDI] *** info: Finalization
+Time Simulation initialisation: 12.6349s
+Time Bridge initialisation: 6.61847s
+Time full simulation: 284.865s
+Time total: 304.118s
+[13:10:56][MPI 000003][PDI] *** info: Finalization
+[13:10:56][MPI 000000][PDI] *** info: Finalization
+[13:10:56][MPI 000193][PDI] *** info: Finalization
+[13:10:56][MPI 000199][PDI] *** info: Finalization
+[13:10:56][MPI 000192][PDI] *** info: Finalization
+[13:10:56][MPI 000194][PDI] *** info: Finalization
+[13:10:56][MPI 000197][PDI] *** info: Finalization
+[13:10:56][MPI 000195][PDI] *** info: Finalization
+[13:10:56][MPI 000196][PDI] *** info: Finalization
+[13:10:56][MPI 000198][PDI] *** info: Finalization
+[13:10:56][MPI 000168][PDI] *** info: Finalization
+[13:10:56][MPI 000170][PDI] *** info: Finalization
+[13:10:56][MPI 000171][PDI] *** info: Finalization
+[13:10:56][MPI 000173][PDI] *** info: Finalization
+[13:10:56][MPI 000175][PDI] *** info: Finalization
+[13:10:56][MPI 000172][PDI] *** info: Finalization
+[13:10:56][MPI 000174][PDI] *** info: Finalization
+[13:10:56][MPI 000169][PDI] *** info: Finalization
+[13:10:56][MPI 000185][PDI] *** info: Finalization
+[13:10:56][MPI 000187][PDI] *** info: Finalization
+[13:10:56][MPI 000188][PDI] *** info: Finalization
+[13:10:56][MPI 000189][PDI] *** info: Finalization
+[13:10:56][MPI 000190][PDI] *** info: Finalization
+[13:10:56][MPI 000184][PDI] *** info: Finalization
+[13:10:56][MPI 000186][PDI] *** info: Finalization
+[13:10:56][MPI 000191][PDI] *** info: Finalization
+[13:10:56][MPI 000160][PDI] *** info: Finalization
+[13:10:56][MPI 000166][PDI] *** info: Finalization
+[13:10:56][MPI 000167][PDI] *** info: Finalization
+[13:10:56][MPI 000161][PDI] *** info: Finalization
+[13:10:56][MPI 000162][PDI] *** info: Finalization
+[13:10:56][MPI 000163][PDI] *** info: Finalization
+[13:10:56][MPI 000165][PDI] *** info: Finalization
+[13:10:56][MPI 000164][PDI] *** info: Finalization
+[13:10:56][MPI 000065][PDI] *** info: Finalization
+[13:10:56][MPI 000066][PDI] *** info: Finalization
+[13:10:56][MPI 000068][PDI] *** info: Finalization
+[13:10:56][MPI 000069][PDI] *** info: Finalization
+[13:10:56][MPI 000071][PDI] *** info: Finalization
+[13:10:56][MPI 000064][PDI] *** info: Finalization
+[13:10:56][MPI 000067][PDI] *** info: Finalization
+[13:10:56][MPI 000070][PDI] *** info: Finalization
+[13:10:56][MPI 000009][PDI] *** info: Finalization
+[13:10:56][MPI 000010][PDI] *** info: Finalization
+[13:10:56][MPI 000177][PDI] *** info: Finalization
+[13:10:56][MPI 000015][PDI] *** info: Finalization
+[13:10:56][MPI 000178][PDI] *** info: Finalization
+[13:10:56][MPI 000008][PDI] *** info: Finalization
+[13:10:56][MPI 000179][PDI] *** info: Finalization
+[13:10:56][MPI 000012][PDI] *** info: Finalization
+[13:10:56][MPI 000176][PDI] *** info: Finalization
+[13:10:56][MPI 000011][PDI] *** info: Finalization
+[13:10:56][MPI 000224][PDI] *** info: Finalization
+[13:10:56][MPI 000180][PDI] *** info: Finalization
+[13:10:56][MPI 000014][PDI] *** info: Finalization
+[13:10:56][MPI 000227][PDI] *** info: Finalization
+[13:10:56][MPI 000181][PDI] *** info: Finalization
+[13:10:56][MPI 000013][PDI] *** info: Finalization
+[13:10:56][MPI 000229][PDI] *** info: Finalization
+[13:10:56][MPI 000182][PDI] *** info: Finalization
+[13:10:56][MPI 000225][PDI] *** info: Finalization
+[13:10:56][MPI 000057][PDI] *** info: Finalization
+[13:10:56][MPI 000183][PDI] *** info: Finalization
+[13:10:56][MPI 000226][PDI] *** info: Finalization
+[13:10:56][MPI 000058][PDI] *** info: Finalization
+[13:10:56][MPI 000228][PDI] *** info: Finalization
+[13:10:56][MPI 000059][PDI] *** info: Finalization
+[13:10:56][MPI 000230][PDI] *** info: Finalization
+[13:10:56][MPI 000061][PDI] *** info: Finalization
+[13:10:56][MPI 000231][PDI] *** info: Finalization
+[13:10:56][MPI 000056][PDI] *** info: Finalization
+[13:10:56][MPI 000060][PDI] *** info: Finalization
+[13:10:56][MPI 000062][PDI] *** info: Finalization
+[13:10:56][MPI 000063][PDI] *** info: Finalization
+[13:10:56][MPI 000040][PDI] *** info: Finalization
+[13:10:56][MPI 000041][PDI] *** info: Finalization
+[13:10:56][MPI 000043][PDI] *** info: Finalization
+[13:10:56][MPI 000044][PDI] *** info: Finalization
+[13:10:56][MPI 000042][PDI] *** info: Finalization
+[13:10:56][MPI 000045][PDI] *** info: Finalization
+[13:10:56][MPI 000046][PDI] *** info: Finalization
+[13:10:56][MPI 000047][PDI] *** info: Finalization
+[13:10:56][MPI 000025][PDI] *** info: Finalization
+[13:10:56][MPI 000026][PDI] *** info: Finalization
+[13:10:56][MPI 000027][PDI] *** info: Finalization
+[13:10:56][MPI 000030][PDI] *** info: Finalization
+[13:10:56][MPI 000024][PDI] *** info: Finalization
+[13:10:56][MPI 000028][PDI] *** info: Finalization
+[13:10:56][MPI 000029][PDI] *** info: Finalization
+[13:10:56][MPI 000031][PDI] *** info: Finalization
+[13:10:56][MPI 000073][PDI] *** info: Finalization
+[13:10:56][MPI 000077][PDI] *** info: Finalization
+[13:10:56][MPI 000072][PDI] *** info: Finalization
+[13:10:56][MPI 000074][PDI] *** info: Finalization
+[13:10:56][MPI 000075][PDI] *** info: Finalization
+[13:10:56][MPI 000076][PDI] *** info: Finalization
+[13:10:56][MPI 000078][PDI] *** info: Finalization
+[13:10:56][MPI 000079][PDI] *** info: Finalization
+[13:10:56][MPI 000249][PDI] *** info: Finalization
+[13:10:56][MPI 000251][PDI] *** info: Finalization
+[13:10:56][MPI 000248][PDI] *** info: Finalization
+[13:10:56][MPI 000250][PDI] *** info: Finalization
+[13:10:56][MPI 000252][PDI] *** info: Finalization
+[13:10:56][MPI 000254][PDI] *** info: Finalization
+[13:10:56][MPI 000253][PDI] *** info: Finalization
+[13:10:56][MPI 000255][PDI] *** info: Finalization
+[13:10:56][MPI 000021][PDI] *** info: Finalization
+[13:10:56][MPI 000022][PDI] *** info: Finalization
+[13:10:56][MPI 000016][PDI] *** info: Finalization
+[13:10:56][MPI 000216][PDI] *** info: Finalization
+[13:10:56][MPI 000017][PDI] *** info: Finalization
+[13:10:56][MPI 000217][PDI] *** info: Finalization
+[13:10:56][MPI 000018][PDI] *** info: Finalization
+[13:10:56][MPI 000219][PDI] *** info: Finalization
+[13:10:56][MPI 000019][PDI] *** info: Finalization
+[13:10:56][MPI 000220][PDI] *** info: Finalization
+[13:10:56][MPI 000020][PDI] *** info: Finalization
+[13:10:56][MPI 000218][PDI] *** info: Finalization
+[13:10:56][MPI 000023][PDI] *** info: Finalization
+[13:10:56][MPI 000221][PDI] *** info: Finalization
+[13:10:56][MPI 000222][PDI] *** info: Finalization
+[13:10:56][MPI 000223][PDI] *** info: Finalization
+[13:10:56][MPI 000080][PDI] *** info: Finalization
+[13:10:56][MPI 000081][PDI] *** info: Finalization
+[13:10:56][MPI 000083][PDI] *** info: Finalization
+[13:10:56][MPI 000084][PDI] *** info: Finalization
+[13:10:56][MPI 000082][PDI] *** info: Finalization
+[13:10:56][MPI 000085][PDI] *** info: Finalization
+[13:10:56][MPI 000086][PDI] *** info: Finalization
+[13:10:56][MPI 000087][PDI] *** info: Finalization
+[13:10:56][MPI 000034][PDI] *** info: Finalization
+[13:10:56][MPI 000035][PDI] *** info: Finalization
+[13:10:56][MPI 000032][PDI] *** info: Finalization
+[13:10:56][MPI 000033][PDI] *** info: Finalization
+[13:10:56][MPI 000036][PDI] *** info: Finalization
+[13:10:56][MPI 000037][PDI] *** info: Finalization
+[13:10:56][MPI 000038][PDI] *** info: Finalization
+[13:10:56][MPI 000039][PDI] *** info: Finalization
+[13:10:56][MPI 000129][PDI] *** info: Finalization
+[13:10:56][MPI 000131][PDI] *** info: Finalization
+[13:10:56][MPI 000135][PDI] *** info: Finalization
+[13:10:56][MPI 000128][PDI] *** info: Finalization
+[13:10:56][MPI 000130][PDI] *** info: Finalization
+[13:10:56][MPI 000132][PDI] *** info: Finalization
+[13:10:56][MPI 000133][PDI] *** info: Finalization
+[13:10:56][MPI 000134][PDI] *** info: Finalization
+[13:10:56][MPI 000048][PDI] *** info: Finalization
+[13:10:56][MPI 000049][PDI] *** info: Finalization
+[13:10:56][MPI 000050][PDI] *** info: Finalization
+[13:10:56][MPI 000052][PDI] *** info: Finalization
+[13:10:56][MPI 000051][PDI] *** info: Finalization
+[13:10:56][MPI 000053][PDI] *** info: Finalization
+[13:10:56][MPI 000054][PDI] *** info: Finalization
+[13:10:56][MPI 000055][PDI] *** info: Finalization
+[13:10:56][MPI 000088][PDI] *** info: Finalization
+[13:10:56][MPI 000091][PDI] *** info: Finalization
+[13:10:56][MPI 000092][PDI] *** info: Finalization
+[13:10:56][MPI 000095][PDI] *** info: Finalization
+[13:10:56][MPI 000090][PDI] *** info: Finalization
+[13:10:56][MPI 000093][PDI] *** info: Finalization
+[13:10:56][MPI 000094][PDI] *** info: Finalization
+[13:10:56][MPI 000089][PDI] *** info: Finalization
+[13:10:57][MPI 000001][MPI] *** info: Closing plugin
+[13:10:57][MPI 000007][MPI] *** info: Closing plugin
+[13:10:57][MPI 000001][Decl'HDF5] *** info: Closing plugin
+[13:10:57][MPI 000007][Decl'HDF5] *** info: Closing plugin
+[13:10:57][MPI 000002][MPI] *** info: Closing plugin
+[13:10:57][MPI 000002][Decl'HDF5] *** info: Closing plugin
+[13:10:57][MPI 000061][MPI] *** info: Closing plugin
+[13:10:57][MPI 000061][Decl'HDF5] *** info: Closing plugin
+[13:10:57][MPI 000006][MPI] *** info: Closing plugin
+[13:10:57][MPI 000006][Decl'HDF5] *** info: Closing plugin
+[13:10:57][MPI 000003][MPI] *** info: Closing plugin
+[13:10:57][MPI 000003][Decl'HDF5] *** info: Closing plugin
+[13:10:57][MPI 000087][MPI] *** info: Closing plugin
+[13:10:57][MPI 000087][Decl'HDF5] *** info: Closing plugin
+[13:10:57][MPI 000004][MPI] *** info: Closing plugin
+[13:10:58][MPI 000004][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000248][MPI] *** info: Closing plugin
+[13:10:58][MPI 000248][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000103][MPI] *** info: Closing plugin
+[13:10:58][MPI 000103][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000000][MPI] *** info: Closing plugin
+[13:10:58][MPI 000000][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000059][MPI] *** info: Closing plugin
+[13:10:58][MPI 000059][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000252][MPI] *** info: Closing plugin
+[13:10:58][MPI 000252][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000249][MPI] *** info: Closing plugin
+[13:10:58][MPI 000249][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000122][MPI] *** info: Closing plugin
+[13:10:58][MPI 000122][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000071][MPI] *** info: Closing plugin
+[13:10:58][MPI 000071][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000149][MPI] *** info: Closing plugin
+[13:10:58][MPI 000145][MPI] *** info: Closing plugin
+[13:10:58][MPI 000149][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000145][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000057][MPI] *** info: Closing plugin
+[13:10:58][MPI 000251][MPI] *** info: Closing plugin
+[13:10:58][MPI 000057][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000251][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000083][MPI] *** info: Closing plugin
+[13:10:58][MPI 000083][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000246][MPI] *** info: Closing plugin
+[13:10:58][MPI 000246][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000082][MPI] *** info: Closing plugin
+[13:10:58][MPI 000082][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000081][MPI] *** info: Closing plugin
+[13:10:58][MPI 000081][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000254][MPI] *** info: Closing plugin
+[13:10:58][MPI 000254][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000144][MPI] *** info: Closing plugin
+[13:10:58][MPI 000144][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000086][MPI] *** info: Closing plugin
+[13:10:58][MPI 000086][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000241][MPI] *** info: Closing plugin
+[13:10:58][MPI 000241][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000255][MPI] *** info: Closing plugin
+[13:10:58][MPI 000255][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000068][MPI] *** info: Closing plugin
+[13:10:58][MPI 000068][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000195][MPI] *** info: Closing plugin
+[13:10:58][MPI 000195][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000072][MPI] *** info: Closing plugin
+[13:10:58][MPI 000072][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000190][MPI] *** info: Closing plugin
+[13:10:58][MPI 000190][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000186][MPI] *** info: Closing plugin
+[13:10:58][MPI 000186][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000192][MPI] *** info: Closing plugin
+[13:10:58][MPI 000192][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000191][MPI] *** info: Closing plugin
+[13:10:58][MPI 000243][MPI] *** info: Closing plugin
+[13:10:58][MPI 000191][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000243][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000187][MPI] *** info: Closing plugin
+[13:10:58][MPI 000187][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000184][MPI] *** info: Closing plugin
+[13:10:58][MPI 000184][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000245][MPI] *** info: Closing plugin
+[13:10:58][MPI 000245][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000185][MPI] *** info: Closing plugin
+[13:10:58][MPI 000185][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000067][MPI] *** info: Closing plugin
+[13:10:58][MPI 000067][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000064][MPI] *** info: Closing plugin
+[13:10:58][MPI 000064][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000150][MPI] *** info: Closing plugin
+[13:10:58][MPI 000126][MPI] *** info: Closing plugin
+[13:10:58][MPI 000150][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000142][MPI] *** info: Closing plugin
+[13:10:58][MPI 000126][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000142][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000121][MPI] *** info: Closing plugin
+[13:10:58][MPI 000121][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000158][MPI] *** info: Closing plugin
+[13:10:58][MPI 000158][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000123][MPI] *** info: Closing plugin
+[13:10:58][MPI 000123][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000134][MPI] *** info: Closing plugin
+[13:10:58][MPI 000134][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000132][MPI] *** info: Closing plugin
+[13:10:58][MPI 000132][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000097][MPI] *** info: Closing plugin
+[13:10:58][MPI 000097][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000111][MPI] *** info: Closing plugin
+[13:10:58][MPI 000111][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000110][MPI] *** info: Closing plugin
+[13:10:58][MPI 000151][MPI] *** info: Closing plugin
+[13:10:58][MPI 000110][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000151][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000127][MPI] *** info: Closing plugin
+[13:10:58][MPI 000127][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000119][MPI] *** info: Closing plugin
+[13:10:58][MPI 000143][MPI] *** info: Closing plugin
+[13:10:58][MPI 000119][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000143][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000058][MPI] *** info: Closing plugin
+[13:10:58][MPI 000058][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000152][MPI] *** info: Closing plugin
+[13:10:58][MPI 000137][MPI] *** info: Closing plugin
+[13:10:58][MPI 000152][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000253][MPI] *** info: Closing plugin
+[13:10:58][MPI 000137][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000253][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000116][MPI] *** info: Closing plugin
+[13:10:58][MPI 000106][MPI] *** info: Closing plugin
+[13:10:58][MPI 000116][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000106][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000102][MPI] *** info: Closing plugin
+[13:10:58][MPI 000170][MPI] *** info: Closing plugin
+[13:10:58][MPI 000102][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000170][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000125][MPI] *** info: Closing plugin
+[13:10:58][MPI 000101][MPI] *** info: Closing plugin
+[13:10:58][MPI 000125][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000148][MPI] *** info: Closing plugin
+[13:10:58][MPI 000101][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000148][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000157][MPI] *** info: Closing plugin
+[13:10:58][MPI 000157][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000168][MPI] *** info: Closing plugin
+[13:10:58][MPI 000168][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000112][MPI] *** info: Closing plugin
+[13:10:58][MPI 000112][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000153][MPI] *** info: Closing plugin
+[13:10:58][MPI 000005][MPI] *** info: Closing plugin
+[13:10:58][MPI 000005][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000153][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000113][MPI] *** info: Closing plugin
+[13:10:58][MPI 000141][MPI] *** info: Closing plugin
+[13:10:58][MPI 000113][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000141][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000131][MPI] *** info: Closing plugin
+[13:10:58][MPI 000131][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000118][MPI] *** info: Closing plugin
+[13:10:58][MPI 000118][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000135][MPI] *** info: Closing plugin
+[13:10:58][MPI 000135][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000115][MPI] *** info: Closing plugin
+[13:10:58][MPI 000115][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000062][MPI] *** info: Closing plugin
+[13:10:58][MPI 000062][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000124][MPI] *** info: Closing plugin
+[13:10:58][MPI 000098][MPI] *** info: Closing plugin
+[13:10:58][MPI 000070][MPI] *** info: Closing plugin
+[13:10:58][MPI 000124][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000070][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000098][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000092][MPI] *** info: Closing plugin
+[13:10:58][MPI 000092][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000039][MPI] *** info: Closing plugin
+[13:10:58][MPI 000039][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000107][MPI] *** info: Closing plugin
+[13:10:58][MPI 000099][MPI] *** info: Closing plugin
+[13:10:58][MPI 000107][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000029][MPI] *** info: Closing plugin
+[13:10:58][MPI 000099][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000029][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000089][MPI] *** info: Closing plugin
+[13:10:58][MPI 000089][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000130][MPI] *** info: Closing plugin
+[13:10:58][MPI 000130][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000120][MPI] *** info: Closing plugin
+[13:10:58][MPI 000146][MPI] *** info: Closing plugin
+[13:10:58][MPI 000120][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000156][MPI] *** info: Closing plugin
+[13:10:58][MPI 000146][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000156][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000104][MPI] *** info: Closing plugin
+[13:10:58][MPI 000181][MPI] *** info: Closing plugin
+[13:10:58][MPI 000181][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000104][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000114][MPI] *** info: Closing plugin
+[13:10:58][MPI 000114][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000096][MPI] *** info: Closing plugin
+[13:10:58][MPI 000096][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000147][MPI] *** info: Closing plugin
+[13:10:58][MPI 000189][MPI] *** info: Closing plugin
+[13:10:58][MPI 000147][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000189][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000138][MPI] *** info: Closing plugin
+[13:10:58][MPI 000108][MPI] *** info: Closing plugin
+[13:10:58][MPI 000138][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000108][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000063][MPI] *** info: Closing plugin
+[13:10:58][MPI 000063][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000237][MPI] *** info: Closing plugin
+[13:10:58][MPI 000237][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000140][MPI] *** info: Closing plugin
+[13:10:58][MPI 000250][MPI] *** info: Closing plugin
+[13:10:58][MPI 000250][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000140][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000229][MPI] *** info: Closing plugin
+[13:10:58][MPI 000229][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000100][MPI] *** info: Closing plugin
+[13:10:58][MPI 000109][MPI] *** info: Closing plugin
+[13:10:58][MPI 000100][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000109][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000177][MPI] *** info: Closing plugin
+[13:10:58][MPI 000177][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000128][MPI] *** info: Closing plugin
+[13:10:58][MPI 000056][MPI] *** info: Closing plugin
+[13:10:58][MPI 000128][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000056][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000021][MPI] *** info: Closing plugin
+[13:10:58][MPI 000021][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000060][MPI] *** info: Closing plugin
+[13:10:58][MPI 000093][MPI] *** info: Closing plugin
+[13:10:58][MPI 000060][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000093][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000038][MPI] *** info: Closing plugin
+[13:10:58][MPI 000211][MPI] *** info: Closing plugin
+[13:10:58][MPI 000038][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000211][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000069][MPI] *** info: Closing plugin
+[13:10:58][MPI 000069][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000095][MPI] *** info: Closing plugin
+[13:10:58][MPI 000095][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000199][MPI] *** info: Closing plugin
+[13:10:58][MPI 000199][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000052][MPI] *** info: Closing plugin
+[13:10:58][MPI 000020][MPI] *** info: Closing plugin
+[13:10:58][MPI 000052][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000020][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000049][MPI] *** info: Closing plugin
+[13:10:58][MPI 000049][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000129][MPI] *** info: Closing plugin
+[13:10:58][MPI 000247][MPI] *** info: Closing plugin
+[13:10:58][MPI 000129][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000247][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000016][MPI] *** info: Closing plugin
+[13:10:58][MPI 000016][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000194][MPI] *** info: Closing plugin
+[13:10:58][MPI 000085][MPI] *** info: Closing plugin
+[13:10:58][MPI 000244][MPI] *** info: Closing plugin
+[13:10:58][MPI 000194][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000085][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000244][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000234][MPI] *** info: Closing plugin
+[13:10:58][MPI 000234][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000240][MPI] *** info: Closing plugin
+[13:10:58][MPI 000015][MPI] *** info: Closing plugin
+[13:10:58][MPI 000240][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000015][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000009][MPI] *** info: Closing plugin
+[13:10:58][MPI 000050][MPI] *** info: Closing plugin
+[13:10:58][MPI 000055][MPI] *** info: Closing plugin
+[13:10:58][MPI 000055][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000009][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000050][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000209][MPI] *** info: Closing plugin
+[13:10:58][MPI 000209][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000022][MPI] *** info: Closing plugin
+[13:10:58][MPI 000022][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000207][MPI] *** info: Closing plugin
+[13:10:58][MPI 000207][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000080][MPI] *** info: Closing plugin
+[13:10:58][MPI 000080][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000094][MPI] *** info: Closing plugin
+[13:10:58][MPI 000094][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000051][MPI] *** info: Closing plugin
+[13:10:58][MPI 000073][MPI] *** info: Closing plugin
+[13:10:58][MPI 000210][MPI] *** info: Closing plugin
+[13:10:58][MPI 000051][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000073][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000210][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000193][MPI] *** info: Closing plugin
+[13:10:58][MPI 000193][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000212][MPI] *** info: Closing plugin
+[13:10:58][MPI 000212][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000010][MPI] *** info: Closing plugin
+[13:10:58][MPI 000037][MPI] *** info: Closing plugin
+[13:10:58][MPI 000010][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000037][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000214][MPI] *** info: Closing plugin
+[13:10:58][MPI 000214][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000223][MPI] *** info: Closing plugin
+[13:10:58][MPI 000223][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000179][MPI] *** info: Closing plugin
+[13:10:58][MPI 000179][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000242][MPI] *** info: Closing plugin
+[13:10:58][MPI 000242][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000088][MPI] *** info: Closing plugin
+[13:10:58][MPI 000088][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000236][MPI] *** info: Closing plugin
+[13:10:58][MPI 000236][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000076][MPI] *** info: Closing plugin
+[13:10:58][MPI 000076][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000078][MPI] *** info: Closing plugin
+[13:10:58][MPI 000230][MPI] *** info: Closing plugin
+[13:10:58][MPI 000230][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000078][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000053][MPI] *** info: Closing plugin
+[13:10:58][MPI 000053][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000206][MPI] *** info: Closing plugin
+[13:10:58][MPI 000019][MPI] *** info: Closing plugin
+[13:10:58][MPI 000206][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000019][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000030][MPI] *** info: Closing plugin
+[13:10:58][MPI 000028][MPI] *** info: Closing plugin
+[13:10:58][MPI 000030][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000028][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000198][MPI] *** info: Closing plugin
+[13:10:58][MPI 000196][MPI] *** info: Closing plugin
+[13:10:58][MPI 000198][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000228][MPI] *** info: Closing plugin
+[13:10:58][MPI 000196][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000228][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000032][MPI] *** info: Closing plugin
+[13:10:58][MPI 000032][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000224][MPI] *** info: Closing plugin
+[13:10:58][MPI 000014][MPI] *** info: Closing plugin
+[13:10:58][MPI 000224][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000014][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000197][MPI] *** info: Closing plugin
+[13:10:58][MPI 000197][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000218][MPI] *** info: Closing plugin
+[13:10:58][MPI 000218][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000225][MPI] *** info: Closing plugin
+[13:10:58][MPI 000232][MPI] *** info: Closing plugin
+[13:10:58][MPI 000023][MPI] *** info: Closing plugin
+[13:10:58][MPI 000225][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000232][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000023][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000024][MPI] *** info: Closing plugin
+[13:10:58][MPI 000024][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000065][MPI] *** info: Closing plugin
+[13:10:58][MPI 000054][MPI] *** info: Closing plugin
+[13:10:58][MPI 000065][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000054][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000226][MPI] *** info: Closing plugin
+[13:10:58][MPI 000200][MPI] *** info: Closing plugin
+[13:10:58][MPI 000226][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000200][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000213][MPI] *** info: Closing plugin
+[13:10:58][MPI 000084][MPI] *** info: Closing plugin
+[13:10:58][MPI 000213][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000025][MPI] *** info: Closing plugin
+[13:10:58][MPI 000084][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000025][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000033][MPI] *** info: Closing plugin
+[13:10:58][MPI 000033][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000012][MPI] *** info: Closing plugin
+[13:10:58][MPI 000215][MPI] *** info: Closing plugin
+[13:10:58][MPI 000215][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000012][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000205][MPI] *** info: Closing plugin
+[13:10:58][MPI 000205][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000079][MPI] *** info: Closing plugin
+[13:10:58][MPI 000079][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000162][MPI] *** info: Closing plugin
+[13:10:58][MPI 000162][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000188][MPI] *** info: Closing plugin
+[13:10:58][MPI 000188][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000235][MPI] *** info: Closing plugin
+[13:10:58][MPI 000235][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000018][MPI] *** info: Closing plugin
+[13:10:58][MPI 000077][MPI] *** info: Closing plugin
+[13:10:58][MPI 000018][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000077][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000027][MPI] *** info: Closing plugin
+[13:10:58][MPI 000027][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000216][MPI] *** info: Closing plugin
+[13:10:58][MPI 000216][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000066][MPI] *** info: Closing plugin
+[13:10:58][MPI 000075][MPI] *** info: Closing plugin
+[13:10:58][MPI 000066][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000075][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000048][MPI] *** info: Closing plugin
+[13:10:58][MPI 000090][MPI] *** info: Closing plugin
+[13:10:58][MPI 000048][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000090][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000013][MPI] *** info: Closing plugin
+[13:10:58][MPI 000238][MPI] *** info: Closing plugin
+[13:10:58][MPI 000013][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000238][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000233][MPI] *** info: Closing plugin
+[13:10:58][MPI 000233][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000008][MPI] *** info: Closing plugin
+[13:10:58][MPI 000008][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000011][MPI] *** info: Closing plugin
+[13:10:58][MPI 000011][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000201][MPI] *** info: Closing plugin
+[13:10:58][MPI 000074][MPI] *** info: Closing plugin
+[13:10:58][MPI 000201][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000034][MPI] *** info: Closing plugin
+[13:10:58][MPI 000074][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000034][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000035][MPI] *** info: Closing plugin
+[13:10:58][MPI 000035][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000217][MPI] *** info: Closing plugin
+[13:10:58][MPI 000217][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000017][MPI] *** info: Closing plugin
+[13:10:58][MPI 000017][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000139][MPI] *** info: Closing plugin
+[13:10:58][MPI 000139][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000091][MPI] *** info: Closing plugin
+[13:10:58][MPI 000091][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000239][MPI] *** info: Closing plugin
+[13:10:58][MPI 000239][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000026][MPI] *** info: Closing plugin
+[13:10:58][MPI 000026][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000154][MPI] *** info: Closing plugin
+[13:10:58][MPI 000154][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000105][MPI] *** info: Closing plugin
+[13:10:58][MPI 000105][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000159][MPI] *** info: Closing plugin
+[13:10:58][MPI 000159][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000136][MPI] *** info: Closing plugin
+[13:10:58][MPI 000136][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000155][MPI] *** info: Closing plugin
+[13:10:58][MPI 000155][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000117][MPI] *** info: Closing plugin
+[13:10:58][MPI 000117][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000133][MPI] *** info: Closing plugin
+[13:10:58][MPI 000133][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000175][MPI] *** info: Closing plugin
+[13:10:58][MPI 000175][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000174][MPI] *** info: Closing plugin
+[13:10:58][MPI 000174][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000173][MPI] *** info: Closing plugin
+[13:10:58][MPI 000173][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000169][MPI] *** info: Closing plugin
+[13:10:58][MPI 000169][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000172][MPI] *** info: Closing plugin
+[13:10:58][MPI 000172][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000219][MPI] *** info: Closing plugin
+[13:10:58][MPI 000222][MPI] *** info: Closing plugin
+[13:10:58][MPI 000219][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000222][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000171][MPI] *** info: Closing plugin
+[13:10:58][MPI 000171][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000208][MPI] *** info: Closing plugin
+[13:10:58][MPI 000208][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000167][MPI] *** info: Closing plugin
+[13:10:58][MPI 000167][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000220][MPI] *** info: Closing plugin
+[13:10:58][MPI 000220][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000160][MPI] *** info: Closing plugin
+[13:10:58][MPI 000160][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000166][MPI] *** info: Closing plugin
+[13:10:58][MPI 000166][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000165][MPI] *** info: Closing plugin
+[13:10:58][MPI 000165][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000182][MPI] *** info: Closing plugin
+[13:10:58][MPI 000182][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000042][MPI] *** info: Closing plugin
+[13:10:58][MPI 000043][MPI] *** info: Closing plugin
+[13:10:58][MPI 000042][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000043][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000041][MPI] *** info: Closing plugin
+[13:10:58][MPI 000041][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000161][MPI] *** info: Closing plugin
+[13:10:58][MPI 000161][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000164][MPI] *** info: Closing plugin
+[13:10:58][MPI 000164][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000047][MPI] *** info: Closing plugin
+[13:10:58][MPI 000047][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000163][MPI] *** info: Closing plugin
+[13:10:58][MPI 000163][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000176][MPI] *** info: Closing plugin
+[13:10:58][MPI 000176][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000044][MPI] *** info: Closing plugin
+[13:10:58][MPI 000044][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000183][MPI] *** info: Closing plugin
+[13:10:58][MPI 000183][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000046][MPI] *** info: Closing plugin
+[13:10:58][MPI 000046][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000202][MPI] *** info: Closing plugin
+[13:10:58][MPI 000180][MPI] *** info: Closing plugin
+[13:10:58][MPI 000202][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000180][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000231][MPI] *** info: Closing plugin
+[13:10:58][MPI 000231][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000178][MPI] *** info: Closing plugin
+[13:10:58][MPI 000178][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000040][MPI] *** info: Closing plugin
+[13:10:58][MPI 000040][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000036][MPI] *** info: Closing plugin
+[13:10:58][MPI 000036][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000221][MPI] *** info: Closing plugin
+[13:10:58][MPI 000221][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000204][MPI] *** info: Closing plugin
+[13:10:58][MPI 000204][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000203][MPI] *** info: Closing plugin
+[13:10:58][MPI 000203][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000045][MPI] *** info: Closing plugin
+[13:10:58][MPI 000045][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000031][MPI] *** info: Closing plugin
+[13:10:58][MPI 000031][Decl'HDF5] *** info: Closing plugin
+[13:10:58][MPI 000227][MPI] *** info: Closing plugin
+[13:10:58][MPI 000227][Decl'HDF5] *** info: Closing plugin
+[analytics] DEISA_DISTRIBUTED_SCHEDULING=1
+[gantt] checkpoint iter=0 start=1797249675.341542 end=1797249683.564991
+[gantt] checkpoint iter=4 start=1797249689.549918 end=1797249693.011739
+[gantt] diagnostics iter=0 start=1797249675.331725 end=1797249696.680611
+[gantt] checkpoint iter=6 start=1797249696.521054 end=1797249699.902944
+[gantt] diagnostics iter=2 start=1797249684.009406 end=1797249699.925554
+[gantt] checkpoint iter=8 start=1797249700.953215 end=1797249704.655187
+[gantt] diagnostics iter=4 start=1797249689.534521 end=1797249709.031490
+[gantt] checkpoint iter=10 start=1797249707.735048 end=1797249712.374826
+[gantt] hyperblock iter=10 start=1797249707.736715 end=1797249713.481452
+[gantt] hyperblock iter=12 start=1797249712.833199 end=1797249716.004109
+[gantt] diagnostics iter=6 start=1797249696.499754 end=1797249717.376340
+[gantt] hyperblock iter=14 start=1797249717.931534 end=1797249718.585384
+[gantt] diagnostics iter=10 start=1797249707.729939 end=1797249718.607556
+[gantt] diagnostics iter=8 start=1797249700.955145 end=1797249720.224476
+[gantt] moments_dt iter=8 start=1797249720.224541 end=1797249720.361973
+[gantt] checkpoint iter=14 start=1797249717.933052 end=1797249720.802692
+[gantt] diagnostics iter=12 start=1797249712.823072 end=1797249725.492663
+[gantt] checkpoint iter=16 start=1797249722.616291 end=1797249725.552919
+[gantt] moments_dt iter=12 start=1797249725.492726 end=1797249725.624501
+[gantt] diagnostics iter=14 start=1797249717.934695 end=1797249726.767982
+[gantt] moments_dt iter=14 start=1797249726.768031 end=1797249727.410441
+[gantt] hyperblock iter=18 start=1797249726.874418 end=1797249727.467096
+[gantt] hyperblock iter=16 start=1797249722.617956 end=1797249727.473161
+[gantt] checkpoint iter=18 start=1797249726.867341 end=1797249729.460558
+[gantt] hyperblock iter=20 start=1797249731.094214 end=1797249731.564658
+[gantt] checkpoint iter=20 start=1797249731.095392 end=1797249734.334341
+[gantt] diagnostics iter=16 start=1797249722.626502 end=1797249734.417302
+[gantt] moments_dt iter=16 start=1797249734.417358 end=1797249734.578790
+[gantt] hyperblock iter=22 start=1797249735.852911 end=1797249737.524320
+[gantt] checkpoint iter=22 start=1797249735.851263 end=1797249739.292728
+[gantt] diagnostics iter=18 start=1797249726.868934 end=1797249739.404080
+[gantt] moments_dt iter=18 start=1797249739.404577 end=1797249739.553109
+[gantt] hyperblock iter=24 start=1797249740.564770 end=1797249741.044752
+[gantt] checkpoint iter=24 start=1797249740.562975 end=1797249743.839002
+[gantt] diagnostics iter=20 start=1797249731.084115 end=1797249746.098665
+[gantt] moments_dt iter=20 start=1797249746.098713 end=1797249746.227892
+[gantt] checkpoint iter=26 start=1797249746.001106 end=1797249751.572759
+[gantt] hyperblock iter=26 start=1797249746.002680 end=1797249753.100763
+[gantt] hyperblock iter=28 start=1797249751.508864 end=1797249753.849517
+[gantt] diagnostics iter=22 start=1797249735.854075 end=1797249756.831084
+[gantt] moments_dt iter=22 start=1797249756.831138 end=1797249756.985851
+[gantt] checkpoint iter=30 start=1797249758.147665 end=1797249761.756938
+[gantt] diagnostics iter=24 start=1797249740.565836 end=1797249761.773376
+[gantt] hyperblock iter=30 start=1797249758.146389 end=1797249761.849275
+[gantt] moments_dt iter=24 start=1797249761.773514 end=1797249761.938453
+[gantt] diagnostics iter=26 start=1797249746.003824 end=1797249762.845024
+[gantt] moments_dt iter=26 start=1797249762.845081 end=1797249763.461169
+[gantt] hyperblock iter=32 start=1797249762.904862 end=1797249765.641198
+[gantt] checkpoint iter=32 start=1797249762.857289 end=1797249765.792152
+[gantt] diagnostics iter=28 start=1797249751.503693 end=1797249768.939158
+[gantt] moments_dt iter=28 start=1797249768.939214 end=1797249769.077897
+[gantt] checkpoint iter=34 start=1797249768.521510 end=1797249771.436557
+[gantt] hyperblock iter=34 start=1797249768.574575 end=1797249773.782745
+[gantt] diagnostics iter=30 start=1797249758.141009 end=1797249775.496260
+[gantt] moments_dt iter=30 start=1797249775.496892 end=1797249775.646867
+[gantt] checkpoint iter=36 start=1797249773.460233 end=1797249779.431612
+[gantt] diagnostics iter=32 start=1797249762.852182 end=1797249780.322575
+[gantt] moments_dt iter=32 start=1797249780.322651 end=1797249780.483323
+[gantt] hyperblock iter=36 start=1797249773.549866 end=1797249780.820764
+[gantt] hyperblock iter=38 start=1797249780.128221 end=1797249780.865937
+[gantt] checkpoint iter=40 start=1797249784.652802 end=1797249789.350528
+[gantt] hyperblock iter=40 start=1797249784.646313 end=1797249789.547378
+[gantt] diagnostics iter=34 start=1797249768.524166 end=1797249789.555020
+[gantt] diagnostics iter=36 start=1797249773.461990 end=1797249789.588561
+[gantt] moments_dt iter=34 start=1797249789.555315 end=1797249789.842291
+[gantt] moments_dt iter=36 start=1797249789.588639 end=1797249789.869060
+[gantt] hyperblock iter=42 start=1797249789.718860 end=1797249790.824785
+[gantt] hyperblock iter=44 start=1797249794.056597 end=1797249795.239738
+[gantt] checkpoint iter=44 start=1797249794.058064 end=1797249798.119529
+[gantt] diagnostics iter=40 start=1797249784.641038 end=1797249798.216960
+[gantt] diagnostics iter=38 start=1797249779.443681 end=1797249799.158782
+[gantt] moments_dt iter=38 start=1797249799.158834 end=1797249799.293960
+[gantt] diagnostics iter=42 start=1797249789.672460 end=1797249799.934012
+[gantt] moments_dt iter=38 start=1797249799.293993 end=1797249799.955845
+[gantt] moments_dt iter=42 start=1797249799.934153 end=1797249800.103211
+[gantt] hyperblock iter=46 start=1797249799.516368 end=1797249800.245146
+[gantt] checkpoint iter=46 start=1797249799.483638 end=1797249801.860405
+[gantt] hyperblock iter=48 start=1797249803.734405 end=1797249804.210997
+[gantt] checkpoint iter=48 start=1797249803.732572 end=1797249806.075394
+[gantt] diagnostics iter=44 start=1797249794.051031 end=1797249806.204923
+[gantt] moments_dt iter=44 start=1797249806.204972 end=1797249806.337460
+[gantt] hyperblock iter=50 start=1797249807.954516 end=1797249808.591319
+[gantt] checkpoint iter=50 start=1797249807.955828 end=1797249811.393387
+[gantt] diagnostics iter=46 start=1797249799.461004 end=1797249818.670277
+[gantt] moments_dt iter=46 start=1797249818.670350 end=1797249818.825933
+[gantt] checkpoint iter=52 start=1797249813.112799 end=1797249819.680540
+[gantt] hyperblock iter=52 start=1797249813.112871 end=1797249821.768406
+[gantt] hyperblock iter=54 start=1797249819.725708 end=1797249822.085137
+[gantt] diagnostics iter=48 start=1797249803.723672 end=1797249828.572658
+[gantt] moments_dt iter=48 start=1797249828.572724 end=1797249828.701397
+[gantt] diagnostics iter=50 start=1797249807.957381 end=1797249829.694834
+[gantt] moments_dt iter=50 start=1797249829.694885 end=1797249829.831004
+[gantt] hyperblock iter=56 start=1797249825.619254 end=1797249834.205396
+[gantt] hyperblock iter=58 start=1797249830.497714 end=1797249836.129733
+[gantt] checkpoint iter=56 start=1797249825.620687 end=1797249836.593083
+[gantt] diagnostics iter=52 start=1797249813.107703 end=1797249841.245804
+[gantt] diagnostics iter=54 start=1797249819.726865 end=1797249841.309632
+[gantt] hyperblock iter=60 start=1797249836.695961 end=1797249841.374943
+[gantt] moments_dt iter=52 start=1797249841.246202 end=1797249841.548803
+[gantt] moments_dt iter=54 start=1797249841.310373 end=1797249841.574237
+[gantt] hyperblock iter=62 start=1797249841.858876 end=1797249843.076737
+[gantt] diagnostics iter=56 start=1797249825.617721 end=1797249845.153034
+[gantt] moments_dt iter=56 start=1797249845.153085 end=1797249845.279803
+[gantt] checkpoint iter=62 start=1797249841.851864 end=1797249847.313300
+[gantt] diagnostics iter=58 start=1797249830.492615 end=1797249847.747928
+[gantt] moments_dt iter=58 start=1797249847.747982 end=1797249847.942625
+[gantt] hyperblock iter=64 start=1797249846.388021 end=1797249847.962554
+[gantt] hyperblock iter=66 start=1797249850.813025 end=1797249851.549868
+[gantt] diagnostics iter=60 start=1797249836.690878 end=1797249851.565115
+[gantt] moments_dt iter=60 start=1797249851.565681 end=1797249851.707751
+[gantt] checkpoint iter=66 start=1797249850.819469 end=1797249855.264381
+[gantt] diagnostics iter=62 start=1797249841.853749 end=1797249857.654444
+[gantt] moments_dt iter=62 start=1797249857.654529 end=1797249857.842620
+[gantt] checkpoint iter=68 start=1797249857.757398 end=1797249863.172210
+[gantt] hyperblock iter=68 start=1797249857.759166 end=1797249864.643824
+[gantt] hyperblock iter=70 start=1797249863.970785 end=1797249867.328189
+[gantt] diagnostics iter=66 start=1797249850.814363 end=1797249870.790259
+[gantt] diagnostics iter=64 start=1797249846.377894 end=1797249874.607252
+[gantt] moments_dt iter=64 start=1797249874.607313 end=1797249874.767849
+[gantt] moments_dt iter=64 start=1797249874.767887 end=1797249874.922882
+[gantt] checkpoint iter=72 start=1797249872.814372 end=1797249877.069804
+[gantt] hyperblock iter=72 start=1797249872.815972 end=1797249877.225452
+[gantt] hyperblock iter=74 start=1797249877.356891 end=1797249882.497567
+[gantt] diagnostics iter=70 start=1797249863.960657 end=1797249883.295750
+[gantt] diagnostics iter=68 start=1797249857.760838 end=1797249883.304486
+[gantt] moments_dt iter=68 start=1797249883.304542 end=1797249883.439366
+[gantt] moments_dt iter=68 start=1797249883.439403 end=1797249883.587682
+[gantt] hyperblock iter=76 start=1797249882.073622 end=1797249883.961364
+[gantt] checkpoint iter=76 start=1797249882.074839 end=1797249886.401434
+[gantt] diagnostics iter=72 start=1797249872.809278 end=1797249890.782442
+[gantt] hyperblock iter=78 start=1797249888.247370 end=1797249890.804136
+[gantt] moments_dt iter=72 start=1797249890.782710 end=1797249890.942818
+[gantt] checkpoint iter=78 start=1797249888.245622 end=1797249893.211020
+[gantt] diagnostics iter=74 start=1797249877.313462 end=1797249903.061751
+[gantt] moments_dt iter=74 start=1797249903.061837 end=1797249903.205282
+[gantt] hyperblock iter=80 start=1797249894.782660 end=1797249904.898456
+[gantt] diagnostics iter=76 start=1797249882.068454 end=1797249904.905110
+[gantt] moments_dt iter=76 start=1797249904.905158 end=1797249905.042829
+[gantt] checkpoint iter=82 start=1797249899.273556 end=1797249906.566957
+[gantt] hyperblock iter=82 start=1797249899.444286 end=1797249907.046084
+[gantt] hyperblock iter=84 start=1797249904.684104 end=1797249908.960352
+[gantt] diagnostics iter=78 start=1797249888.252522 end=1797249913.712196
+[gantt] moments_dt iter=78 start=1797249913.712822 end=1797249913.844351
+[gantt] diagnostics iter=80 start=1797249894.777550 end=1797249920.912902
+[gantt] checkpoint iter=86 start=1797249913.545672 end=1797249920.941869
+[gantt] moments_dt iter=80 start=1797249920.912966 end=1797249921.080701
+[gantt] hyperblock iter=86 start=1797249913.544047 end=1797249921.908231
+[gantt] diagnostics iter=82 start=1797249899.268418 end=1797249926.852869
+[gantt] moments_dt iter=82 start=1797249926.852922 end=1797249927.066910
+[gantt] hyperblock iter=88 start=1797249921.471473 end=1797249927.075038
+[gantt] hyperblock iter=90 start=1797249927.368126 end=1797249932.194179
+[gantt] diagnostics iter=84 start=1797249904.685451 end=1797249933.826985
+[gantt] moments_dt iter=84 start=1797249933.827039 end=1797249933.959954
+[gantt] checkpoint iter=90 start=1797249927.366359 end=1797249934.223111
+[gantt] diagnostics iter=86 start=1797249912.960745 end=1797249938.547036
+[gantt] moments_dt iter=86 start=1797249938.547095 end=1797249938.688913
+[gantt] hyperblock iter=92 start=1797249934.151476 end=1797249938.892272
+[gantt] diagnostics iter=88 start=1797249921.472903 end=1797249943.325147
+[gantt] moments_dt iter=88 start=1797249943.325241 end=1797249943.454935
+[gantt] hyperblock iter=94 start=1797249939.894259 end=1797249943.855447
+[gantt] diagnostics iter=90 start=1797249927.361256 end=1797249943.945905
+[gantt] moments_dt iter=90 start=1797249943.945965 end=1797249944.086070
+[gantt] hyperblock iter=96 start=1797249944.575963 end=1797249945.270765
+[gantt] checkpoint iter=94 start=1797249939.895456 end=1797249946.550508
+[gantt] diagnostics iter=92 start=1797249934.153022 end=1797249946.663627
+[gantt] moments_dt iter=92 start=1797249946.663680 end=1797249946.807976
+[gantt] diagnostics iter=94 start=1797249939.885257 end=1797249948.482566
+[gantt] moments_dt iter=94 start=1797249948.482626 end=1797249948.613516
+[gantt] hyperblock iter=98 start=1797249950.561578 end=1797249951.035307
+[gantt] checkpoint iter=98 start=1797249950.562845 end=1797249954.911321
+Simulation closed at timestep: 100
+[gantt] diagnostics iter=96 start=1797249944.528492 end=1797249955.816408
+[gantt] moments_dt iter=96 start=1797249955.816456 end=1797249955.945844
+[gantt] hyperblock iter=100 start=1797249955.680841 end=1797249956.761795
+[gantt] diagnostics iter=98 start=1797249950.556494 end=1797249962.709032
+[gantt] moments_dt iter=98 start=1797249962.709080 end=1797249962.833708
+[gantt] diagnostics iter=100 start=1797249955.682351 end=1797249967.477742
+[gantt] moments_dt iter=100 start=1797249967.477796 end=1797249967.602470
+[pca] t=33 shape=(1, 1024, 1024, 32, 128) start=1797249765.108062 end=1797250147.339170 duration=382.231s explained_ratio=[0.9967, 0.0015, 0.0014]
+[gantt] pca iter=33 start=1797249765.108062 end=1797250147.339481
+[pca] t=66 shape=(1, 1024, 1024, 32, 128) start=1797249851.235975 end=1797250204.935837 duration=353.700s explained_ratio=[0.9969, 0.0014, 0.0014]
+[gantt] pca iter=66 start=1797249851.235975 end=1797250204.936675
+[pca] t=99 shape=(1, 1024, 1024, 32, 128) start=1797249952.776105 end=1797250289.447534 duration=336.671s explained_ratio=[0.997, 0.0014, 0.0014]
+[gantt] pca iter=99 start=1797249952.776105 end=1797250289.447831
+Time analytics: 635.0175518989563
+Time to first data: 20.89777660369873
+Time analytics after first data: 614.1197752952576
+Time diagnostics: 944.0918593406677
+Time moments derivative: 8.791630744934082
+Time hyperblock: 165.18344020843506
+Time checkpoint: 158.6419939994812
+Time pca: 1072.6038451194763
+Memory [all_callbacks] (object_store): no samples
+Memory [spilled_memory] (spilled): no samples

@@ -1,0 +1,19 @@
+2026-12-14 12:39:15,396 - distributed.nanny - INFO -         Start Nanny at: 'tcp://10.80.0.196:42145'
+2026-12-14 12:39:17,575 - distributed.worker - INFO -       Start worker at:    tcp://10.80.0.196:46703
+2026-12-14 12:39:17,576 - distributed.worker - INFO -          Listening to:    tcp://10.80.0.196:46703
+2026-12-14 12:39:17,576 - distributed.worker - INFO -          dashboard at:          10.80.0.196:41781
+2026-12-14 12:39:17,576 - distributed.worker - INFO - Waiting to connect to:     tcp://10.80.0.196:8786
+2026-12-14 12:39:17,576 - distributed.worker - INFO - -------------------------------------------------
+2026-12-14 12:39:17,576 - distributed.worker - INFO -               Threads:                         42
+2026-12-14 12:39:17,576 - distributed.worker - INFO -                Memory:                 248.00 GiB
+2026-12-14 12:39:17,576 - distributed.worker - INFO -       Local Directory: /tmp/dask-scratch-space/worker-qe53dnju
+2026-12-14 12:39:17,576 - distributed.worker - INFO - -------------------------------------------------
+2026-12-14 12:39:17,787 - distributed.worker - INFO - Starting Worker plugin shuffle
+2026-12-14 12:39:17,788 - distributed.worker - INFO -         Registered to:     tcp://10.80.0.196:8786
+2026-12-14 12:39:17,788 - distributed.worker - INFO - -------------------------------------------------
+2026-12-14 12:39:17,788 - distributed.core - INFO - Starting established connection to tcp://10.80.0.196:8786
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-14T12:46:44.168] error: *** STEP 6250350.2 ON g1017 CANCELLED AT 2026-12-14T12:46:44 DUE to SIGNAL Killed ***
+srun: error: g1017: task 0: Killed
+srun: Terminating StepId=6250350.2

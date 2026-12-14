@@ -1,0 +1,34 @@
+{
+  "benchmark": "ISAV 2026",
+  "repetitions": 1,
+  "complete": true,
+  "executions": {
+    "exec_0001": {
+      "reps": {
+        "1": {
+          "status": "SUCCEEDED",
+          "error": null,
+          "end_time": "2026-12-14 13:51:44",
+          "cached": false,
+          "duration_seconds": null,
+          "metrics": {
+            "time_pycall": 15.677762269973755,
+            "time_simulation_init": 12.3265,
+            "time_bridge_init": 6.5713,
+            "time_full_simulation": 112.906,
+            "time_analytics": 468.3168640136719,
+            "time_to_first_data": 19.31607747077942,
+            "time_analytics_after_first_data": 449.00078654289246,
+            "time_hyperblock": 15.360641956329346,
+            "time_checkpoint": 43.922607421875,
+            "time_diagnostics": 149.09508085250854,
+            "time_pca": 690.1130731105804,
+            "time_total": 131.804
+          },
+          "submission_time": "2026-12-14 13:37:59",
+          "job_start": null
+        }
+      }
+    }
+  }
+}
